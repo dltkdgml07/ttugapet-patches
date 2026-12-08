@@ -77,6 +77,32 @@ def body_text(contents):
     return soup.get_text('\n', strip=True)
 
 
+def patch_summary(text):
+    """Show short identifiable patch headings, not the greeting or maintenance boilerplate."""
+    clean = re.sub(r'[\u200b\u200c\u200d\ufeff]', '', text)
+    # Only extract clearly numbered or bracketed content headings. Never infer facts.
+    heading = re.compile(r'^\s*(?:\d{1,2}\s*[.)、．]|[①②③④⑤⑥⑦⑧⑨⑩]|[■◆▶]|\[)\s*(.+)$')
+    topic = re.compile(r'신규|추가|개방|변경|조정|개선|밸런스|수정|최적화|콘텐츠|이벤트|진화|타타|쫌비|좀비|골드러시|온천|카드|보상|청사진|토네이도')
+    boiler = re.compile(r'점검|업데이트\s*(?:시간|일시|보상|기간)|접속\s*불가|트레이너님|지급\s*됩니다')
+    picked = []
+    budget = 22
+    for line in clean.splitlines():
+        line = ' '.join(line.split())
+        m = heading.match(line)
+        if not m: continue
+        title = m.group(1).strip(' []')
+        if not title or len(title) > 75 or not topic.search(title) or boiler.search(title): continue
+        if title in picked: continue
+        words = len(title.split())
+        if words > budget: continue
+        picked.append(title)
+        budget -= words
+        if len(picked) >= 5: break
+    if not picked:
+        return '패치 세부 내용은 공식 공지 원문에서 확인할 수 있습니다.'
+    return '주요 항목 일부 · 전체 내용은 원문 참고\n' + '\n'.join('• ' + x for x in picked)
+
+
 def collect(session):
     data = request_content(session, API, {'boardId': 2, 'buffFilteringYN': 'N', 'limit': 25, 'offset': 0, 'order': 'NEW'})
     rows = data.get('feeds')
@@ -105,9 +131,7 @@ def collect(session):
         if not title: raise ValueError('Title missing: ' + fid)
         raw = detail.get('contents')
         text = body_text(raw)
-        # Store a small original excerpt only; full text stays at the original post.
-        excerpt = ' '.join(text.split())[:180]
-        summary = ('본문 일부 · 전체 내용은 원문 참고\n' + excerpt) if excerpt else ''
+        summary = patch_summary(text)
         rev = hashlib.sha256(json.dumps([title, raw], ensure_ascii=False).encode()).hexdigest()[:24]
         out.append(dict(id='naver:' + fid, kind='official', title=title[:240], url=ROOT + '/board/detail/' + fid,
                         date=stamp[:10], publishedAt=stamp, summary=summary, rev=rev))
