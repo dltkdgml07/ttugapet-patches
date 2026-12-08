@@ -116,7 +116,7 @@ def parse(html,key):
     out['rev']=hashlib.sha256(json.dumps(rank_data,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()[:24]
     return out
 
-# Public strategy boards: count one article once per evolution, not one slot.
+# Public strategy boards: count one article once per Tata family, regardless of evolution or slot.
 STRAT='https://ttugaguide.kr/index.php/strat'
 BOSSES=('어인 쫌비','결재 쫌비','가왕 쫌비','건달 쫌비','취객 쫌비')
 
@@ -185,14 +185,15 @@ def parse_article(html,kind):
         m=re.search(r'시나리오\s+(\d{1,3})\s*-\s*\d{1,3}',whole)
         if not m:raise ValueError('scenario stage not verified')
         n=int(m[1]);group=f'{((n-1)//10)*10+1}~{((n-1)//10+1)*10}단계'
-    return {'date':day,'group':group,'units':sorted({f'{i}|{s}' for i,s in cards})}
+    return {'date':day,'group':group,'units':sorted({i for i,s in cards})}
 
 def summarize(records):
     out={'sample':0,'counts':{},'groups':{}}
     for r in records:
         out['sample']+=1
         g=out['groups'].setdefault(r['group'],{'sample':0,'counts':{}});g['sample']+=1
-        for unit in r['units']:
+        # A family may occupy multiple slots and evolution stages in one article.
+        for unit in {str(u).split('|',1)[0] for u in r['units']}:
             for d in (out,g):d['counts'][unit]=d['counts'].get(unit,0)+1
     return out
 
@@ -225,24 +226,27 @@ def collect_usage_mode(session,kind,cutoff):
         finally:time.sleep(1)
     if errors and not records:raise ValueError('no verified board; article errors')
     current=[a for a in records if cutoff and a['date']>=cutoff]
-    return {'checkedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'cutoff':cutoff,'examined':len(ids),'excluded':excluded,'errors':errors,'pages':pages,'limit':limit,'all':summarize(records),'current':summarize(current),'dateFrom':min((a['date'] for a in records),default=None),'dateTo':max((a['date'] for a in records),default=None)}
+    return {'countBy':'family','checkedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'cutoff':cutoff,'examined':len(ids),'excluded':excluded,'errors':errors,'pages':pages,'limit':limit,'all':summarize(records),'current':summarize(current),'dateFrom':min((a['date'] for a in records),default=None),'dateTo':max((a['date'] for a in records),default=None)}
 
 def update_usage(session,old):
     now=dt.datetime.now(dt.timezone.utc); prior=old.get('usage',{})
-    if not isinstance(prior,dict):prior={}
+    # Old stage-level totals cannot be converted exactly: overlap per article is lost.
+    # Force a fresh scan on upgrade; never reuse incompatible counts on failure.
+    if not isinstance(prior,dict) or prior.get('schema')!=2 or prior.get('countBy')!='family':prior={}
     cutoff=patch_cutoff(now.astimezone(dt.timezone(dt.timedelta(hours=9))).date())
     try:
         last=dt.datetime.fromisoformat(prior.get('attemptedAt',''))
         if prior.get('cutoff')==cutoff and (now-last).total_seconds()<24*3600:return prior
     except (ValueError,TypeError):pass
-    out={'schema':1,'attemptedAt':now.isoformat(),'cutoff':cutoff,'modes':{},'status':{}}
+    out={'schema':2,'countBy':'family','attemptedAt':now.isoformat(),'cutoff':cutoff,'modes':{},'status':{}}
     for kind in ('sc','raid'):
         try:
             m=collect_usage_mode(session,kind,cutoff);out['modes'][kind]=m;out['status'][kind]='partial' if m['errors'] else 'ok'
             print(f'usage {kind}: {m["all"]["sample"]}/{m["examined"]}, current {m["current"]["sample"]}',flush=True)
         except Exception as e:
             print(f'usage {kind} ERROR: {e}',flush=True);out['status'][kind]='error'
-            if isinstance(prior.get('modes',{}).get(kind),dict):out['modes'][kind]=prior['modes'][kind]
+            previous=prior.get('modes',{}).get(kind)
+            if isinstance(previous,dict) and previous.get('countBy')=='family':out['modes'][kind]=previous
     return out
 
 def main():
