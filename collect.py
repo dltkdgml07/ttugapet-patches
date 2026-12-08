@@ -74,7 +74,14 @@ def body_text(contents):
         return '\n'.join(lines)
     soup = BeautifulSoup(contents, 'html.parser')
     for node in soup(['script', 'style']): node.decompose()
-    return soup.get_text('\n', strip=True)
+    # Preserve paragraph boundaries without splitting inline bold/linked text.
+    for node in soup.find_all('br'):
+        node.replace_with('\n')
+    for node in soup.find_all(['p', 'div', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'tr', 'section', 'article']):
+        node.append('\n')
+    for node in soup.find_all(['td', 'th']):
+        node.append('  ')
+    return '\n'.join(line.strip() for line in soup.get_text().splitlines()).strip()
 
 
 def patch_summary(text):
@@ -131,10 +138,12 @@ def collect(session):
         if not title: raise ValueError('Title missing: ' + fid)
         raw = detail.get('contents')
         text = body_text(raw)
+        if not text.strip():
+            raise ValueError('Article text missing after extraction: ' + fid)
         summary = patch_summary(text)
         rev = hashlib.sha256(json.dumps([title, raw], ensure_ascii=False).encode()).hexdigest()[:24]
         out.append(dict(id='naver:' + fid, kind='official', title=title[:240], url=ROOT + '/board/detail/' + fid,
-                        date=stamp[:10], publishedAt=stamp, summary=summary, rev=rev))
+                        date=stamp[:10], publishedAt=stamp, summary=summary, body=text, rev=rev))
         print('official', fid, stamp, title[:100], flush=True)
     return out
 
