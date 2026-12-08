@@ -116,6 +116,135 @@ def parse(html,key):
     out['rev']=hashlib.sha256(json.dumps(rank_data,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()[:24]
     return out
 
+# Public strategy boards: count one article once per evolution, not one slot.
+STRAT='https://ttugaguide.kr/index.php/strat'
+BOSSES=('어인 쫌비','결재 쫌비','가왕 쫌비','건달 쫌비','취객 쫌비')
+
+def dex_id(value):
+    m=re.search(r'/(?:dex|tata)/(\d+)/?$',urlparse(url(value)).path)
+    return m[1] if m else None
+
+def patch_cutoff(today):
+    # Use only an explicit update-time line, never the notice publication date.
+    try: items=json.loads(Path('patches.json').read_text(encoding='utf-8')).get('items',[])
+    except (OSError,ValueError): items=[]
+    dates=[]
+    for i in items:
+        if not re.search(r'신규\s*버전|버전\s*업데이트',str(i.get('title',''))):continue
+        for m in re.finditer(r'업데이트\s*시간\s*[:：]\s*(\d{4})년\s*(\d{1,2})월\s*(\d{1,2})일',str(i.get('body',''))):
+            try:
+                d=dt.date(*map(int,m.groups()))
+                if d<=today:dates.append(d)
+            except ValueError:pass
+    # Known 0.53 patch, if the existing official feed is unavailable.
+    known=dt.date(2026,12,2)
+    if known<=today:dates.append(known)
+    return max(dates).isoformat() if dates else None
+
+def article_urls(html,kind):
+    soup=BeautifulSoup(html,'html.parser'); seen=set(); result=[]
+    for a in soup.find_all('a',href=True):
+        u=url(a['href'])
+        if not u or not re.fullmatch(r'/index\.php/strat/'+kind+r'/\d+/?',urlparse(u).path):continue
+        u=u.split('?')[0].split('#')[0].rstrip('/')
+        if u not in seen:seen.add(u);result.append(u)
+    return result
+
+def parse_article(html,kind):
+    soup=BeautifulSoup(html,'html.parser')
+    for t in soup(['script','style','template','noscript']):t.decompose()
+    if not soup.find('h1'):raise ValueError('missing article heading')
+    whole=text(soup)
+    dm=re.search(r'(\d{4})[.\-](\d{1,2})[.\-](\d{1,2})\s*·\s*조회',whole)
+    if not dm:raise ValueError('missing article date')
+    day=dt.date(*map(int,dm.groups())).isoformat()
+    # The actual board is before the clone-board control; later previews,
+    # related articles and skill links must not be counted.
+    cards=[];builder=False
+    for a in soup.find_all('a',href=True):
+        t=text(a)
+        if '이 배치로 내 배치 만들기' in t:
+            builder=True;break
+        ident=dex_id(a['href']);st=re.fullmatch(r'T\s*([1-4])',t)
+        if ident and st:cards.append((ident,int(st[1])))
+    if not builder:
+        # The site has many screenshot-only posts. No board => no denominator.
+        if cards:raise ValueError('board cells without clone control')
+        return None
+    if not cards or len(cards)>(15 if kind=='raid' else 25):raise ValueError('unverified board cell count: '+str(len(cards)))
+    if kind=='raid':
+        # Prefer explicit boss label in the article, not its attacking element.
+        boss_links=[]
+        for a in soup.find_all('a',href=True):
+            t=text(a)
+            for b in BOSSES:
+                if re.fullmatch(r'보스\s*'+re.escape(b)+r'\s*(?:물|불|풀|땅|바위|전기)?',t):boss_links.append(b)
+        if len(set(boss_links))!=1:raise ValueError('boss label not verified')
+        group=boss_links[0]
+    else:
+        m=re.search(r'시나리오\s+(\d{1,3})\s*-\s*\d{1,3}',whole)
+        if not m:raise ValueError('scenario stage not verified')
+        n=int(m[1]);group=f'{((n-1)//10)*10+1}~{((n-1)//10+1)*10}단계'
+    return {'date':day,'group':group,'units':sorted({f'{i}|{s}' for i,s in cards})}
+
+def summarize(records):
+    out={'sample':0,'counts':{},'groups':{}}
+    for r in records:
+        out['sample']+=1
+        g=out['groups'].setdefault(r['group'],{'sample':0,'counts':{}});g['sample']+=1
+        for unit in r['units']:
+            for d in (out,g):d['counts'][unit]=d['counts'].get(unit,0)+1
+    return out
+
+def collect_usage_mode(session,kind,cutoff):
+    # Bounded daily scan: 3 newest scenario pages, up to 5 raid pages.
+    # No images downloaded, no OCR, no login. Stop after an empty/repeated page.
+    started=time.monotonic()
+    ids=[];seen=set();pages=0;limit=60 if kind=='sc' else 100
+    for p in range(1,4 if kind=='sc' else 6):
+        params={'kind':kind,'page':p}
+        if kind=='sc':params['sort']='new'
+        r=session.get(STRAT,params=params,timeout=15);r.raise_for_status();time.sleep(1)
+        links=article_urls(r.text,kind)
+        if not links and p==1:raise ValueError('no strategy article links')
+        fresh=[u for u in links if u not in seen];seen.update(fresh)
+        if not fresh:break
+        ids.extend(fresh);pages+=1
+        if len(ids)>=limit:break
+    records=[];excluded=0;errors=0;ids=ids[:limit]
+    for u in ids:
+        if time.monotonic()-started>180:raise TimeoutError('daily strategy scan time budget exceeded')
+        try:
+            r=session.get(u,timeout=12);r.raise_for_status();a=parse_article(r.text,kind)
+            if a:records.append(a)
+            else:excluded+=1
+        except Exception as e:
+            errors+=1;print(f'usage {kind} {u}: {type(e).__name__} {e}',flush=True)
+            # Abort repeated failures instead of hammering a failing source.
+            if errors>=5 and not records:raise ValueError('repeated article parse/request failures')
+        finally:time.sleep(1)
+    if errors and not records:raise ValueError('no verified board; article errors')
+    current=[a for a in records if cutoff and a['date']>=cutoff]
+    return {'checkedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'cutoff':cutoff,'examined':len(ids),'excluded':excluded,'errors':errors,'pages':pages,'limit':limit,'all':summarize(records),'current':summarize(current),'dateFrom':min((a['date'] for a in records),default=None),'dateTo':max((a['date'] for a in records),default=None)}
+
+def update_usage(session,old):
+    now=dt.datetime.now(dt.timezone.utc); prior=old.get('usage',{})
+    if not isinstance(prior,dict):prior={}
+    cutoff=patch_cutoff(now.astimezone(dt.timezone(dt.timedelta(hours=9))).date())
+    try:
+        last=dt.datetime.fromisoformat(prior.get('attemptedAt',''))
+        if prior.get('cutoff')==cutoff and (now-last).total_seconds()<24*3600:return prior
+    except (ValueError,TypeError):pass
+    out={'schema':1,'attemptedAt':now.isoformat(),'cutoff':cutoff,'modes':{},'status':{}}
+    for kind in ('sc','raid'):
+        try:
+            m=collect_usage_mode(session,kind,cutoff);out['modes'][kind]=m;out['status'][kind]='partial' if m['errors'] else 'ok'
+            print(f'usage {kind}: {m["all"]["sample"]}/{m["examined"]}, current {m["current"]["sample"]}',flush=True)
+        except Exception as e:
+            print(f'usage {kind} ERROR: {e}',flush=True);out['status'][kind]='error'
+            if isinstance(prior.get('modes',{}).get(kind),dict):out['modes'][kind]=prior['modes'][kind]
+    return out
+
 def main():
     try: old=json.loads(OUTPUT.read_text(encoding='utf-8'))
     except (OSError,ValueError): old={}
@@ -135,5 +264,7 @@ def main():
             if key in previous:boards.append(previous[key])
         time.sleep(1)
     if not any(v=='ok' for v in status.values()):raise SystemExit('All tier tables failed; previous file preserved.')
-    OUTPUT.write_text(json.dumps({'schema':1,'checkedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'sources':status,'boards':boards},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    usage=update_usage(session,old)
+    payload={'schema':1,'checkedAt':dt.datetime.now(dt.timezone.utc).isoformat(),'sources':status,'boards':boards,'usage':usage}
+    tmp=OUTPUT.with_suffix('.tmp');tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');tmp.replace(OUTPUT)
 if __name__=='__main__':main()
