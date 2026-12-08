@@ -1,4 +1,4 @@
-name: Scenario image samples (diagnostic only)
+name: Scenario image samples and references (diagnostic only)
 on:
   workflow_dispatch:
 permissions:
@@ -6,8 +6,9 @@ permissions:
 jobs:
   samples:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 18
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -56,7 +57,7 @@ jobs:
 
           for ident in ids:
               page = root + 'strat/sc/' + str(ident)
-              item = {'id':ident, 'url':page, 'images':[], 'candidates':[], 'errors':[]}
+              item = {'id':ident, 'url':page, 'images':[], 'candidates':[], 'errors':[], 'truncated':False}
               report.append(item)
               try:
                   r = s.get(page, timeout=(5, 15)); r.raise_for_status()
@@ -85,7 +86,9 @@ jobs:
                       if u in seen: continue
                       seen.add(u)
                       item['candidates'].append({'url':u, 'tag':node.name, 'classes':node.get('class',[]), 'parentClasses':node.parent.get('class',[])})
-                      if len(item['images']) >= 3: break
+                      if len(item['candidates']) > 20:
+                          item['truncated'] = True
+                          break
                       try:
                           data,w,h = bounded_image(u)
                           suffix = pathlib.Path(urlsplit(u).path).suffix.lower()
@@ -103,12 +106,65 @@ jobs:
               time.sleep(1)
           (out/'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2),encoding='utf-8')
           print('Total images:',sum(len(i['images']) for i in report))
+          # All available evolution references, using the existing tier feed only.
+          # Keep thumbnails local to this diagnostic artifact; no publication.
+          refdir = out / 'references'
+          refdir.mkdir(exist_ok=True)
+          tier = json.loads(pathlib.Path('tiers.json').read_text(encoding='utf-8'))
+          refs = {}
+          conflicts = []
+          for board in tier.get('boards', []):
+              if board.get('key') == 'x2cadbf': continue
+              for group in board.get('groups', []):
+                  for entry in group.get('items', []):
+                      path = urlsplit(entry.get('url', '')).path
+                      m = re.fullmatch(r'/index\.php/(?:dex|tata)/(\d+)/?', path)
+                      stage = entry.get('stage')
+                      if not m or stage not in (1,2,3,4): continue
+                      source = entry.get('image', '')
+                      base = public_url(source, root)
+                      if not base: continue
+                      key = (int(m[1]), int(stage))
+                      item = {'familyId': str(key[0]), 'stage': key[1], 'name': entry['name'], 'url': base + '?w=96'}
+                      if key in refs and refs[key] != item:
+                          conflicts.append({'key': list(key), 'first': refs[key], 'other': item})
+                      else: refs[key] = item
+          result = {'schema':1, 'expected':len(refs), 'families':len({k[0] for k in refs}), 'conflicts':conflicts, 'references':[]}
+          if len(refs) > 350: raise ValueError('reference count exceeds diagnostic safety limit')
+          # The reference portraits are deliberately NOT subject to the screenshot
+          # minimum 200px requirement; they are usually 96px thumbnails.
+          for key, item in sorted(refs.items()):
+              row = dict(item)
+              result['references'].append(row)
+              try:
+                  with s.get(item['url'], timeout=(5,15), stream=True) as r:
+                      r.raise_for_status()
+                      data = bytearray()
+                      for chunk in r.iter_content(65536):
+                          data.extend(chunk)
+                          if len(data) > 4 * 1024 * 1024: raise ValueError('reference exceeds 4 MiB')
+                  with Image.open(io.BytesIO(data)) as im:
+                      if im.width * im.height > 4_000_000 or min(im.size) < 16:
+                          raise ValueError(f'invalid reference size {im.size}')
+                      row['originalSize'] = list(im.size)
+                      im = im.convert('RGBA')
+                      im.thumbnail((128,128), Image.Resampling.LANCZOS)
+                      name = f'{key[0]}_T{key[1]}.png'
+                      im.save(refdir/name, format='PNG')
+                      row['file'] = 'references/' + name
+                      row['size'] = list(im.size)
+              except Exception as e:
+                  row['error'] = f'{type(e).__name__}: {e}'
+              # Persist incrementally so a stopped diagnostic can still be reviewed.
+              (out/'references.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+              time.sleep(1)
+          print('Reference images:', sum('file' in a for a in result['references']), '/', result['expected'], flush=True)
           PY
       - name: Upload diagnostic samples
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: scenario_samples
+          name: scenario_reference_samples
           path: scenario_samples/
           retention-days: 3
           if-no-files-found: error
