@@ -1,0 +1,36 @@
+name: Collect public tier lists
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: patch-feed
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5'
+      - run: python collect_tiers.py
+      - name: Publish tier JSON
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add tiers.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh public tier feed'
+            for attempt in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              sleep 5
+            done
+            exit 1
+          fi
+      - name: Verify source status
+        run: python -c "import json,sys; x=json.load(open('tiers.json')); print(x['sources']); sys.exit(any(v!='ok' for v in x['sources'].values()))"
