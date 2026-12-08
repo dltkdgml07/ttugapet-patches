@@ -1,0 +1,114 @@
+name: Scenario image samples (diagnostic only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5' 'Pillow>=10,<13'
+      - name: Collect small public test set
+        shell: bash
+        run: |
+          python - <<'PY'
+          import io, json, pathlib, re, time
+          from urllib.parse import urljoin, urlsplit
+          import requests
+          from bs4 import BeautifulSoup, Tag
+          from PIL import Image
+
+          root = 'https://ttugaguide.kr/index.php/'
+          out = pathlib.Path('scenario_samples')
+          out.mkdir(exist_ok=True)
+          s = requests.Session()
+          s.headers['User-Agent'] = 'TTUGAPET personal scenario reader (one-time public sample)'
+          # Actual public example pages inspected 2026-12-09 KST.
+          ids = [3420, 3407, 3399, 3425, 167, 1711]
+          report = []
+          def public_url(raw, base):
+              u = urljoin(base, raw or '')
+              p = urlsplit(u)
+              if p.scheme != 'https' or p.hostname != 'ttugaguide.kr':
+                  return None
+              if not re.match(r'^/(?:index\.php/)?uploads/', p.path):
+                  return None
+              return p._replace(query='', fragment='').geturl()
+
+          def bounded_image(url):
+              with s.get(url, timeout=(5, 15), stream=True) as r:
+                  r.raise_for_status()
+                  chunks = bytearray()
+                  for chunk in r.iter_content(65536):
+                      chunks.extend(chunk)
+                      if len(chunks) > 8 * 1024 * 1024:
+                          raise ValueError('image exceeds 8 MiB')
+              with Image.open(io.BytesIO(chunks)) as im:
+                  w, h = im.size
+                  if w*h > 20_000_000 or w < 200 or h < 200:
+                      raise ValueError(f'unexpected dimensions {w}x{h}')
+                  im.verify()
+              return bytes(chunks), w, h
+
+          for ident in ids:
+              page = root + 'strat/sc/' + str(ident)
+              item = {'id':ident, 'url':page, 'images':[], 'candidates':[], 'errors':[]}
+              report.append(item)
+              try:
+                  r = s.get(page, timeout=(5, 15)); r.raise_for_status()
+                  soup = BeautifulSoup(r.text, 'html.parser')
+                  for t in soup(['script','style','template','noscript']): t.decompose()
+                  # Restrict to article images after its visible disclaimer and
+                  # before comments; never collect profile or related-post images.
+                  marker = soup.find(string=re.compile(r'공략\s*·\s*배치도는\s*참고용'))
+                  if not marker:
+                      raise ValueError('article disclaimer not found')
+                  active = False
+                  seen = set()
+                  for node in soup.descendants:
+                      if node is marker:
+                          active = True
+                          continue
+                      if not active or not isinstance(node, Tag): continue
+                      if node.name in ('h2','h3','h4') and re.match(r'^댓글\s*\d*$', node.get_text(' ', strip=True)):
+                          break
+                      if node.name != 'img': continue
+                      anchor = node.find_parent('a', href=True)
+                      raw = [anchor.get('href') if anchor else None, node.get('data-src'), node.get('data-original'), node.get('src')]
+                      links = [u for x in raw if (u := public_url(x, page))]
+                      if not links: continue
+                      u = links[0]
+                      if u in seen: continue
+                      seen.add(u)
+                      item['candidates'].append({'url':u, 'tag':node.name, 'classes':node.get('class',[]), 'parentClasses':node.parent.get('class',[])})
+                      if len(item['images']) >= 3: break
+                      try:
+                          data,w,h = bounded_image(u)
+                          suffix = pathlib.Path(urlsplit(u).path).suffix.lower()
+                          if suffix not in ('.jpg','.jpeg','.png','.webp'): suffix = '.img'
+                          fn = f'{ident}_{len(item["images"])+1}{suffix}'
+                          (out/fn).write_bytes(data)
+                          item['images'].append({'file':fn,'url':u,'width':w,'height':h})
+                      except Exception as e:
+                          item['errors'].append(f'image: {type(e).__name__}: {e}')
+                      time.sleep(1)
+                  if not item['images']: item['errors'].append('no usable article image')
+              except Exception as e:
+                  item['errors'].append(f'page: {type(e).__name__}: {e}')
+              print(ident, 'images', len(item['images']), 'errors', len(item['errors']), flush=True)
+              time.sleep(1)
+          (out/'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2),encoding='utf-8')
+          print('Total images:',sum(len(i['images']) for i in report))
+          PY
+      - name: Upload diagnostic samples
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scenario_samples
+          path: scenario_samples/
+          retention-days: 3
+          if-no-files-found: error
