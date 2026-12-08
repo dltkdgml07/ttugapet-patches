@@ -84,6 +84,144 @@ def body_text(contents):
     return '\n'.join(line.strip() for line in soup.get_text().splitlines()).strip()
 
 
+# A portable document tree, not executable HTML. Keep only article content.
+RICH_TAGS = set('p div span strong b em i u s strike del ins mark small sub sup h1 h2 h3 h4 h5 h6 blockquote ul ol li table thead tbody tfoot tr th td caption figure figcaption hr br img a video pre code'.split())
+DROP_TAGS = set('script style noscript template form input button select textarea object embed svg math canvas link meta'.split())
+RICH_STYLES = set('color background-color font-weight font-style font-size font-family text-decoration text-decoration-line text-align vertical-align line-height white-space'.split())
+
+
+def safe_url(value, media=False):
+    from urllib.parse import urljoin, urlsplit
+    if not isinstance(value, str) or not value.strip() or len(value) > 4096:
+        return ''
+    try:
+        u = urlsplit(urljoin(ROOT + '/', value.strip()))
+        host = (u.hostname or '').lower()
+        if u.scheme != 'https' or not host or u.username or u.password or u.port not in (None, 443):
+            return ''
+        if media and not any(host == d or host.endswith('.' + d) for d in ('pstatic.net', 'naver.com', 'naver.net', 'naver.jp', 'navercloud.com')):
+            return ''
+        return u.geturl()
+    except ValueError:
+        return ''
+
+
+def style_attrs(value):
+    out = {}
+    for part in str(value or '').split(';'):
+        k, sep, v = part.partition(':')
+        k, v = k.strip().lower(), v.strip()
+        if sep and k in RICH_STYLES and len(v) <= 120 and re.fullmatch(r"[\w\s#.,%()'\"+\-]+", v) and not re.search(r'url\s*\(|expression\s*\(|var\s*\(|(?:^|\s)(?:inherit|initial|revert|unset)(?:$|\s)', v, re.I):
+            out[k] = v
+    return out
+
+
+def rich_document(contents):
+    from bs4 import NavigableString, Tag, Comment
+    def node(tag, attrs=None, children=None):
+        return [tag, attrs or {}, children or []]
+    def link(url, title='영상 / 첨부 콘텐츠 보기'):
+        return [node('a', {'href': url}, [title])] if url else []
+    def media_url(values):
+        for v in values:
+            u = safe_url(v, True)
+            if u:
+                return u
+        return ''
+    def img(src, alt='', style=None):
+        return node('img', {'src': src, 'alt': str(alt or '')[:240], 'style': style or {}})
+    def walk_html(x):
+        if isinstance(x, Comment): return []
+        if isinstance(x, NavigableString): return [str(x).replace('\u200b', '').replace('\ufeff', '')]
+        if not isinstance(x, Tag): return []
+        name = x.name.lower()
+        if name in DROP_TAGS: return []
+        attrs = {}
+        css = style_attrs(x.get('style'))
+        if x.get('align') in ('left','center','right','justify'): css['text-align'] = x['align']
+        if name == 'font':
+            if x.get('color'): css.update(style_attrs('color:' + str(x['color'])))
+            if x.get('face'): css.update(style_attrs('font-family:' + str(x['face'])))
+            name = 'span'
+        if css: attrs['style'] = css
+        if name == 'img':
+            src = media_url([x.get(k) for k in ('data-original','data-src','data-lazy-src','data-image-src','data-original-src','src')])
+            if not src:
+                src = media_url([s.strip().split()[0] for s in str(x.get('srcset','')).split(',') if s.strip()])
+            return [img(src, x.get('alt',''), css)] if src else [node('span', {}, ['[원문 이미지 · 직접 표시할 수 없는 주소]'])]
+        if name in ('video','iframe'):
+            urls = [x.get('src'), x.get('data-src')] + [z.get('src') for z in x.find_all('source')]
+            if name == 'video':
+                src = media_url(urls)
+                if src and re.search(r'\.(?:mp4|webm|ogg)(?:[?#]|$)', src, re.I):
+                    return [node('video', {'src': src})]
+            return next((link(u) for v in urls if (u := safe_url(v))), [])
+        if name == 'source': return []
+        kids = [v for c in x.children for v in walk_html(c)]
+        if name == 'a':
+            href = safe_url(x.get('href'))
+            if href: attrs['href'] = href
+            else: name = 'span'
+        if name in ('td','th'):
+            for k in ('colspan','rowspan'):
+                v = str(x.get(k,''))
+                if v.isdigit() and 1 <= int(v) <= 50: attrs[k] = int(v)
+        if name not in RICH_TAGS:
+            return [node('span', attrs, kids)] if css else kids
+        if name in ('p','div','span','figure','figcaption') and not any(not isinstance(c,str) or c.strip() for c in kids): return []
+        return [node(name, attrs, kids)]
+    def editor_style(x):
+        s = x.get('style')
+        if not isinstance(s, dict): return style_attrs(s)
+        aliases = {'fontColor':'color','color':'color','backgroundColor':'background-color','fontSize':'font-size','fontFamily':'font-family','textAlign':'text-align','align':'text-align','lineHeight':'line-height','fontWeight':'font-weight','fontStyle':'font-style','textDecoration':'text-decoration'}
+        out = {}
+        for k, css in aliases.items():
+            v = s.get(k)
+            if isinstance(v, (str,int,float)) and not isinstance(v,bool): out.update(style_attrs(css+':'+str(v)))
+        if s.get('bold') is True: out['font-weight'] = 'bold'
+        if s.get('italic') is True: out['font-style'] = 'italic'
+        dec = []
+        if s.get('underline') is True: dec.append('underline')
+        if s.get('strikeThrough') is True: dec.append('line-through')
+        if dec: out['text-decoration'] = ' '.join(dec)
+        return out
+    def walk_editor(x):
+        if isinstance(x,list): return [v for c in x for v in walk_editor(c)]
+        if not isinstance(x,dict): return []
+        typ = str(x.get('@ctype') or x.get('type') or '').lower()
+        css = editor_style(x)
+        attrs = {'style':css} if css else {}
+        if typ in ('textnode','text') and isinstance(x.get('value'),str):
+            return [node('span', attrs, [x['value']])] if css else [x['value']]
+        if typ in ('image','imagecomponent','photo'):
+            src = media_url([x.get(k) for k in ('src','url','imageUrl','originalUrl','originalSrc')])
+            if src: return [img(src,x.get('alt',''),css)]
+        if typ in ('video','oembed','iframe','oglink'):
+            for k in ('src','url','videoUrl','link'):
+                u = safe_url(x.get(k))
+                if u: return link(u)
+        kids = [v for k,c in x.items() if k not in ('style','layout','meta','metadata','link','thumbnail') and isinstance(c,(dict,list)) for v in walk_editor(c)]
+        tag = {'paragraph':'p','table':'table','tablerow':'tr','tablecell':'td','text':'div','imagegroup':'figure','quotation':'blockquote','list':'ul','listitem':'li'}.get(typ)
+        return [node(tag,attrs,kids)] if tag and kids else kids
+    try: obj = json.loads(contents)
+    except (ValueError,TypeError): obj = None
+    if isinstance(obj,(dict,list)):
+        return walk_editor(obj)
+    soup = BeautifulSoup(contents, 'html.parser')
+    return [v for c in soup.children for v in walk_html(c)]
+
+
+def rich_stats(tree):
+    counts = {'images':0, 'tables':0, 'videos':0}
+    def walk(nodes):
+        for n in nodes:
+            if not isinstance(n,list): continue
+            if n[0] in ('img','table','video'): counts[{'img':'images','table':'tables','video':'videos'}[n[0]]] += 1
+            walk(n[2])
+    walk(tree)
+    return counts
+
+
 def patch_summary(text):
     """Show short identifiable patch headings, not the greeting or maintenance boilerplate."""
     clean = re.sub(r'[\u200b\u200c\u200d\ufeff]', '', text)
@@ -141,9 +279,12 @@ def collect(session):
         if not text.strip():
             raise ValueError('Article text missing after extraction: ' + fid)
         summary = patch_summary(text)
+        rich = rich_document(raw)
+        stats = rich_stats(rich)
+        print("rich", fid, stats, flush=True)
         rev = hashlib.sha256(json.dumps([title, raw], ensure_ascii=False).encode()).hexdigest()[:24]
         out.append(dict(id='naver:' + fid, kind='official', title=title[:240], url=ROOT + '/board/detail/' + fid,
-                        date=stamp[:10], publishedAt=stamp, summary=summary, body=text, rev=rev))
+                        date=stamp[:10], publishedAt=stamp, summary=summary, body=text, rich=rich, richStats=stats, rev=rev))
         print('official', fid, stamp, title[:100], flush=True)
     return out
 
