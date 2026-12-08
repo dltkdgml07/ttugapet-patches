@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-08T12:23:24.533664+00:00",
+  "sources": {
+    "official": "error",
+    "guide": "ok",
+    "store": "ok"
+  },
+  "items": [
+    {
+      "id": "guide:894",
+      "kind": "test",
+      "title": "테섭 업데이트 공지",
+      "url": "https://ttugaguide.kr/index.php/guide/894",
+      "date": "",
+      "summary": "주요 항목 일부 (전체 내용은 원문 참고)\n1. 신규 타타\n- 미니콩 및 그 후속 진화체들의 좀비 웨이브 전용 EX 스킬도 함께 업데이트되었습니다.\n2. 좀비 웨이브 S3\n3. 시즌 랭킹이 초기화됩니다.",
+      "rev": "f8b8db1a139c7e76b4a09193",
+      "firstSeen": "2026-12-08T12:23:24.533698+00:00"
+    },
+    {
+      "id": "guide:896",
+      "kind": "test",
+      "title": "다음 업데이트 신규 패치사항 (악세 리스트, 쫌웨 블루리플 이외 추가적인 밸패 관련 안내 추가)",
+      "url": "https://ttugaguide.kr/index.php/guide/896",
+      "date": "",
+      "summary": "주요 항목 일부 (전체 내용은 원문 참고)\n1. 신규 타타 출시\n2. 좀비 웨이브 S3 3. 시즌 랭킹이 초기화됩니다.\n3.핼러윈 이벤트 - 핀볼판이 핼러윈 테마로 변경되었습니다.\n4. 타타수집",
+      "rev": "3734094e70806803dc65bff6",
+      "firstSeen": "2026-12-08T12:23:24.533695+00:00"
+    },
+    {
+      "id": "guide:973",
+      "kind": "community",
+      "title": "쫌비웨이브 다음시즌 버프너프 목록",
+      "url": "https://ttugaguide.kr/index.php/guide/973",
+      "date": "",
+      "summary": "",
+      "rev": "4e1d4dd82deeda2ff65c1ed7",
+      "firstSeen": "2026-12-08T12:23:24.533693+00:00"
+    },
+    {
+      "id": "guide:1292",
+      "kind": "test",
+      "title": "다음 업데이트 예상입니다.",
+      "url": "https://ttugaguide.kr/index.php/guide/1292",
+      "date": "",
+      "summary": "",
+      "rev": "8ec4ccf927e5c2f05253d862",
+      "firstSeen": "2026-12-08T12:23:24.533691+00:00"
+    },
+    {
+      "id": "store:0.53.2",
+      "kind": "store",
+      "title": "App Store 0.53.2 버전 업데이트",
+      "url": "https://apps.apple.com/kr/app/id6741567125",
+      "date": "2026-12-07",
+      "summary": "[신규 내용]\n 1. 신규 바위 속성 타타: 몽당멍, 쫌비 웨이브 전용 스킬 포함.\n 2. 토네이도 작전: 스테이지 3-80 클리어 시 해금, 타타를 합성하고 장치를 활용해 버스 수호.\n 3. 청사진: 캠프 배치를 청사진으로 저장, 공유 및 청사진 광장에 전시 가능.\n 4. 패스 [도시 골드러시]: 퀘스트로 열쇠를 모아 핀볼판 스킨 [낙엽 캐슬] 획득.\n 쫌비 웨이브·아일랜드 골드러시 조정, 유적 탐험 알림 기능 추가, 오류 수정 등을 포함합니다.",
+      "rev": "059dfa8eb822c5b0fa4a92a9",
+      "firstSeen": "2026-12-08T12:23:24.533706+00:00"
+    },
+    {
+      "id": "guide:2607",
+      "kind": "test",
+      "title": "12월 2일 업데이트 예상(테섭패치)",
+      "url": "https://ttugaguide.kr/index.php/guide/2607",
+      "date": "2026-12-02",
+      "summary": "주요 항목 일부 (전체 내용은 원문 참고)\n1.신규 타타\n2. 토네이도 작전\n3.청사진\n4. 타타 수집",
+      "rev": "76d904bac38ea568b8f6e939",
+      "firstSeen": "2026-12-08T12:23:24.533682+00:00"
+    },
+    {
+      "id": "guide:1997",
+      "kind": "test",
+      "title": "11월 18일 업데이트 예상(테섭공개)",
+      "url": "https://ttugaguide.kr/index.php/guide/1997",
+      "date": "2026-11-18",
+      "summary": "주요 항목 일부 (전체 내용은 원문 참고)\n1.신규 타타\n2. 쫌비 웨이브\n3.모험 일지 콘텐츠 추가\n4. 아일랜드 골드러시 총공 취소",
+      "rev": "349cad16cd5b66b98ffc70ac",
+      "firstSeen": "2026-12-08T12:23:24.533686+00:00"
+    },
+    {
+      "id": "guide:1584",
+      "kind": "community",
+      "title": "11월 4일 업데이트 정리(온천,골드러쉬 변경)",
+      "url": "https://ttugaguide.kr/index.php/guide/1584",
+      "date": "2026-11-04",
+      "summary": "주요 항목 일부 (전체 내용은 원문 참고)\n1. 신규 타타 출시\n2. 신규 크로마틱 타타 추가\n3. 신규 로테이션 이벤트 [ 유적탐험 ]추가\n4. 신규 아일랜드 골드러시",
+      "rev": "5cd5d4ccdc1a3c266e8807fd",
+      "firstSeen": "2026-12-08T12:23:24.533689+00:00"
+    },
+    {
+      "id": "guide:608",
+      "kind": "community",
+      "title": "10월7일 버전 업데이트 공지",
+      "url": "https://ttugaguide.kr/index.php/guide/608",
+      "date": "2026-10-07",
+      "summary": "주요 항목 일부 (전체 내용은 원문 참고)\n1. 신규 타타\n- 뒷짐쥐 및 그 후속 진화체들의 좀비 웨이브\n2. 2종 타타 4단계 진화 개방\n- 바위 속성: 뚜로몬 4단계 - 마운틴피어스",
+      "rev": "f8b49a12abe5f1d951f52ba2",
+      "firstSeen": "2026-12-08T12:23:24.533699+00:00"
+    },
+    {
+      "id": "guide:203",
+      "kind": "community",
+      "title": "뚜까펫 서바이벌! 2026년 9월 23일 업데이트!",
+      "url": "https://ttugaguide.kr/index.php/guide/203",
+      "date": "2026-09-23",
+      "summary": "",
+      "rev": "84152c2746cdff8c15a7e04e",
+      "firstSeen": "2026-12-08T12:23:24.533703+00:00"
+    },
+    {
+      "id": "guide:266",
+      "kind": "community",
+      "title": "2026년 9월 23일 쫌비 웨이브 밸런스 패치",
+      "url": "https://ttugaguide.kr/index.php/guide/266",
+      "date": "2026-09-23",
+      "summary": "주요 항목 일부 (전체 내용은 원문 참고)\n-앞으로 타타리가 죽으면 기지에서 에너자이저 100을 환급받음.\n-여기에 이별선물 효과까지 있으면 추가로 40을 받아서 타타리 사망 1마리당 총 140 에너자이저 환급\n-쫌비 웨이브에서 “죽으면 끝”이 아니라 일부러 값싼 전열을 소모하고 다시 재배치하는 운영까지 가능.",
+      "rev": "ed30bf180057a2722a276299",
+      "firstSeen": "2026-12-08T12:23:24.533701+00:00"
+    },
+    {
+      "id": "guide:23",
+      "kind": "community",
+      "title": "뚜까펫 서바이벌! 2026년 9월 9일 업데이트!",
+      "url": "https://ttugaguide.kr/index.php/guide/23",
+      "date": "2026-09-09",
+      "summary": "",
+      "rev": "0c3a0be3d99763a53da8e5c0",
+      "firstSeen": "2026-12-08T12:23:24.533704+00:00"
+    }
+  ]
+}
