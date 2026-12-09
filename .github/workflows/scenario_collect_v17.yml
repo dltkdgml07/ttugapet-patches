@@ -1,0 +1,69 @@
+name: Scenario collection V17 (automatic, review only)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Automatic mode or force full inventory check
+        type: choice
+        options: [auto, full]
+        default: auto
+  schedule:
+    - cron: '20 0,6,12,18 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: scenario-v17-state
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 155
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5' 'Pillow>=10,<13' 'numpy>=1.26,<3' 'opencv-python-headless>=4.9,<5'
+      - name: Load V17 and dedicated state branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          code="$RUNNER_TEMP/scenario_v17"
+          state="$RUNNER_TEMP/scenario_v17_state"
+          unzip -q scenario_v17_runner.zip -d "$code"
+          chmod +x "$code/checkpoint.sh"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          set +e
+          git ls-remote --exit-code --heads origin refs/heads/scenario-data-v17
+          rc=$?
+          set -e
+          if [[ "$rc" == 0 ]]; then
+            git fetch origin refs/heads/scenario-data-v17:refs/remotes/origin/scenario-data-v17
+            git worktree add --detach "$state" refs/remotes/origin/scenario-data-v17
+            test -f "$state/state.json"
+          elif [[ "$rc" == 2 ]]; then
+            git worktree add --detach "$state" HEAD
+            git -C "$state" switch --orphan scenario-data-v17
+            cp -a "$code/seed/." "$state/"
+            "$code/checkpoint.sh" "$state"
+          else
+            echo 'Cannot verify state branch; stopping to avoid data loss' >&2
+            exit 1
+          fi
+      - name: Discover, collect and recognize (unconfirmed candidates)
+        env:
+          MODE: ${{ inputs.mode || 'auto' }}
+        shell: bash
+        run: |
+          code="$RUNNER_TEMP/scenario_v17"
+          python "$code/scenario_v17.py" --state "$RUNNER_TEMP/scenario_v17_state" --assets "$code/assets" --checkpoint "$code/checkpoint.sh" --mode "$MODE"
+      - name: Upload compact diagnostic summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scenario_v17_status
+          path: ${{ runner.temp }}/scenario_v17_state/summary.json
+          if-no-files-found: warn
+          retention-days: 14
