@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: fast_collect = collect first; fast_recognize = recognize backlog; fast_all = both; fast_review = recheck old board-review images; auto = automatic; full = regular full inventory check
+        description: fast_collect = collect first; fast_recognize = recognize backlog; fast_all = both; stage_backfill = stage numbers only; fast_review = recheck old board-review images; auto = automatic; full = regular full inventory check
         type: choice
-        options: [fast_collect, fast_recognize, fast_review, fast_all, auto, full]
+        options: [fast_collect, fast_recognize, fast_review, fast_all, stage_backfill, auto, full]
         default: fast_collect
   schedule:
     - cron: '20 0,6,12,18 * * *'
@@ -82,6 +82,7 @@ jobs:
             fast_collect) seconds=19500; posts=3000; images=0 ;;
             fast_recognize) seconds=19500; posts=0; images=5000 ;;
             fast_review) seconds=19500; posts=0; images=5000; extra+=(--review-backlog) ;;
+            stage_backfill) seconds=19500; posts=0; images=5000; extra+=(--stage-backfill) ;;
             fast_all) seconds=19500; posts=3000; images=5000 ;;
             auto) seconds=7800; posts=120; images=70 ;;
             full) mode=full; seconds=7800; posts=120; images=70 ;;
