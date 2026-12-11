@@ -27,6 +27,8 @@ jobs:
           state="$RUNNER_TEMP/content-state"
           mkdir -p "$rt" "$state" preview-output "$RUNNER_TEMP/scenario-readonly"
           unzip -q content-preview-runtime-v17103.zip -d "$rt"
+          mkdir -p "$RUNNER_TEMP/content-policy"
+          unzip -q content-priority-policy-v17108.zip -d "$RUNNER_TEMP/content-policy"
           git fetch origin refs/heads/scenario-data-v17
           git rev-parse FETCH_HEAD > preview-output/scenario-branch-commit.txt
           git archive FETCH_HEAD state.json images | tar -x -C "$RUNNER_TEMP/scenario-readonly"
@@ -63,6 +65,9 @@ jobs:
           extra=()
           if test -f "$RUNNER_TEMP/content-state-existing"; then extra+=(--existing); fi
           python "$rt/content_preview/persist_live.py" --root "$RUNNER_TEMP/content-state" --runtime "$rt" --state "$RUNNER_TEMP/scenario-readonly" --tiers tiers.json --collection preview-output/raid --output preview-output "${extra[@]}"
+      - name: Generate and preserve development-only priority policy
+        run: |
+          python "$RUNNER_TEMP/content-policy/persist_policy.py" --root "$RUNNER_TEMP/content-state" --policy-path "$RUNNER_TEMP/content-policy/policy.json" --output preview-output
       - name: Commit only the dedicated development branch
         shell: bash
         run: |
@@ -73,7 +78,7 @@ jobs:
           git -C "$state" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C "$state" add -A
           test -z "$(git -C "$state" diff --cached --name-only --diff-filter=D)"
-          test -z "$(git -C "$state" diff --cached --name-only --diff-filter=M -- raw reports candidates scenario-evidence tier-evidence)"
+          test -z "$(git -C "$state" diff --cached --name-only --diff-filter=M -- raw reports candidates scenario-evidence tier-evidence priority-policy-evidence)"
           if ! git -C "$state" diff --cached --quiet; then
             git -C "$state" commit -m 'Update development-only content preview'
           fi
@@ -97,13 +102,16 @@ jobs:
           git -C "$reloaded" fetch "$GITHUB_WORKSPACE" "$commit"
           git -C "$reloaded" checkout --detach FETCH_HEAD
           python "$rt/content_preview/persist_live.py" --existing --root "$reloaded" --runtime "$rt" --state "$RUNNER_TEMP/scenario-readonly" --tiers tiers.json --collection preview-output/raid --output preview-output/reloaded
-          git -C "$reloaded" diff --exit-code -- state.json scenario.json scenario-accepted-additions.json content_preview.json
+          python "$RUNNER_TEMP/content-policy/persist_policy.py" --root "$reloaded" --policy-path "$RUNNER_TEMP/content-policy/policy.json" --output preview-output/reloaded
+          cmp preview-output/priority_policy_preview.json preview-output/reloaded/priority_policy_preview.json
+          test -z "$(git -C "$reloaded" status --porcelain --untracked-files=all)"
+          git -C "$reloaded" diff --exit-code -- state.json scenario.json scenario-accepted-additions.json content_preview.json priority_policy_preview.json
           python - <<'PYCODE'
           import json
           from pathlib import Path
           p=Path('preview-output/transaction-status.json')
           result=json.loads(p.read_text())
-          result.update(remoteStateWriteVerified=True, remoteRoundTripVerified=True, remoteCommit=Path('preview-output/verified-remote-commit.txt').read_text().strip())
+          result.update(remoteStateWriteVerified=True, remoteRoundTripVerified=True, priorityPolicyRoundTripVerified=True, remoteCommit=Path('preview-output/verified-remote-commit.txt').read_text().strip())
           p.write_text(json.dumps(result,indent=2)+'\n')
           PYCODE
       - uses: actions/upload-artifact@v4
