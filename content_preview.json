@@ -7429,6 +7429,10 @@
     "policyApproved": false,
     "accuracyVerified": false,
     "thresholdPct": 10,
+    "sensitivityThresholdPct": [
+      5,
+      15
+    ],
     "guideReference": {
       "patch": "11.18",
       "modified": "11.25",
@@ -7447,13 +7451,23 @@
         "E": 4
       },
       "guideReferenceMatches": 44,
-      "guideReferenceComparable": 66
+      "guideReferenceComparable": 66,
+      "cutoffSensitiveFamilies": 39,
+      "fixedCutoffUncertainFamilies": 19
     },
     "families": [
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 11,
         "grade": "S+",
-        "basis": "guide_element_leader_with_breadth",
+        "basis": "guide_element_leader",
         "breadthTier": "S",
         "mainContents": [
           "scenario",
@@ -7503,6 +7517,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          5
+        ],
         "familyId": 12,
         "grade": "S",
         "basis": "observed_breadth",
@@ -7556,6 +7578,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          4
+        ],
         "familyId": 13,
         "grade": "A",
         "basis": "observed_breadth",
@@ -7589,7 +7619,8 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "jjom": {
             "status": "not_recommended",
@@ -7606,6 +7637,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          2
+        ],
         "familyId": 14,
         "grade": "C",
         "basis": "observed_breadth",
@@ -7658,6 +7697,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 15,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -7706,6 +7753,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          2
+        ],
         "familyId": 16,
         "grade": "영양실조",
         "basis": "guide_early_specialist",
@@ -7754,6 +7809,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          1
+        ],
         "familyId": 17,
         "grade": "영양실조",
         "basis": "guide_early_specialist",
@@ -7797,6 +7860,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          3
+        ],
         "familyId": 18,
         "grade": "B",
         "basis": "observed_breadth",
@@ -7832,13 +7903,15 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "jjom": {
             "status": "recommended",
             "grades": [
               "서폿 A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "alternative",
@@ -7849,6 +7922,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          3
+        ],
         "familyId": 19,
         "grade": "A",
         "basis": "observed_breadth",
@@ -7902,6 +7983,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          5
+        ],
         "familyId": 20,
         "grade": "S",
         "basis": "observed_breadth",
@@ -7953,6 +8042,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 21,
         "grade": "영양실조",
         "basis": "guide_early_specialist",
@@ -7996,6 +8093,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          3
+        ],
         "familyId": 22,
         "grade": "B",
         "basis": "observed_breadth",
@@ -8030,7 +8135,8 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "jjom": {
             "status": "not_recommended",
@@ -8044,6 +8150,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          0
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 23,
         "grade": "E",
         "basis": "guide_low_recommendation",
@@ -8090,6 +8204,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          0
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 24,
         "grade": "E",
         "basis": "guide_low_recommendation",
@@ -8140,9 +8262,17 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 25,
         "grade": "S+",
-        "basis": "guide_element_leader_with_breadth",
+        "basis": "guide_element_leader",
         "breadthTier": "S",
         "mainContents": [
           "scenario",
@@ -8192,6 +8322,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          4
+        ],
         "familyId": 26,
         "grade": "S",
         "basis": "observed_breadth",
@@ -8245,6 +8383,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          3
+        ],
         "familyId": 27,
         "grade": "B",
         "basis": "observed_breadth",
@@ -8279,13 +8425,15 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "jjom": {
             "status": "recommended",
             "grades": [
               "서폿 A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "unrated"
@@ -8293,6 +8441,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          2
+        ],
         "familyId": 28,
         "grade": "C",
         "basis": "observed_breadth",
@@ -8339,6 +8495,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 29,
         "grade": "S",
         "basis": "observed_breadth",
@@ -8391,6 +8555,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 30,
         "grade": "S",
         "basis": "observed_breadth",
@@ -8432,7 +8604,8 @@
             "status": "recommended",
             "grades": [
               "서폿 A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "recommended",
@@ -8443,6 +8616,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          3
+        ],
         "familyId": 31,
         "grade": "A",
         "basis": "observed_breadth",
@@ -8485,7 +8666,8 @@
             "status": "recommended",
             "grades": [
               "서폿 A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "alternative",
@@ -8496,6 +8678,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 32,
         "grade": "E",
         "basis": "guide_low_recommendation",
@@ -8544,6 +8734,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          3
+        ],
         "familyId": 33,
         "grade": "B",
         "basis": "observed_breadth",
@@ -8594,6 +8792,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          4
+        ],
         "familyId": 34,
         "grade": "S",
         "basis": "observed_breadth",
@@ -8634,7 +8840,8 @@
             "status": "recommended",
             "grades": [
               "서폿 A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "recommended",
@@ -8645,6 +8852,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          4
+        ],
         "familyId": 35,
         "grade": "S",
         "basis": "observed_breadth",
@@ -8696,6 +8911,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          3
+        ],
         "familyId": 36,
         "grade": "A",
         "basis": "observed_breadth",
@@ -8748,6 +8971,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 37,
         "grade": "C",
         "basis": "observed_breadth",
@@ -8789,6 +9020,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          4
+        ],
         "familyId": 38,
         "grade": "S",
         "basis": "observed_breadth",
@@ -8840,9 +9079,17 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 39,
         "grade": "S+",
-        "basis": "guide_element_leader_with_breadth",
+        "basis": "guide_element_leader",
         "breadthTier": "S",
         "mainContents": [
           "scenario",
@@ -8892,6 +9139,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          4
+        ],
         "familyId": 40,
         "grade": "S",
         "basis": "observed_breadth",
@@ -8945,6 +9200,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          2
+        ],
         "familyId": 41,
         "grade": "C",
         "basis": "observed_breadth",
@@ -8986,6 +9249,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          1
+        ],
         "familyId": 42,
         "grade": "C",
         "basis": "observed_breadth",
@@ -9034,6 +9305,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 43,
         "grade": "영양실조",
         "basis": "guide_early_specialist",
@@ -9077,6 +9356,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          1
+        ],
         "familyId": 44,
         "grade": "C",
         "basis": "observed_breadth",
@@ -9125,6 +9412,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          2
+        ],
         "familyId": 45,
         "grade": "B",
         "basis": "observed_breadth",
@@ -9176,6 +9471,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 46,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -9225,6 +9528,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          2
+        ],
         "familyId": 47,
         "grade": "B",
         "basis": "observed_breadth",
@@ -9274,9 +9585,17 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 48,
         "grade": "S+",
-        "basis": "guide_element_leader_with_breadth",
+        "basis": "guide_element_leader",
         "breadthTier": "S",
         "mainContents": [
           "scenario",
@@ -9326,6 +9645,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 49,
         "grade": "S",
         "basis": "observed_breadth",
@@ -9361,7 +9688,8 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "jjom": {
             "status": "core",
@@ -9378,6 +9706,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          5
+        ],
         "familyId": 50,
         "grade": "S",
         "basis": "observed_breadth",
@@ -9431,6 +9767,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          3
+        ],
         "familyId": 51,
         "grade": "A",
         "basis": "observed_breadth",
@@ -9484,6 +9828,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          0
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 52,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -9533,6 +9885,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          4
+        ],
         "familyId": 53,
         "grade": "A",
         "basis": "observed_breadth",
@@ -9585,6 +9945,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 54,
         "grade": "S",
         "basis": "observed_breadth",
@@ -9637,6 +10005,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          3
+        ],
         "familyId": 55,
         "grade": "A",
         "basis": "observed_breadth",
@@ -9686,6 +10062,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 56,
         "grade": "영양실조",
         "basis": "guide_early_specialist",
@@ -9729,6 +10113,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          3
+        ],
         "familyId": 57,
         "grade": "A",
         "basis": "observed_breadth",
@@ -9781,6 +10173,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          3
+        ],
         "familyId": 58,
         "grade": "B",
         "basis": "observed_breadth",
@@ -9821,7 +10221,8 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "alternative",
@@ -9832,6 +10233,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          3
+        ],
         "familyId": 59,
         "grade": "C",
         "basis": "observed_breadth",
@@ -9843,9 +10252,7 @@
           "gold",
           "raid"
         ],
-        "unratedContents": [
-          "jjom"
-        ],
+        "unratedContents": [],
         "guideTiers": [
           "B"
         ],
@@ -9871,7 +10278,7 @@
             ]
           },
           "jjom": {
-            "status": "unrated",
+            "status": "not_recommended",
             "grades": [
               "번외"
             ]
@@ -9885,6 +10292,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          3
+        ],
         "familyId": 60,
         "grade": "A",
         "basis": "observed_breadth",
@@ -9934,6 +10349,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 62,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -9943,7 +10366,6 @@
           "raid"
         ],
         "unratedContents": [
-          "jjom",
           "dojo"
         ],
         "guideTiers": [
@@ -9971,7 +10393,7 @@
             ]
           },
           "jjom": {
-            "status": "unrated",
+            "status": "not_recommended",
             "grades": [
               "번외"
             ]
@@ -9982,6 +10404,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          4
+        ],
         "familyId": 63,
         "grade": "B",
         "basis": "observed_breadth",
@@ -10024,7 +10454,8 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "recommended",
@@ -10035,9 +10466,17 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 64,
         "grade": "S+",
-        "basis": "guide_element_leader_with_breadth",
+        "basis": "guide_element_leader",
         "breadthTier": "S",
         "mainContents": [
           "scenario",
@@ -10087,6 +10526,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          2
+        ],
         "familyId": 65,
         "grade": "영양실조",
         "basis": "guide_early_specialist",
@@ -10134,6 +10581,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          4
+        ],
         "familyId": 66,
         "grade": "S",
         "basis": "observed_breadth",
@@ -10187,6 +10642,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 67,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -10238,6 +10701,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 68,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -10289,6 +10760,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          1
+        ],
         "familyId": 69,
         "grade": "C",
         "basis": "observed_breadth",
@@ -10330,6 +10809,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          2
+        ],
         "familyId": 70,
         "grade": "B",
         "basis": "observed_breadth",
@@ -10379,6 +10866,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          3,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          3,
+          3
+        ],
         "familyId": 71,
         "grade": "A",
         "basis": "observed_breadth",
@@ -10429,6 +10924,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          5,
+          5
+        ],
+        "cutoffSensitivityRange": [
+          5,
+          5
+        ],
         "familyId": 72,
         "grade": "S",
         "basis": "observed_breadth",
@@ -10464,13 +10967,15 @@
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "jjom": {
             "status": "recommended",
             "grades": [
               "A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "recommended",
@@ -10481,6 +10986,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          4,
+          4
+        ],
+        "cutoffSensitivityRange": [
+          4,
+          4
+        ],
         "familyId": 73,
         "grade": "S",
         "basis": "observed_breadth",
@@ -10534,6 +11047,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          2
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          2
+        ],
         "familyId": 74,
         "grade": "C",
         "basis": "observed_breadth",
@@ -10584,6 +11105,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 75,
         "grade": "E",
         "basis": "guide_low_recommendation",
@@ -10632,13 +11161,20 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 76,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
         "breadthTier": "D",
         "mainContents": [],
         "secondaryContents": [
-          "jjom",
           "raid",
           "dojo"
         ],
@@ -10670,7 +11206,7 @@
             ]
           },
           "jjom": {
-            "status": "alternative",
+            "status": "not_recommended",
             "grades": [
               "서폿 B"
             ]
@@ -10684,6 +11220,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          2,
+          3
+        ],
+        "cutoffSensitivityRange": [
+          2,
+          3
+        ],
         "familyId": 77,
         "grade": "B",
         "basis": "observed_breadth",
@@ -10737,6 +11281,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          0
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 78,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -10745,7 +11297,6 @@
         "secondaryContents": [],
         "unratedContents": [
           "gold",
-          "jjom",
           "dojo"
         ],
         "guideTiers": [
@@ -10773,7 +11324,7 @@
             ]
           },
           "jjom": {
-            "status": "unrated",
+            "status": "not_recommended",
             "grades": [
               "번외"
             ]
@@ -10784,6 +11335,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          0
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 79,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -10792,7 +11351,6 @@
         "secondaryContents": [],
         "unratedContents": [
           "gold",
-          "jjom",
           "dojo"
         ],
         "guideTiers": [
@@ -10820,7 +11378,7 @@
             ]
           },
           "jjom": {
-            "status": "unrated",
+            "status": "not_recommended",
             "grades": [
               "번외"
             ]
@@ -10831,6 +11389,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          0
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          2
+        ],
         "familyId": 80,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -10879,6 +11445,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          1,
+          1
+        ],
+        "cutoffSensitivityRange": [
+          1,
+          2
+        ],
         "familyId": 81,
         "grade": "C",
         "basis": "observed_breadth",
@@ -10916,7 +11490,8 @@
             "status": "recommended",
             "grades": [
               "서폿 A"
-            ]
+            ],
+            "conditional": true
           },
           "dojo": {
             "status": "unrated"
@@ -10924,6 +11499,14 @@
         }
       },
       {
+        "breadthCountRange": [
+          0,
+          0
+        ],
+        "cutoffSensitivityRange": [
+          0,
+          1
+        ],
         "familyId": 82,
         "grade": "D",
         "basis": "insufficient_positive_evidence",
@@ -10964,10 +11547,10 @@
       }
     ],
     "limitations": [
-      "10% is a proposed sample-adoption criterion, not guide policy or a strength threshold.",
+      "10% is a working sample-adoption criterion, not guide policy or a strength threshold. The sensitivity range uses 5–15% and raid unknown slots, not statistical confidence or measured strength.",
       "Usage combines family members and cannot establish 3T+ strength or 3T→4T improvement.",
       "S+, E and early-specialist labels use guide reference where applicable; they are not independently inferred.",
-      "B/dojo sub and uncertain crossing are secondary evidence, not counted in main breadth; no listing or low sample use is not proof of poor performance.",
+      "Gold A (shield deck) and jjom A/support A (situational) count as conditional recommendations. B and dojo sub are secondary, while jjom support B and extra are negative source labels, not evidence of use. No listing or low sample use is not proof of poor performance.",
       "A tier is a provisional observed-breadth classification, not a measured strength or final recommendation. No global ordinal ranking."
     ]
   }
