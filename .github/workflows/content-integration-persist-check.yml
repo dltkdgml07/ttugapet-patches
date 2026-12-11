@@ -27,8 +27,8 @@ jobs:
           state="$RUNNER_TEMP/content-state"
           mkdir -p "$rt" "$state" preview-output "$RUNNER_TEMP/scenario-readonly"
           unzip -q content-preview-runtime-v17103.zip -d "$rt"
-          mkdir -p "$RUNNER_TEMP/content-policy"
-          unzip -q content-priority-policy-v17108.zip -d "$RUNNER_TEMP/content-policy"
+          cp content-breadth-refresh.py "$rt/content_preview/refresh_preview.py"
+          rm -f "$rt/content_preview/score_preview.py"
           git fetch origin refs/heads/scenario-data-v17
           git rev-parse FETCH_HEAD > preview-output/scenario-branch-commit.txt
           git archive FETCH_HEAD state.json images | tar -x -C "$RUNNER_TEMP/scenario-readonly"
@@ -51,7 +51,7 @@ jobs:
           import json
           from pathlib import Path
           sources = json.loads(Path('tiers.json').read_text(encoding='utf-8')).get('sources', {})
-          required = ('gold', 'jjom', 'dojo')
+          required = ('gold', 'jjom', 'dojo', 'total')
           bad = {key: sources.get(key) for key in required if sources.get(key) != 'ok'}
           if bad:
               raise SystemExit(f'Tier source check failed; leaving previous preview intact: {bad}')
@@ -65,9 +65,20 @@ jobs:
           extra=()
           if test -f "$RUNNER_TEMP/content-state-existing"; then extra+=(--existing); fi
           python "$rt/content_preview/persist_live.py" --root "$RUNNER_TEMP/content-state" --runtime "$rt" --state "$RUNNER_TEMP/scenario-readonly" --tiers tiers.json --collection preview-output/raid --output preview-output "${extra[@]}"
-      - name: Generate and preserve development-only priority policy
+      - name: Remove obsolete derived evaluation only
+        shell: bash
         run: |
-          python "$RUNNER_TEMP/content-policy/persist_policy.py" --root "$RUNNER_TEMP/content-state" --policy-path "$RUNNER_TEMP/content-policy/policy.json" --output preview-output
+          set -euo pipefail
+          state="$RUNNER_TEMP/content-state"
+          python - "$state/content_preview.json" <<'PYCODE'
+          import json, sys
+          p=json.load(open(sys.argv[1],encoding='utf-8'))
+          assert p['schema']=='content_refresh_preview_breadth_v1'
+          assert p['developmentOnly'] and not p['publishUsage']
+          assert p['evaluation']['families'] and 'priorityPreview' not in p and 'sensitivity' not in p
+          PYCODE
+          rm -f -- "$state/priority_policy_preview.json"
+          rm -rf -- "$state/priority-policy-evidence"
       - name: Commit only the dedicated development branch
         shell: bash
         run: |
@@ -77,8 +88,13 @@ jobs:
           git -C "$state" config user.name 'github-actions[bot]'
           git -C "$state" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C "$state" add -A
-          test -z "$(git -C "$state" diff --cached --name-only --diff-filter=D)"
-          test -z "$(git -C "$state" diff --cached --name-only --diff-filter=M -- raw reports candidates scenario-evidence tier-evidence priority-policy-evidence)"
+          python - "$state" <<'PYCODE'
+          import subprocess, sys
+          deleted=subprocess.check_output(['git','-C',sys.argv[1],'diff','--cached','--name-only','--diff-filter=D','-z']).split(b'\0')
+          bad=[x for x in deleted if x and x!=b'priority_policy_preview.json' and not x.startswith(b'priority-policy-evidence/')]
+          if bad: raise SystemExit(f'Unexpected deletion: {bad}')
+          PYCODE
+          test -z "$(git -C "$state" diff --cached --name-only --diff-filter=M -- raw reports candidates scenario-evidence tier-evidence)"
           if ! git -C "$state" diff --cached --quiet; then
             git -C "$state" commit -m 'Update development-only content preview'
           fi
@@ -102,16 +118,17 @@ jobs:
           git -C "$reloaded" fetch "$GITHUB_WORKSPACE" "$commit"
           git -C "$reloaded" checkout --detach FETCH_HEAD
           python "$rt/content_preview/persist_live.py" --existing --root "$reloaded" --runtime "$rt" --state "$RUNNER_TEMP/scenario-readonly" --tiers tiers.json --collection preview-output/raid --output preview-output/reloaded
-          python "$RUNNER_TEMP/content-policy/persist_policy.py" --root "$reloaded" --policy-path "$RUNNER_TEMP/content-policy/policy.json" --output preview-output/reloaded
-          cmp preview-output/priority_policy_preview.json preview-output/reloaded/priority_policy_preview.json
+          cmp preview-output/content_preview.json preview-output/reloaded/content_preview.json
+          test ! -e "$reloaded/priority_policy_preview.json"
+          test ! -e "$reloaded/priority-policy-evidence"
           test -z "$(git -C "$reloaded" status --porcelain --untracked-files=all)"
-          git -C "$reloaded" diff --exit-code -- state.json scenario.json scenario-accepted-additions.json content_preview.json priority_policy_preview.json
+          git -C "$reloaded" diff --exit-code -- state.json scenario.json scenario-accepted-additions.json content_preview.json
           python - <<'PYCODE'
           import json
           from pathlib import Path
           p=Path('preview-output/transaction-status.json')
           result=json.loads(p.read_text())
-          result.update(remoteStateWriteVerified=True, remoteRoundTripVerified=True, priorityPolicyRoundTripVerified=True, remoteCommit=Path('preview-output/verified-remote-commit.txt').read_text().strip())
+          result.update(remoteStateWriteVerified=True, remoteRoundTripVerified=True, breadthEvaluationRoundTripVerified=True, remoteCommit=Path('preview-output/verified-remote-commit.txt').read_text().strip())
           p.write_text(json.dumps(result,indent=2)+'\n')
           PYCODE
       - uses: actions/upload-artifact@v4
