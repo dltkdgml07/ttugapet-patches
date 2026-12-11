@@ -1,0 +1,10 @@
+{
+  "schema": "ttugapet_priority_policy_v1",
+  "approved": false,
+  "weights": {"scenario": 20, "raid": 20, "gold": 20, "jjom": 20, "dojo": 20},
+  "gold": {"S+": 100, "S": 80, "A": 60, "B": 40, "미안 얘들아": 0},
+  "jjom": {"S+": 100, "S": 80, "A": 60, "B": 40, "비추": 0, "서폿 S+": 100, "서폿 A": 60, "서폿 B": 40, "서폿 비추": 0},
+  "dojoMain": 100,
+  "dojoSub": 75,
+  "thresholds": {"S+": 90, "S": 75, "A": 60, "B": 40, "C": 0}
+}

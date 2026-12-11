@@ -1,0 +1,3386 @@
+{
+  "schema": "ttugapet_priority_policy_preview_v1",
+  "developmentOnly": true,
+  "publishUsage": false,
+  "accuracyVerified": false,
+  "approvedWeights": false,
+  "policy": {
+    "schema": "ttugapet_priority_policy_v1",
+    "approved": false,
+    "weights": {
+      "scenario": 20,
+      "raid": 20,
+      "gold": 20,
+      "jjom": 20,
+      "dojo": 20
+    },
+    "gold": {
+      "S+": 100,
+      "S": 80,
+      "A": 60,
+      "B": 40,
+      "미안 얘들아": 0
+    },
+    "jjom": {
+      "S+": 100,
+      "S": 80,
+      "A": 60,
+      "B": 40,
+      "비추": 0,
+      "서폿 S+": 100,
+      "서폿 A": 60,
+      "서폿 B": 40,
+      "서폿 비추": 0
+    },
+    "dojoMain": 100,
+    "dojoSub": 75,
+    "thresholds": {
+      "S+": 90,
+      "S": 75,
+      "A": 60,
+      "B": 40,
+      "C": 0
+    }
+  },
+  "source": {
+    "scenarioBoards": 3103,
+    "raidBoards": 46,
+    "raidUnknownSlots": 4,
+    "tierCheckedAt": "2026-12-10T22:20:28.924478+00:00",
+    "inputSha256": {
+      "scenario": "526fbc98bfa4a5cde065138389fe2ac91254c9d9150957a3af06bb0e4154f9b5",
+      "raid": "0ca468094ca930160887b1e76d40e8db1f8bd1e8562de38a4ee289fdac221f16",
+      "tiers": "8509ecf0abe05dadc0ad4b7df7ca772e89f8885d3ddd9637b91c9036771a3aa7"
+    },
+    "snapshotSha256": "d67c6c0dfe1b6d5eab8217959c325a5f8c521ed426d2d3a2016e5ccf880a0db9",
+    "policySha256": "991933b625ced8905badaaca394593f0deb1e73f25980bdf4c99e73d384c84a0",
+    "evaluationEngineSha256": "4f26a31b45b8f5994abaa5b59d0c3f79a85e8fa5f640b99aabb16b21304feabe"
+  },
+  "summary": {
+    "families": 71,
+    "singleTierWithinModel": 39,
+    "multiplePossibleTiers": 32
+  },
+  "limitations": [
+    "All values are development-only priority proxies, not in-game strength or official tiers.",
+    "Equal weights, guide anchors, dojo sub 75 and tier thresholds are unapproved proposed defaults.",
+    "Usage rates are not population rates; image label error is not included in the ranges.",
+    "Unlisted or unknown grades span 0–100, never assumed to be low. Mixed evolution evaluations span observed anchors.",
+    "Rank ranges are conservative conditional bounds, not necessarily jointly attainable. Sorted by lower bound, not a final ranking."
+  ],
+  "families": [
+    {
+      "familyId": 29,
+      "name": "에그버니",
+      "contentScoreRanges": {
+        "scenario": [
+          93.29680953915566,
+          93.29680953915566
+        ],
+        "raid": [
+          97.82608695652173,
+          97.82608695652173
+        ],
+        "gold": [
+          80,
+          80
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        94.22457929913548,
+        94.22457929913548
+      ],
+      "tierRange": [
+        "S+"
+      ],
+      "conditionalSingleTier": "S+",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        1,
+        1
+      ]
+    },
+    {
+      "familyId": 11,
+      "name": "맨티니",
+      "contentScoreRanges": {
+        "scenario": [
+          89.6229455365775,
+          89.6229455365775
+        ],
+        "raid": [
+          76.08695652173914,
+          78.26086956521739
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        93.14198041166333,
+        93.57676302035898
+      ],
+      "tierRange": [
+        "S+"
+      ],
+      "conditionalSingleTier": "S+",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        2,
+        2
+      ]
+    },
+    {
+      "familyId": 25,
+      "name": "이슬웜",
+      "contentScoreRanges": {
+        "scenario": [
+          86.7869803416049,
+          86.7869803416049
+        ],
+        "raid": [
+          65.21739130434783,
+          69.56521739130434
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        90.40087432919054,
+        91.27043954658185
+      ],
+      "tierRange": [
+        "S+"
+      ],
+      "conditionalSingleTier": "S+",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        3,
+        3
+      ]
+    },
+    {
+      "familyId": 30,
+      "name": "꼬물징어",
+      "contentScoreRanges": {
+        "scenario": [
+          77.05446342249436,
+          77.05446342249436
+        ],
+        "raid": [
+          50.0,
+          56.52173913043478
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        77.41089268449888,
+        78.71524051058583
+      ],
+      "tierRange": [
+        "S"
+      ],
+      "conditionalSingleTier": "S",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        4,
+        4
+      ]
+    },
+    {
+      "familyId": 26,
+      "name": "찌륵뱃",
+      "contentScoreRanges": {
+        "scenario": [
+          37.22204318401547,
+          37.22204318401547
+        ],
+        "raid": [
+          73.91304347826086,
+          73.91304347826086
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        77.22701733245526,
+        77.22701733245526
+      ],
+      "tierRange": [
+        "S"
+      ],
+      "conditionalSingleTier": "S",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        5,
+        5
+      ]
+    },
+    {
+      "familyId": 39,
+      "name": "일렉 파운",
+      "contentScoreRanges": {
+        "scenario": [
+          56.71930389945214,
+          56.71930389945214
+        ],
+        "raid": [
+          15.217391304347828,
+          21.73913043478261
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          80,
+          80
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        70.38733904076,
+        71.69168686684695
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        6,
+        6
+      ]
+    },
+    {
+      "familyId": 40,
+      "name": "볼티언",
+      "contentScoreRanges": {
+        "scenario": [
+          79.27811795037061,
+          79.27811795037061
+        ],
+        "raid": [
+          43.47826086956522,
+          43.47826086956522
+        ],
+        "gold": [
+          80,
+          80
+        ],
+        "jjom": [
+          40,
+          40
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        68.55127576398716,
+        68.55127576398716
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        7,
+        7
+      ]
+    },
+    {
+      "familyId": 73,
+      "name": "분신몽",
+      "contentScoreRanges": {
+        "scenario": [
+          49.854979052529806,
+          49.854979052529806
+        ],
+        "raid": [
+          50.0,
+          52.17391304347826
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          40,
+          40
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        67.97099581050597,
+        68.40577841920161
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        8,
+        8
+      ]
+    },
+    {
+      "familyId": 31,
+      "name": "쉬루미",
+      "contentScoreRanges": {
+        "scenario": [
+          65.90396390589751,
+          65.90396390589751
+        ],
+        "raid": [
+          93.47826086956522,
+          93.47826086956522
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        66.87644495509255,
+        66.87644495509255
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        9,
+        11
+      ]
+    },
+    {
+      "familyId": 54,
+      "name": "꼬집게",
+      "contentScoreRanges": {
+        "scenario": [
+          29.68095391556558,
+          29.68095391556558
+        ],
+        "raid": [
+          21.73913043478261,
+          28.26086956521739
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          80,
+          80
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        66.28401687006964,
+        67.58836469615659
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        9,
+        15
+      ]
+    },
+    {
+      "familyId": 34,
+      "name": "엠버웜",
+      "contentScoreRanges": {
+        "scenario": [
+          77.8923622300999,
+          77.8923622300999
+        ],
+        "raid": [
+          91.30434782608695,
+          91.30434782608695
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        65.83934201123738,
+        65.83934201123738
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        11,
+        16
+      ]
+    },
+    {
+      "familyId": 48,
+      "name": "동글여우",
+      "contentScoreRanges": {
+        "scenario": [
+          17.885916854656784,
+          17.885916854656784
+        ],
+        "raid": [
+          30.434782608695656,
+          36.95652173913043
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          80,
+          80
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        65.66413989267049,
+        66.96848771875744
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        9,
+        16
+      ]
+    },
+    {
+      "familyId": 50,
+      "name": "베이비콘",
+      "contentScoreRanges": {
+        "scenario": [
+          38.67225265871737,
+          38.67225265871737
+        ],
+        "raid": [
+          8.695652173913043,
+          15.217391304347828
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          80,
+          80
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        65.47358096652609,
+        66.77792879261304
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        10,
+        16
+      ]
+    },
+    {
+      "familyId": 64,
+      "name": "돌북이",
+      "contentScoreRanges": {
+        "scenario": [
+          25.620367386400257,
+          25.620367386400257
+        ],
+        "raid": [
+          19.565217391304348,
+          28.26086956521739
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          80,
+          80
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        65.03711695554092,
+        66.77624739032353
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        10,
+        19
+      ]
+    },
+    {
+      "familyId": 12,
+      "name": "공강치",
+      "contentScoreRanges": {
+        "scenario": [
+          12.020625201417982,
+          12.020625201417982
+        ],
+        "raid": [
+          8.695652173913043,
+          15.217391304347828
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        64.14325547506621,
+        65.44760330115317
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        14,
+        23
+      ]
+    },
+    {
+      "familyId": 49,
+      "name": "용과구리",
+      "contentScoreRanges": {
+        "scenario": [
+          31.19561714469868,
+          31.19561714469868
+        ],
+        "raid": [
+          26.08695652173913,
+          32.608695652173914
+        ],
+        "gold": [
+          60,
+          60
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        63.45651473328756,
+        64.76086255937452
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        15,
+        25
+      ]
+    },
+    {
+      "familyId": 20,
+      "name": "잽쉬림",
+      "contentScoreRanges": {
+        "scenario": [
+          6.2520141798259745,
+          6.2520141798259745
+        ],
+        "raid": [
+          28.26086956521739,
+          34.78260869565217
+        ],
+        "gold": [
+          80,
+          80
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        62.902576749008674,
+        64.20692457509563
+      ],
+      "tierRange": [
+        "A"
+      ],
+      "conditionalSingleTier": "A",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        15,
+        25
+      ]
+    },
+    {
+      "familyId": 35,
+      "name": "불꽃댕",
+      "contentScoreRanges": {
+        "scenario": [
+          49.693844666451824,
+          49.693844666451824
+        ],
+        "raid": [
+          43.47826086956522,
+          47.82608695652174
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        58.63442110720341,
+        59.50398632459471
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        18,
+        34
+      ]
+    },
+    {
+      "familyId": 38,
+      "name": "얼음냥",
+      "contentScoreRanges": {
+        "scenario": [
+          58.94295842732839,
+          58.94295842732839
+        ],
+        "raid": [
+          26.08695652173913,
+          32.608695652173914
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        57.0059829898135,
+        58.310330815900464
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        19,
+        36
+      ]
+    },
+    {
+      "familyId": 66,
+      "name": "스톤자드",
+      "contentScoreRanges": {
+        "scenario": [
+          31.93683532065743,
+          31.93683532065743
+        ],
+        "raid": [
+          26.08695652173913,
+          34.78260869565217
+        ],
+        "gold": [
+          80,
+          80
+        ],
+        "jjom": [
+          40,
+          40
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        55.60475836847931,
+        57.34388880326192
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        19,
+        39
+      ]
+    },
+    {
+      "familyId": 72,
+      "name": "동구리",
+      "contentScoreRanges": {
+        "scenario": [
+          29.71318079278118,
+          29.71318079278118
+        ],
+        "raid": [
+          21.73913043478261,
+          30.434782608695656
+        ],
+        "gold": [
+          60,
+          60
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        54.29046224551276,
+        56.029592680295366
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        20,
+        39
+      ]
+    },
+    {
+      "familyId": 36,
+      "name": "블루플릭",
+      "contentScoreRanges": {
+        "scenario": [
+          80.01933612632936,
+          80.01933612632936
+        ],
+        "raid": [
+          34.78260869565217,
+          43.47826086956522
+        ],
+        "gold": [
+          80,
+          80
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        53.96038896439631,
+        55.69951939917891
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        20,
+        39
+      ]
+    },
+    {
+      "familyId": 51,
+      "name": "본투피시",
+      "contentScoreRanges": {
+        "scenario": [
+          18.884950048340315,
+          18.884950048340315
+        ],
+        "raid": [
+          28.26086956521739,
+          34.78260869565217
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        52.42916392271154,
+        53.7335117487985
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        23,
+        41
+      ]
+    },
+    {
+      "familyId": 19,
+      "name": "뜨끈챙",
+      "contentScoreRanges": {
+        "scenario": [
+          18.40154689010635,
+          18.40154689010635
+        ],
+        "raid": [
+          17.391304347826086,
+          26.08695652173913
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        50.15857024758649,
+        51.8977006823691
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        24,
+        45
+      ]
+    },
+    {
+      "familyId": 77,
+      "name": "돌피",
+      "contentScoreRanges": {
+        "scenario": [
+          21.430873348372543,
+          21.430873348372543
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        48.59052249576146,
+        50.32965293054407
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        24,
+        48
+      ]
+    },
+    {
+      "familyId": 53,
+      "name": "썬디",
+      "contentScoreRanges": {
+        "scenario": [
+          32.25910409281341,
+          32.25910409281341
+        ],
+        "raid": [
+          6.521739130434782,
+          13.043478260869565
+        ],
+        "gold": [
+          100,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        47.75616864464964,
+        49.060516470736594
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        25,
+        48
+      ]
+    },
+    {
+      "familyId": 60,
+      "name": "해바라미",
+      "contentScoreRanges": {
+        "scenario": [
+          55.849178214631,
+          55.849178214631
+        ],
+        "raid": [
+          45.65217391304348,
+          50.0
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        40.3002704255349,
+        61.1698356429262
+      ],
+      "tierRange": [
+        "A",
+        "B"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        18,
+        59
+      ]
+    },
+    {
+      "familyId": 18,
+      "name": "사발돈",
+      "contentScoreRanges": {
+        "scenario": [
+          3.222687721559781,
+          3.222687721559781
+        ],
+        "raid": [
+          2.1739130434782608,
+          10.869565217391305
+        ],
+        "gold": [
+          60,
+          60
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        40.07932015300761,
+        41.81845058779022
+      ],
+      "tierRange": [
+        "B"
+      ],
+      "conditionalSingleTier": "B",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        27,
+        59
+      ]
+    },
+    {
+      "familyId": 57,
+      "name": "판꼬물",
+      "contentScoreRanges": {
+        "scenario": [
+          15.049951659684176,
+          15.049951659684176
+        ],
+        "raid": [
+          32.608695652173914,
+          36.95652173913043
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        37.531729462371615,
+        38.40129467976292
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        29,
+        63
+      ]
+    },
+    {
+      "familyId": 13,
+      "name": "앰풀스파",
+      "contentScoreRanges": {
+        "scenario": [
+          5.9619722848855945,
+          5.9619722848855945
+        ],
+        "raid": [
+          13.043478260869565,
+          21.73913043478261
+        ],
+        "gold": [
+          60,
+          60
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        35.80109010915103,
+        37.54022054393364
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        29,
+        65
+      ]
+    },
+    {
+      "familyId": 63,
+      "name": "권랑이",
+      "contentScoreRanges": {
+        "scenario": [
+          6.0264260393167906,
+          6.0264260393167906
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        34.509633033950315,
+        56.248763468732925
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        20,
+        65
+      ]
+    },
+    {
+      "familyId": 71,
+      "name": "동자뱀",
+      "contentScoreRanges": {
+        "scenario": [
+          35.90074121817596,
+          35.90074121817596
+        ],
+        "raid": [
+          23.91304347826087,
+          32.608695652173914
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        31.962756939287367,
+        33.701887374069976
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        32,
+        66
+      ]
+    },
+    {
+      "familyId": 59,
+      "name": "부릅펭",
+      "contentScoreRanges": {
+        "scenario": [
+          6.670963583628747,
+          6.670963583628747
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "unrated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        30.638540542812706,
+        52.377670977595315
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        24,
+        67
+      ]
+    },
+    {
+      "familyId": 58,
+      "name": "어두미",
+      "contentScoreRanges": {
+        "scenario": [
+          5.543022881082823,
+          5.543022881082823
+        ],
+        "raid": [
+          10.869565217391305,
+          17.391304347826086
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        30.282517619694826,
+        31.586865445781783
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        33,
+        67
+      ]
+    },
+    {
+      "familyId": 33,
+      "name": "똑딱부옹",
+      "contentScoreRanges": {
+        "scenario": [
+          7.251047373509507,
+          7.251047373509507
+        ],
+        "raid": [
+          13.043478260869565,
+          21.73913043478261
+        ],
+        "gold": [
+          80,
+          80
+        ],
+        "jjom": [
+          40,
+          40
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        28.058905126875814,
+        49.79803556165842
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        25,
+        68
+      ]
+    },
+    {
+      "familyId": 14,
+      "name": "백꼼",
+      "contentScoreRanges": {
+        "scenario": [
+          21.527553980019338,
+          21.527553980019338
+        ],
+        "raid": [
+          2.1739130434782608,
+          10.869565217391305
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        27.740293404699518,
+        29.479423839482127
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        35,
+        68
+      ]
+    },
+    {
+      "familyId": 55,
+      "name": "이하라이",
+      "contentScoreRanges": {
+        "scenario": [
+          13.696422816629068,
+          13.696422816629068
+        ],
+        "raid": [
+          17.391304347826086,
+          23.91304347826087
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        26.217545432891033,
+        47.52189325897799
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        27,
+        68
+      ]
+    },
+    {
+      "familyId": 76,
+      "name": "노굴",
+      "contentScoreRanges": {
+        "scenario": [
+          1.9013857557202707,
+          1.9013857557202707
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          40,
+          40
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        24.68462497723101,
+        46.42375541201362
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        27,
+        70
+      ]
+    },
+    {
+      "familyId": 47,
+      "name": "포슬양",
+      "contentScoreRanges": {
+        "scenario": [
+          3.0615533354817916,
+          3.0615533354817916
+        ],
+        "raid": [
+          19.565217391304348,
+          26.08695652173913
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        24.525354145357227,
+        25.829701971444184
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        38,
+        70
+      ]
+    },
+    {
+      "familyId": 27,
+      "name": "점반디",
+      "contentScoreRanges": {
+        "scenario": [
+          0.19336126329358685,
+          0.19336126329358685
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          60,
+          60
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        24.038672252658717,
+        45.77780268744132
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        27,
+        70
+      ]
+    },
+    {
+      "familyId": 70,
+      "name": "뿅더지",
+      "contentScoreRanges": {
+        "scenario": [
+          0.9023525620367386,
+          0.9023525620367386
+        ],
+        "raid": [
+          17.391304347826086,
+          26.08695652173913
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        23.658731381972565,
+        65.39786181675517
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        14,
+        70
+      ]
+    },
+    {
+      "familyId": 52,
+      "name": "마네키",
+      "contentScoreRanges": {
+        "scenario": [
+          0.6123106670963584,
+          0.6123106670963584
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          40,
+          40
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        23.122462133419273,
+        24.861592568201882
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        38,
+        70
+      ]
+    },
+    {
+      "familyId": 45,
+      "name": "메롱파카",
+      "contentScoreRanges": {
+        "scenario": [
+          3.4805027392845633,
+          3.4805027392845633
+        ],
+        "raid": [
+          10.869565217391305,
+          19.565217391304348
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          100,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        22.870013591335173,
+        44.60914402611778
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        27,
+        70
+      ]
+    },
+    {
+      "familyId": 74,
+      "name": "무서웡",
+      "contentScoreRanges": {
+        "scenario": [
+          0.6123106670963584,
+          0.6123106670963584
+        ],
+        "raid": [
+          2.1739130434782608,
+          10.869565217391305
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          100,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        20.557244742114925,
+        62.296375176897534
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        18,
+        70
+      ]
+    },
+    {
+      "familyId": 28,
+      "name": "스트배스",
+      "contentScoreRanges": {
+        "scenario": [
+          16.62906864324847,
+          16.62906864324847
+        ],
+        "raid": [
+          8.695652173913043,
+          17.391304347826086
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        20.0649441634323,
+        61.80407459821491
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        18,
+        70
+      ]
+    },
+    {
+      "familyId": 65,
+      "name": "졸음도치",
+      "contentScoreRanges": {
+        "scenario": [
+          5.3818884950048345,
+          5.3818884950048345
+        ],
+        "raid": [
+          17.391304347826086,
+          26.08695652173913
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        19.554638568566183,
+        61.29376900334879
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        18,
+        70
+      ]
+    },
+    {
+      "familyId": 16,
+      "name": "파직갱",
+      "contentScoreRanges": {
+        "scenario": [
+          12.761843377376731,
+          12.761843377376731
+        ],
+        "raid": [
+          6.521739130434782,
+          13.043478260869565
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        18.856716501562303,
+        60.16106432764926
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        18,
+        70
+      ]
+    },
+    {
+      "familyId": 67,
+      "name": "글리트넬",
+      "contentScoreRanges": {
+        "scenario": [
+          2.707057686110216,
+          2.707057686110216
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        16.845759363309,
+        38.58488979809161
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        29,
+        71
+      ]
+    },
+    {
+      "familyId": 46,
+      "name": "찌부리",
+      "contentScoreRanges": {
+        "scenario": [
+          2.2236545278762487,
+          2.2236545278762487
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        16.749078731662205,
+        18.488209166444815
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 0,
+      "conditionalRankRange": [
+        48,
+        71
+      ]
+    },
+    {
+      "familyId": 22,
+      "name": "그린비틀",
+      "contentScoreRanges": {
+        "scenario": [
+          5.607476635514018,
+          5.607476635514018
+        ],
+        "raid": [
+          15.217391304347828,
+          23.91304347826087
+        ],
+        "gold": [
+          60,
+          60
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        16.16497358797237,
+        37.90410402275498
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        29,
+        71
+      ]
+    },
+    {
+      "familyId": 68,
+      "name": "뚜로몬",
+      "contentScoreRanges": {
+        "scenario": [
+          0.12890750886239125,
+          0.12890750886239125
+        ],
+        "raid": [
+          2.1739130434782608,
+          10.869565217391305
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        15.46056411046813,
+        37.199694545250736
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        30,
+        71
+      ]
+    },
+    {
+      "familyId": 24,
+      "name": "아쿠레온",
+      "contentScoreRanges": {
+        "scenario": [
+          0.2578150177247825,
+          0.2578150177247825
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          75,
+          75
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "rated"
+      },
+      "scoreRange": [
+        15.051563003544956,
+        36.790693438327565
+      ],
+      "tierRange": [
+        "C"
+      ],
+      "conditionalSingleTier": "C",
+      "unknownWeightPct": 20,
+      "conditionalRankRange": [
+        30,
+        71
+      ]
+    },
+    {
+      "familyId": 81,
+      "name": "꼬꼬닭",
+      "contentScoreRanges": {
+        "scenario": [
+          0.2578150177247825,
+          0.2578150177247825
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          60,
+          60
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        12.051563003544956,
+        53.790693438327565
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        23,
+        71
+      ]
+    },
+    {
+      "familyId": 80,
+      "name": "플러버",
+      "contentScoreRanges": {
+        "scenario": [
+          5.510796003867226,
+          5.510796003867226
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          40,
+          40
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        9.102159200773446,
+        50.84128963555605
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        24,
+        71
+      ]
+    },
+    {
+      "familyId": 44,
+      "name": "푸슈컹크",
+      "contentScoreRanges": {
+        "scenario": [
+          1.2890750886239124,
+          1.2890750886239124
+        ],
+        "raid": [
+          36.95652173913043,
+          43.47826086956522
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        7.6491193655508685,
+        48.95346719163783
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        25,
+        71
+      ]
+    },
+    {
+      "familyId": 41,
+      "name": "파릇꼬꼬",
+      "contentScoreRanges": {
+        "scenario": [
+          8.701256848211408,
+          8.701256848211408
+        ],
+        "raid": [
+          17.391304347826086,
+          23.91304347826087
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        5.218512239207499,
+        66.52286006529445
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        10,
+        71
+      ]
+    },
+    {
+      "familyId": 42,
+      "name": "따가볼",
+      "contentScoreRanges": {
+        "scenario": [
+          1.3857557202707058,
+          1.3857557202707058
+        ],
+        "raid": [
+          23.91304347826087,
+          28.26086956521739
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        5.059759839706316,
+        45.92932505709762
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        27,
+        71
+      ]
+    },
+    {
+      "familyId": 17,
+      "name": "팡다람",
+      "contentScoreRanges": {
+        "scenario": [
+          1.514663229133097,
+          1.514663229133097
+        ],
+        "raid": [
+          21.73913043478261,
+          30.434782608695656
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        4.650758732783141,
+        66.38988916756576
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        10,
+        71
+      ]
+    },
+    {
+      "familyId": 69,
+      "name": "머드피그",
+      "contentScoreRanges": {
+        "scenario": [
+          3.0937802126973897,
+          3.0937802126973897
+        ],
+        "raid": [
+          15.217391304347828,
+          23.91304347826087
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        3.6622343034090434,
+        65.40136473819165
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        14,
+        71
+      ]
+    },
+    {
+      "familyId": 56,
+      "name": "귤피바라",
+      "contentScoreRanges": {
+        "scenario": [
+          3.319368353206574,
+          3.319368353206574
+        ],
+        "raid": [
+          13.043478260869565,
+          19.565217391304348
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        3.2725693228152277,
+        64.57691714890218
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        15,
+        71
+      ]
+    },
+    {
+      "familyId": 37,
+      "name": "불꽃짹",
+      "contentScoreRanges": {
+        "scenario": [
+          2.35256203673864,
+          2.35256203673864
+        ],
+        "raid": [
+          10.869565217391305,
+          19.565217391304348
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        2.6444254508259886,
+        64.3835558856086
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        15,
+        71
+      ]
+    },
+    {
+      "familyId": 21,
+      "name": "멍둥어",
+      "contentScoreRanges": {
+        "scenario": [
+          4.672897196261682,
+          4.672897196261682
+        ],
+        "raid": [
+          6.521739130434782,
+          13.043478260869565
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        2.238927265339293,
+        63.54327509142625
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        16,
+        71
+      ]
+    },
+    {
+      "familyId": 43,
+      "name": "수줍게",
+      "contentScoreRanges": {
+        "scenario": [
+          2.9648727038349985,
+          2.9648727038349985
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        1.8973223668539563,
+        63.636452801636565
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        16,
+        71
+      ]
+    },
+    {
+      "familyId": 32,
+      "name": "탱글뽁",
+      "contentScoreRanges": {
+        "scenario": [
+          2.3203351595230424,
+          2.3203351595230424
+        ],
+        "raid": [
+          6.521739130434782,
+          15.217391304347828
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        1.768414857991565,
+        43.507545292774175
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        27,
+        71
+      ]
+    },
+    {
+      "familyId": 15,
+      "name": "캐비기니",
+      "contentScoreRanges": {
+        "scenario": [
+          2.513696422816629,
+          2.513696422816629
+        ],
+        "raid": [
+          4.3478260869565215,
+          10.869565217391305
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        1.37230450195463,
+        42.676652328041584
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        27,
+        71
+      ]
+    },
+    {
+      "familyId": 75,
+      "name": "히뽀",
+      "contentScoreRanges": {
+        "scenario": [
+          0.19336126329358685,
+          0.19336126329358685
+        ],
+        "raid": [
+          4.3478260869565215,
+          13.043478260869565
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        0.9082374700500216,
+        42.64736790483263
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        27,
+        71
+      ]
+    },
+    {
+      "familyId": 62,
+      "name": "졸레리",
+      "contentScoreRanges": {
+        "scenario": [
+          0.03222687721559781,
+          0.03222687721559781
+        ],
+        "raid": [
+          4.3478260869565215,
+          13.043478260869565
+        ],
+        "gold": [
+          0,
+          0
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "rated",
+        "jjom": "unrated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        0.8760105928344238,
+        42.615141027617035
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        27,
+        71
+      ]
+    },
+    {
+      "familyId": 78,
+      "name": "뒷짐쥐",
+      "contentScoreRanges": {
+        "scenario": [
+          0.4511762810183693,
+          0.4511762810183693
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "unrated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        0.09023525620367387,
+        61.82936569098628
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        18,
+        71
+      ]
+    },
+    {
+      "familyId": 79,
+      "name": "미니콩",
+      "contentScoreRanges": {
+        "scenario": [
+          0.2578150177247825,
+          0.2578150177247825
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "unrated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        0.05156300354495649,
+        61.790693438327565
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        18,
+        71
+      ]
+    },
+    {
+      "familyId": 82,
+      "name": "몽당멍",
+      "contentScoreRanges": {
+        "scenario": [
+          0.19336126329358685,
+          0.19336126329358685
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          100
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unlisted",
+        "jjom": "unlisted",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        0.03867225265871737,
+        61.77780268744132
+      ],
+      "tierRange": [
+        "A",
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 60,
+      "conditionalRankRange": [
+        18,
+        71
+      ]
+    },
+    {
+      "familyId": 23,
+      "name": "멍무노",
+      "contentScoreRanges": {
+        "scenario": [
+          0.09668063164679343,
+          0.09668063164679343
+        ],
+        "raid": [
+          0.0,
+          8.695652173913043
+        ],
+        "gold": [
+          0,
+          100
+        ],
+        "jjom": [
+          0,
+          0
+        ],
+        "dojo": [
+          0,
+          100
+        ]
+      },
+      "contentStatus": {
+        "scenario": "provisional_observed_usage",
+        "raid": "provisional_observed_usage_range",
+        "gold": "unrated",
+        "jjom": "rated",
+        "dojo": "unlisted"
+      },
+      "scoreRange": [
+        0.019336126329358685,
+        41.758466561111966
+      ],
+      "tierRange": [
+        "B",
+        "C"
+      ],
+      "conditionalSingleTier": null,
+      "unknownWeightPct": 40,
+      "conditionalRankRange": [
+        27,
+        71
+      ]
+    }
+  ]
+}
