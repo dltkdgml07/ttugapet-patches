@@ -1,0 +1,152 @@
+{
+  "schema": "scenario_observed_ledger_v1",
+  "baseFingerprint": "72940c001163a1876797a97b91a724968d60285c34c8622bb2b740581c0b6706",
+  "newRecords": {
+    "082088280db70dbb638bfad12eab81434b2cd3b7019b9c90eb3ffd00fee35e34": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "552e1a61175615a3f943b8013b7bd44e0dbdaa8b82dac5b6c4c1ee90b25f2391"
+    },
+    "16530cbdd280b20fe0b586cc995235806bb69f1c999eba398d7c0e2ab791ee7c": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "5cefe5553ce83a4fc5d0af02a0c27a1b5f494d36b5097bbd60d166652ddb9887"
+    },
+    "1b43ca9bf896fc6496c7392d1bc4da27b3380e7a4cc0812b57dc05f2bd4db347": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "4238412d8ef358e7b5cdfaeec224f59bc7f5a94056aa32ae249c736b362be911"
+    },
+    "350f8582d90645a2ae87824b14f90030b8f52cf70ea1f649399d7315e49da2c3": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "653d2c3340850e22ea73ca6754c6f2902e080ca748b9ba9f7c3e954ccadae650"
+    },
+    "3d44280abe662af60bb9d9888846f2af72b1d5205871dd1f3d0a4ce8e5c09582": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "e9b3d06ca9b84af87709608aa8b51e60bcb7119dd1f357bab775061400005988"
+    },
+    "509113b309ba6d718071ad3f878e4e2826c412c93197c61276186c3ba8366ac5": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "bf3e90c76b63d51ccefdb174a6df07bf9761561eb4a2fdf542163e80e1b4e8e2"
+    },
+    "52b6341c3ce26664f12cc43a86b765ee68cd26c81717e16f769460eefb130dfd": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "41dc173811b2e40f53b762de35cb7c9f1f104c3ef62c22bb4df3ce6688915018"
+    },
+    "69ddab85f1041490fe34c54ab216f679774cfaecfd4cbcaf05ad89924b6102e4": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "54ef3332f30f97b034b0729db60297315989aeaa87aebdb275f1c344688bcfa6"
+    },
+    "7a49a0bd96ad01ee9a013fe2b981abb6cde2947da3f4f7fa447def110fba2ce9": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "82bf097cdcd54c20aea595f14587ff39aa6ce62477309da8b69b7d2faa3a8b66"
+    },
+    "7ea82804aa91499852e720a88bb3b1883921c4cbdd1b5943a418e6d019d8ff91": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "84a3e6101d76cb17c240ab3a828a85b7807aeb7c286e8152d838b6e575d7c8f7"
+    },
+    "917f62c5505e0a8f1216999b3a4d933c56a6359e39ad8317a2a25a4571b5a0ef": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "785fc468f87affdac6ce68ca0d0e7bc99be5dfe1543f61b0a9921bb423f5ae25"
+    },
+    "a24780bf0ab159585d7a2a7516cab71e2195053cf8f5120f689982781acce628": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "743bc3e652bee3353c05025ebeccd459a7e287089698cb734a1aad0810cfe3fd"
+    },
+    "b7ddffea59e56c2b2e602514eb4c5d65f3d716a154931a770b33c0c20f979d26": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "55112c38db164eb95315849c0b0e3d78e9537ae2df63294ea0cf8eb81b965e2f"
+    },
+    "ba3d96c795b4cd6971da7330b46fe81fccbae8dc6b4a1b25d45f20761491dcaa": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "c3f14d1260616dca3e0ac6941fd5eb15268edde73ba8200643fa4b5b75ea3489"
+    },
+    "c146e8713764a2261a2cebf6232f7ebea430fa92bb7f3a474716c30007253cbc": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "c0ba587987fd0fa2b165101eb3c03390ff21c49a160f8302cd2d3c872e9a3d80"
+    },
+    "cec6319950aa7088ef159702a37049bc3d5a3c6aa26af4ea2267f2d92487acbf": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "34ab01a1189b937559f7fe8999f983bca434bf22aa8d3fc3e0bb2314a869bdec"
+    },
+    "e7a51b7f70f28cbb2b4669d64a9991a5d1a9fe766f28e5fe78f51507ace15852": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "52a52d13ef6d96669d789ce9358762046dbaafc6bf11accfe7e79f636ce18d9b"
+    },
+    "fdfe28d6f5f40d80ea8d3ec5c4f2ce2d443d1ea235cfc93d07a0bcf6371a5353": {
+      "labels": null,
+      "status": "pending",
+      "reasons": [
+        "unprocessed_status:pending"
+      ],
+      "recordSha256": "2499231e7bf3ec32abcc4f50b7f2bf0e55e18144a887d9acc60887d0e3eef46e"
+    }
+  },
+  "developmentOnly": true,
+  "publishUsage": false
+}

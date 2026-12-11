@@ -1,0 +1,5533 @@
+{
+  "publishUsage": false,
+  "accuracyVerified": false,
+  "posts": {
+    "138": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png",
+          "sha256": "bb9fb39273db70acb0cbc6a6b2e407d6f2cb9da6d8393c644b67724c5859ed1f",
+          "width": 1024,
+          "height": 903
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/366c7b22f9fcf9de.webp",
+          "sha256": "f8697a7b9aeb60c68d71fd2ed61334ada57150a32c04ee88d2ca2bd0f810c2f3",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/138/view"
+    },
+    "140": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9129e0cf4bfd9014.webp",
+          "sha256": "46f2d93895d5937a0c1dbced618ea7a17de5b17b7333a4702521df8b67cb75e0",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/140/view"
+    },
+    "141": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/6a2fc918810e8ce0.webp",
+          "sha256": "81be7dc43d8866f2af68b05305a4f3a68b5733bfd3e6d58c93af9bd0a817a7e5",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/141/view"
+    },
+    "150": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/06e50a3fb9ec245b.webp",
+          "sha256": "36064fe680e0a1ae640600c154210be95cd1efb6421140f370c49dec3e5acb0d",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/150/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "156": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png",
+          "sha256": "bb9fb39273db70acb0cbc6a6b2e407d6f2cb9da6d8393c644b67724c5859ed1f",
+          "width": 1024,
+          "height": 903
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/80ead6810523b2c7.webp",
+          "sha256": "08bfa4568fc6f0a9ac3e268c9531a148f79df1eb871af1f1330940a86d02cd69",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/156/view"
+    },
+    "163": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/926d613ce7e0e21e.webp",
+          "sha256": "4e47aa6ea6ead372a9cabfc824f1f428aa82c51a480e3297058782cbe5f5c0ff",
+          "width": 793,
+          "height": 565
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp",
+          "sha256": "a33bd7cec7d3111fc32f53c06982b4234b130a55bd281c7cf9f94d1397e37a50",
+          "width": 605,
+          "height": 585
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/53147aff2c68a0bf.webp",
+          "sha256": "448ecf5b3f19ce8b4d54bf7ff8fb537d86c76a15266e91e3ec6c29630c2b7059",
+          "width": 400,
+          "height": 489
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fad7d3727a297423.webp",
+          "sha256": "cb23a091084b7cf58a73bf29430b3bbe9d60766eaef7052cc02db7d95ec8de28",
+          "width": 589,
+          "height": 547
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/37ac715edd15de1d.webp",
+          "sha256": "6081f26742901fab3244507cd175a8f68b36071051033c1e258dbc77a950fa78",
+          "width": 671,
+          "height": 528
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/82a337f21b740a26.webp",
+          "sha256": "e860d5b866229ed56def0cc745f780e5223be7f0f2a1cd2a0a9755fd0fa24845",
+          "width": 678,
+          "height": 578
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp",
+          "sha256": "60fa86318ec99ba147bdcbafb7b7143214db60d739019826058ddfb976f6aba7",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8078c85458d69852.webp",
+          "sha256": "ed22aaa040b523be613f7a1819064331fd7be6121b3e18f99b8aaf5fb88509f0",
+          "width": 520,
+          "height": 430
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp",
+          "sha256": "c481b97b62db0c24539ed5667a2848cf5b41a2c147a752c83418619ff443fdcc",
+          "width": 698,
+          "height": 628
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e7c71441cf6c278.webp",
+          "sha256": "7de6a8210de3d9936eee8c5bc68adbf921c51c4d81b589356a114835c7ab7868",
+          "width": 550,
+          "height": 494
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/f396bd6bcebc017a.png",
+          "sha256": "2914f3c576f82ad1e92b1bbd7cbd36550429c5a97cd5ef41826790301dcfd4ff",
+          "width": 300,
+          "height": 244
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png",
+          "sha256": "9891bdae0f1d4d41a5dbbbf3acb39566975c721789383e915a784b2e5572f13b",
+          "width": 825,
+          "height": 745
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/cb3d3b897259efbc.webp",
+          "sha256": "fc2332f6a0b4f5e0e850083c6689b0e110713f0f8d24c25ac6cd7153fe172ede",
+          "width": 587,
+          "height": 585
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/13af855475102b3f.webp",
+          "sha256": "afde39fa7123295ff579f69de39011470689d2553b6dfb19858418b45e07a798",
+          "width": 643,
+          "height": 541
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/297dede744e9249f.webp",
+          "sha256": "9b0f341b52c18db1f43745194d34285d40481277daa90e64c4f268b7d867e735",
+          "width": 444,
+          "height": 569
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "44",
+          "stage": 1
+        },
+        {
+          "familyId": "31",
+          "stage": 1
+        },
+        {
+          "familyId": "11",
+          "stage": 1
+        },
+        {
+          "familyId": "35",
+          "stage": 1
+        },
+        {
+          "familyId": "17",
+          "stage": 1
+        },
+        {
+          "familyId": "26",
+          "stage": 1
+        },
+        {
+          "familyId": "34",
+          "stage": 2
+        },
+        {
+          "familyId": "48",
+          "stage": 1
+        },
+        {
+          "familyId": "29",
+          "stage": 1
+        },
+        {
+          "familyId": "57",
+          "stage": 1
+        },
+        {
+          "familyId": "20",
+          "stage": 1
+        },
+        {
+          "familyId": "25",
+          "stage": 2
+        },
+        {
+          "familyId": "47",
+          "stage": 1
+        },
+        {
+          "familyId": "36",
+          "stage": 1
+        },
+        {
+          "familyId": "37",
+          "stage": 1
+        }
+      ],
+      "structuredSource": "detail"
+    },
+    "199": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fa8916618ee1c8f0.webp",
+          "sha256": "3a807fc1c8b0261b68de39fbdcfa9f9bd6b540d9a07da28e59c357f1fcb16a36",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073a1d527aade253.webp",
+          "sha256": "96ea6940aa5e3007fd77e3afbdea29024f9b2ad1ea2866e7e00cd7170d15b2c0",
+          "width": 833,
+          "height": 677
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3540bc5cfc36553c.webp",
+          "sha256": "b0329d57ff48d80d2e651cb90cfa5a7daeacc438af960afb844a8b0f78c03151",
+          "width": 263,
+          "height": 203
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9952ab02507f43c3.webp",
+          "sha256": "4d00f1f877e286635aeb88670c79d621e30fc304f6b4ece96b374a98e162bb0a",
+          "width": 762,
+          "height": 756
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp",
+          "sha256": "e184e253dc4db2bf59b16b060a76af5c41d6fb89990f54d5a68f7987c6b36288",
+          "width": 916,
+          "height": 717
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48271685b067e503.webp",
+          "sha256": "a0329a16900015885e90a5932cd9c5df2b36dd97c5426d46277976509d629c6d",
+          "width": 264,
+          "height": 255
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "11",
+          "stage": 2
+        },
+        {
+          "familyId": "53",
+          "stage": 2
+        },
+        {
+          "familyId": "40",
+          "stage": 2
+        },
+        {
+          "familyId": "16",
+          "stage": 2
+        },
+        {
+          "familyId": "46",
+          "stage": 2
+        },
+        {
+          "familyId": "15",
+          "stage": 2
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "50",
+          "stage": 2
+        },
+        {
+          "familyId": "21",
+          "stage": 2
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "47",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 2
+        },
+        {
+          "familyId": "39",
+          "stage": 2
+        },
+        {
+          "familyId": "73",
+          "stage": 2
+        },
+        {
+          "familyId": "57",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 157x181",
+        "unsupported image dimensions 178x149",
+        "unsupported image dimensions 151x157",
+        "unsupported image dimensions 208x175",
+        "unsupported image dimensions 189x150",
+        "unsupported image dimensions 179x185",
+        "unsupported image dimensions 176x173"
+      ]
+    },
+    "241": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/981eb8e4dc04a52f.webp",
+          "sha256": "161620cf61a8e10776aad65658ce599d7a5c2608160b22abd84c35b7068b845f",
+          "width": 329,
+          "height": 714
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/241/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "242": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c4d1101e09bba700.webp",
+          "sha256": "1874784dfe87b3fbfef2d873cc61a9c524f51efa1993bae73eaaf54f0d469273",
+          "width": 325,
+          "height": 711
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/242/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "243": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/45bc4c7023607864.webp",
+          "sha256": "b0dbcbac257df4d30c0b2e6f22bd82b54af406d18a62dc40f4a6edd65fb8bf6a",
+          "width": 327,
+          "height": 715
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/243/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "244": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/56b728b5c5e4f588.webp",
+          "sha256": "c947319a171814a41dbb8e661ef71665e2e5f3a5860a78d68dcecd687a93f73c",
+          "width": 329,
+          "height": 721
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/244/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "264": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1334719fba5b1afc.webp",
+          "sha256": "55e59baa06df8b3b8410f6fe4c1d462f2a688f78260442a10f497fdc825a38d2",
+          "width": 328,
+          "height": 717
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/264/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "265": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48271685b067e503.webp",
+          "sha256": "a0329a16900015885e90a5932cd9c5df2b36dd97c5426d46277976509d629c6d",
+          "width": 264,
+          "height": 255
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png",
+          "sha256": "99cbb82cbce51d891093a8cc0f163c27f43346ff5425de6d3b8765cef5c088b9",
+          "width": 1024,
+          "height": 938
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp",
+          "sha256": "60fa86318ec99ba147bdcbafb7b7143214db60d739019826058ddfb976f6aba7",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp",
+          "sha256": "e184e253dc4db2bf59b16b060a76af5c41d6fb89990f54d5a68f7987c6b36288",
+          "width": 916,
+          "height": 717
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e557fc9a536e4d07.webp",
+          "sha256": "4990341046f3e3a6582343d126951adb0be837c68d5f8c493a35576f03caf6fb",
+          "width": 602,
+          "height": 511
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png",
+          "sha256": "9891bdae0f1d4d41a5dbbbf3acb39566975c721789383e915a784b2e5572f13b",
+          "width": 825,
+          "height": 745
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/238d230f43de110c.webp",
+          "sha256": "65cd95d6fbf2fc8a1c836aaa8f4680b428f977e6343adb4efd62663bfe83247c",
+          "width": 840,
+          "height": 771
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/86dbf18cf06fd46a.webp",
+          "sha256": "2f4808d42ab51b18168a9881321267d49c9a0b881e7cd56ddcf9321166da2dd4",
+          "width": 918,
+          "height": 706
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/5c8235482414d616.webp",
+          "sha256": "1524617c10c03f737be3cfdf520cdfa1e3cdaf006f9790a496ac7c8adb453a26",
+          "width": 760,
+          "height": 796
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "73",
+          "stage": 2
+        },
+        {
+          "familyId": "64",
+          "stage": 2
+        },
+        {
+          "familyId": "66",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 2
+        },
+        {
+          "familyId": "70",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 2
+        },
+        {
+          "familyId": "65",
+          "stage": 2
+        },
+        {
+          "familyId": "76",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 2
+        },
+        {
+          "familyId": "72",
+          "stage": 2
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "67",
+          "stage": 2
+        },
+        {
+          "familyId": "71",
+          "stage": 2
+        },
+        {
+          "familyId": "69",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 183x176",
+        "unsupported image dimensions 157x181",
+        "unsupported image dimensions 188x182",
+        "unsupported image dimensions 209x162",
+        "unsupported image dimensions 128x107"
+      ]
+    },
+    "267": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8baf727c0915333b.webp",
+          "sha256": "c927e88484c547fc9e49ec9778a036165609c2aab380a0131e6b60eba03768f2",
+          "width": 329,
+          "height": 720
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/267/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "307": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d6e1606d7619560e.webp",
+          "sha256": "cad7a501cdbe85e1b5921c4c1799ec70e5e987a49e9268c1faa777fd5b75bcf1",
+          "width": 330,
+          "height": 716
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/307/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "308": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp",
+          "sha256": "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5",
+          "width": 492,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e97155c052b15a13.webp",
+          "sha256": "7d5fbdbe30cd299b44d180f6fa7e6749aac5db18644f86ab3a464a620bf08a8d",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/308/view",
+      "errors": [
+        "unsupported image dimensions 100x100"
+      ]
+    },
+    "325": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e30d1d6228189aa4.png",
+          "sha256": "9c67ffee8227a0674fea1aee3cf1645c9c366ee733f2ebffea43056d9967094c",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/60594819dcd92f6d.webp",
+          "sha256": "bd446685cfeea72d9c8e6d6e6965811fb35708a61bf2d6b41b9ce77f65dfcfa4",
+          "width": 619,
+          "height": 511
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3586a611a8f88c64.webp",
+          "sha256": "a25fd78a17b604da77f8a89a316f911bcae8e2efa7de19fab4d2bb4df38a8b99",
+          "width": 696,
+          "height": 734
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png",
+          "sha256": "b102cc3682662a0589864171f8b870ceb3aa56dff117e8c90f11b1f2593584de",
+          "width": 1024,
+          "height": 983
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4fdad722f8ce8b5b.webp",
+          "sha256": "54bcfb116f389a3a2bd0de9767512c6c8fe5c8bf759b312a0917f2c2649dfa0e",
+          "width": 574,
+          "height": 544
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp",
+          "sha256": "e184e253dc4db2bf59b16b060a76af5c41d6fb89990f54d5a68f7987c6b36288",
+          "width": 916,
+          "height": 717
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp",
+          "sha256": "60fa86318ec99ba147bdcbafb7b7143214db60d739019826058ddfb976f6aba7",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp",
+          "sha256": "c8c64b9bf91cc64cf8e8a3dcf46dbc23ceae7e926df59ba5c53ca4f2fa9986b3",
+          "width": 900,
+          "height": 823
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp",
+          "sha256": "a33bd7cec7d3111fc32f53c06982b4234b130a55bd281c7cf9f94d1397e37a50",
+          "width": 605,
+          "height": 585
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b246cfe904148826.webp",
+          "sha256": "e754182bf462048b663c4c76ece7244df546e2ee2792cc8c451bdcb74b48911e",
+          "width": 772,
+          "height": 616
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3eeba4f4f3bb2990.webp",
+          "sha256": "546004bc24f6a3c339897efc16cc61a1238b20d51e82338e6b63a9f84e5d7890",
+          "width": 681,
+          "height": 844
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png",
+          "sha256": "9891bdae0f1d4d41a5dbbbf3acb39566975c721789383e915a784b2e5572f13b",
+          "width": 825,
+          "height": 745
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/a87df1dd4c32131c.webp",
+          "sha256": "8b3dbaef014b9975133a36f5417960d09b97f5aa954cfba77cac525c1ba724ef",
+          "width": 653,
+          "height": 601
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/69ad62d30bc10b85.webp",
+          "sha256": "18d25f3e5510ee6b398aeb75f55327796e68374468233dc48cb51efa438a98b4",
+          "width": 546,
+          "height": 435
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "60",
+          "stage": 2
+        },
+        {
+          "familyId": "40",
+          "stage": 3
+        },
+        {
+          "familyId": "42",
+          "stage": 1
+        },
+        {
+          "familyId": "29",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 2
+        },
+        {
+          "familyId": "49",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 1
+        },
+        {
+          "familyId": "28",
+          "stage": 2
+        },
+        {
+          "familyId": "45",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 2
+        },
+        {
+          "familyId": "71",
+          "stage": 1
+        },
+        {
+          "familyId": "41",
+          "stage": 2
+        },
+        {
+          "familyId": "22",
+          "stage": 1
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 162x135",
+        "unsupported image dimensions 166x188"
+      ]
+    },
+    "337": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/b243d452502d84ec.webp",
+          "sha256": "eb4c5aca4df25f374dd53e32d5606c807f0dc9889b634ba280dc28883ac67008",
+          "width": 1438,
+          "height": 1478
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e0d609d25733b844.webp",
+          "sha256": "fab65cd744d5d28b56786ca6824a23b164d758c6469bd185e046147fba88d1b2",
+          "width": 300,
+          "height": 276
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e72a489a6b1748ed.webp",
+          "sha256": "f17f43186be861554c28ed90488201875425c9d6169803d3c01b02b3d0bacae5",
+          "width": 738,
+          "height": 1600
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2e1e4a4df6921364.webp",
+          "sha256": "68acadd22494093458581207856639c4a89ab90b9c1e678d26ee1d981174a3e0",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/337/view"
+    },
+    "369": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4c5ec7203fc41275.webp",
+          "sha256": "c92bc38fb58342844047fb0b301240a632d2676c1edd5ba13aae9e961a9d7c0f",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fad7d3727a297423.webp",
+          "sha256": "cb23a091084b7cf58a73bf29430b3bbe9d60766eaef7052cc02db7d95ec8de28",
+          "width": 589,
+          "height": 547
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/13af855475102b3f.webp",
+          "sha256": "afde39fa7123295ff579f69de39011470689d2553b6dfb19858418b45e07a798",
+          "width": 643,
+          "height": 541
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/44d855889bcdb5ae.webp",
+          "sha256": "94e28212acc93611f0196f715bf62d45d4a043e74dedea05f48a48a6865a04f5",
+          "width": 676,
+          "height": 591
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/37c7ca9ff12db34e.webp",
+          "sha256": "227f44af8d59efed4f5f83740035827c0acb9c32832b5e9e0789de4c1d8eae2b",
+          "width": 381,
+          "height": 387
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/efc0fae2eff0fb83.webp",
+          "sha256": "381c9a7a8b8942a0c99e37138d8415ef4ccccca0fe1c718281edd23f22bdc576",
+          "width": 468,
+          "height": 490
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d3e63de0e1d31426.webp",
+          "sha256": "c059df862af86d9b9c65346464490f07399ebae9bced4f403eda8edb4542a53c",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp",
+          "sha256": "c481b97b62db0c24539ed5667a2848cf5b41a2c147a752c83418619ff443fdcc",
+          "width": 698,
+          "height": 628
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/f396bd6bcebc017a.png",
+          "sha256": "2914f3c576f82ad1e92b1bbd7cbd36550429c5a97cd5ef41826790301dcfd4ff",
+          "width": 300,
+          "height": 244
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp",
+          "sha256": "a33bd7cec7d3111fc32f53c06982b4234b130a55bd281c7cf9f94d1397e37a50",
+          "width": 605,
+          "height": 585
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/926d613ce7e0e21e.webp",
+          "sha256": "4e47aa6ea6ead372a9cabfc824f1f428aa82c51a480e3297058782cbe5f5c0ff",
+          "width": 793,
+          "height": 565
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png",
+          "sha256": "e9c30bc1eef56df588cab4afc7fce5c7ce50dc45ee3af5858f4c0e8a3408352b",
+          "width": 800,
+          "height": 834
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8078c85458d69852.webp",
+          "sha256": "ed22aaa040b523be613f7a1819064331fd7be6121b3e18f99b8aaf5fb88509f0",
+          "width": 520,
+          "height": 430
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "51",
+          "stage": 1
+        },
+        {
+          "familyId": "35",
+          "stage": 1
+        },
+        {
+          "familyId": "36",
+          "stage": 1
+        },
+        {
+          "familyId": "63",
+          "stage": 1
+        },
+        {
+          "familyId": "19",
+          "stage": 1
+        },
+        {
+          "familyId": "34",
+          "stage": 1
+        },
+        {
+          "familyId": "32",
+          "stage": 1
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 1
+        },
+        {
+          "familyId": "20",
+          "stage": 1
+        },
+        {
+          "familyId": "31",
+          "stage": 1
+        },
+        {
+          "familyId": "44",
+          "stage": 1
+        },
+        {
+          "familyId": "17",
+          "stage": 2
+        },
+        {
+          "familyId": "37",
+          "stage": 2
+        },
+        {
+          "familyId": "48",
+          "stage": 1
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 191x184"
+      ]
+    },
+    "452": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/a8dbef159e33a398.webp",
+          "sha256": "d8ca354a8bcdf9725671d09151b63c06567a0b7650651cd4f05334031c4cc65a",
+          "width": 728,
+          "height": 556
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4c5ec7203fc41275.webp",
+          "sha256": "c92bc38fb58342844047fb0b301240a632d2676c1edd5ba13aae9e961a9d7c0f",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/448ee994594017b5.webp",
+          "sha256": "7623270ba498dd3aba2fd8f57559a2bd6bded4080f14a3e65ccecdd524fd8d5b",
+          "width": 699,
+          "height": 496
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/614e1c2885734f4f.webp",
+          "sha256": "c8073f2984fd2c27e299410768bdc5fee503be70ba30da4fbbf34b366e82fb8a",
+          "width": 650,
+          "height": 650
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/5a372edd119c82ea.webp",
+          "sha256": "b04344a0b0110933b67630b321cda1cfceaf8b7737a5f3d5997dceb5ab82eb0c",
+          "width": 475,
+          "height": 397
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp",
+          "sha256": "c481b97b62db0c24539ed5667a2848cf5b41a2c147a752c83418619ff443fdcc",
+          "width": 698,
+          "height": 628
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e7b5c10a9931e822.webp",
+          "sha256": "2b00e46b09abe9748219cdc05c5abb77308cbe096dbacf76652bc7f9ae3f88f3",
+          "width": 876,
+          "height": 873
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/efc0fae2eff0fb83.webp",
+          "sha256": "381c9a7a8b8942a0c99e37138d8415ef4ccccca0fe1c718281edd23f22bdc576",
+          "width": 468,
+          "height": 490
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp",
+          "sha256": "a33bd7cec7d3111fc32f53c06982b4234b130a55bd281c7cf9f94d1397e37a50",
+          "width": 605,
+          "height": 585
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/238d230f43de110c.webp",
+          "sha256": "65cd95d6fbf2fc8a1c836aaa8f4680b428f977e6343adb4efd62663bfe83247c",
+          "width": 840,
+          "height": 771
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1d812fdf520a0e2f.webp",
+          "sha256": "f06702b1b8f8b78cf03aa09988d6510f9e02e7a40490df81954f5b88420eb275",
+          "width": 542,
+          "height": 511
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/a87df1dd4c32131c.webp",
+          "sha256": "8b3dbaef014b9975133a36f5417960d09b97f5aa954cfba77cac525c1ba724ef",
+          "width": 653,
+          "height": 601
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/83a4b6500c9f89b3.webp",
+          "sha256": "f099db4d4378efa6b68ae84494d9b29d82ed10b9ae9b241c9e3c3420b6052a27",
+          "width": 726,
+          "height": 1108
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "73",
+          "stage": 1
+        },
+        {
+          "familyId": "65",
+          "stage": 2
+        },
+        {
+          "familyId": "51",
+          "stage": 1
+        },
+        {
+          "familyId": "66",
+          "stage": 1
+        },
+        {
+          "familyId": "75",
+          "stage": 1
+        },
+        {
+          "familyId": "64",
+          "stage": 1
+        },
+        {
+          "familyId": "29",
+          "stage": 1
+        },
+        {
+          "familyId": "74",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 1
+        },
+        {
+          "familyId": "11",
+          "stage": 2
+        },
+        {
+          "familyId": "31",
+          "stage": 1
+        },
+        {
+          "familyId": "72",
+          "stage": 2
+        },
+        {
+          "familyId": "76",
+          "stage": 1
+        },
+        {
+          "familyId": "71",
+          "stage": 1
+        },
+        {
+          "familyId": "69",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 209x162",
+        "unsupported image dimensions 157x181",
+        "unsupported image dimensions 128x107"
+      ]
+    },
+    "602": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c5564a718311eed2.webp",
+          "sha256": "4f16e254ffaebdee8a152bf2ccbcb59c719e7194697dacfd402cbc45df266f9b",
+          "width": 671,
+          "height": 511
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp",
+          "sha256": "2ea713d1c78f38bf1673b2d4f4985fe70a8a48cb753cd450e0abe86fc70c260f",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png",
+          "sha256": "e9c30bc1eef56df588cab4afc7fce5c7ce50dc45ee3af5858f4c0e8a3408352b",
+          "width": 800,
+          "height": 834
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb03ed2bef9c71d7.png",
+          "sha256": "e9f6cf5748fc5550f2b2a93f15d756eddb1cf55227f2b3d78bd01e234b41554c",
+          "width": 804,
+          "height": 635
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp",
+          "sha256": "d7ff71922c16405a183f42c545ad6ff165344efcbb6bcab9f1ab6f3d7382c1b0",
+          "width": 853,
+          "height": 727
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp",
+          "sha256": "9033e7a2b1c18bbe6854d788acfdc8889a06949f55879324e54218d5296f101b",
+          "width": 939,
+          "height": 964
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "19",
+          "stage": 3
+        },
+        {
+          "familyId": "51",
+          "stage": 2
+        },
+        {
+          "familyId": "35",
+          "stage": 2
+        },
+        {
+          "familyId": "17",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "20",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "44",
+          "stage": 2
+        },
+        {
+          "familyId": "36",
+          "stage": 2
+        },
+        {
+          "familyId": "73",
+          "stage": 3
+        },
+        {
+          "familyId": "48",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88",
+        "unsupported image dimensions 219x189",
+        "unsupported image dimensions 216x160",
+        "unsupported image dimensions 144x155"
+      ]
+    },
+    "604": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png",
+          "sha256": "b102cc3682662a0589864171f8b870ceb3aa56dff117e8c90f11b1f2593584de",
+          "width": 1024,
+          "height": 983
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png",
+          "sha256": "99cbb82cbce51d891093a8cc0f163c27f43346ff5425de6d3b8765cef5c088b9",
+          "width": 1024,
+          "height": 938
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp",
+          "sha256": "7e2a6788efab65748487081ffae02aba05f1168de7b9761d55c2337bddf9b5ac",
+          "width": 828,
+          "height": 836
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp",
+          "sha256": "9033e7a2b1c18bbe6854d788acfdc8889a06949f55879324e54218d5296f101b",
+          "width": 939,
+          "height": 964
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e01b8fad7046fd11.webp",
+          "sha256": "53ffbd7ac9fbfd638db653d8dc23a225ea6fbefad8858679976d6a471c8acfe3",
+          "width": 1009,
+          "height": 955
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/608b2b3d36cbb337.png",
+          "sha256": "2e0ac8615545ea89042ed2acc6c068ac038a1767b214aa48f23dcef9dc0022b0",
+          "width": 791,
+          "height": 1013
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9952ab02507f43c3.webp",
+          "sha256": "4d00f1f877e286635aeb88670c79d621e30fc304f6b4ece96b374a98e162bb0a",
+          "width": 762,
+          "height": 756
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp",
+          "sha256": "c8c64b9bf91cc64cf8e8a3dcf46dbc23ceae7e926df59ba5c53ca4f2fa9986b3",
+          "width": 900,
+          "height": 823
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp",
+          "sha256": "737abba2ad1b85b5a7d9c18f439ce179986f310589589f0eb59290dc053635d7",
+          "width": 961,
+          "height": 937
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "40",
+          "stage": 3
+        },
+        {
+          "familyId": "66",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "64",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "73",
+          "stage": 3
+        },
+        {
+          "familyId": "38",
+          "stage": 3
+        },
+        {
+          "familyId": "39",
+          "stage": 3
+        },
+        {
+          "familyId": "47",
+          "stage": 2
+        },
+        {
+          "familyId": "49",
+          "stage": 3
+        },
+        {
+          "familyId": "60",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88"
+      ]
+    },
+    "605": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/608b2b3d36cbb337.png",
+          "sha256": "2e0ac8615545ea89042ed2acc6c068ac038a1767b214aa48f23dcef9dc0022b0",
+          "width": 791,
+          "height": 1013
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png",
+          "sha256": "b102cc3682662a0589864171f8b870ceb3aa56dff117e8c90f11b1f2593584de",
+          "width": 1024,
+          "height": 983
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e01b8fad7046fd11.webp",
+          "sha256": "53ffbd7ac9fbfd638db653d8dc23a225ea6fbefad8858679976d6a471c8acfe3",
+          "width": 1009,
+          "height": 955
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb03ed2bef9c71d7.png",
+          "sha256": "e9f6cf5748fc5550f2b2a93f15d756eddb1cf55227f2b3d78bd01e234b41554c",
+          "width": 804,
+          "height": 635
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png",
+          "sha256": "e9c30bc1eef56df588cab4afc7fce5c7ce50dc45ee3af5858f4c0e8a3408352b",
+          "width": 800,
+          "height": 834
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp",
+          "sha256": "d7ff71922c16405a183f42c545ad6ff165344efcbb6bcab9f1ab6f3d7382c1b0",
+          "width": 853,
+          "height": 727
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48ddaa467f8c9b0b.webp",
+          "sha256": "32985ef79fce862aab0ed97e5c416fca2fe027ae12efcaf265065df37e8f6543",
+          "width": 684,
+          "height": 791
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp",
+          "sha256": "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd",
+          "width": 800,
+          "height": 884
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "39",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "35",
+          "stage": 2
+        },
+        {
+          "familyId": "40",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "38",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "20",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "17",
+          "stage": 2
+        },
+        {
+          "familyId": "44",
+          "stage": 2
+        },
+        {
+          "familyId": "63",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 3
+        },
+        {
+          "familyId": "36",
+          "stage": 2
+        },
+        {
+          "familyId": "48",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88",
+        "unsupported image dimensions 219x189",
+        "unsupported image dimensions 216x160",
+        "unsupported image dimensions 144x155"
+      ]
+    },
+    "656": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/bc9447eccbc00781.png",
+          "sha256": "16e502b0865ec40f78a049236f2d3101865a9d2cec2b197b9f5256295461ff76",
+          "width": 913,
+          "height": 697
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp",
+          "sha256": "9033e7a2b1c18bbe6854d788acfdc8889a06949f55879324e54218d5296f101b",
+          "width": 939,
+          "height": 964
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp",
+          "sha256": "7e2a6788efab65748487081ffae02aba05f1168de7b9761d55c2337bddf9b5ac",
+          "width": 828,
+          "height": 836
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png",
+          "sha256": "99cbb82cbce51d891093a8cc0f163c27f43346ff5425de6d3b8765cef5c088b9",
+          "width": 1024,
+          "height": 938
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/238d230f43de110c.webp",
+          "sha256": "65cd95d6fbf2fc8a1c836aaa8f4680b428f977e6343adb4efd62663bfe83247c",
+          "width": 840,
+          "height": 771
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp",
+          "sha256": "a3144532c1e611ef9db1280233c468873bbbc32d80e0dbb725e935bf8c35fb53",
+          "width": 1024,
+          "height": 874
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/86dbf18cf06fd46a.webp",
+          "sha256": "2f4808d42ab51b18168a9881321267d49c9a0b881e7cd56ddcf9321166da2dd4",
+          "width": 918,
+          "height": 706
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp",
+          "sha256": "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd",
+          "width": 800,
+          "height": 884
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "68",
+          "stage": 2
+        },
+        {
+          "familyId": "65",
+          "stage": 2
+        },
+        {
+          "familyId": "73",
+          "stage": 3
+        },
+        {
+          "familyId": "64",
+          "stage": 3
+        },
+        {
+          "familyId": "66",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "69",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "72",
+          "stage": 2
+        },
+        {
+          "familyId": "70",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "71",
+          "stage": 3
+        },
+        {
+          "familyId": "67",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88",
+        "unsupported image dimensions 209x162",
+        "unsupported image dimensions 128x107",
+        "unsupported image dimensions 188x182"
+      ]
+    },
+    "739": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e5abe0f8b0de8ebc.webp",
+          "sha256": "1c1e2ba4fc28a293bde9c59306ac88a7b8743c09f093832fd26db63ce1da5440",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/214776bd1c4b9dcd.png",
+          "sha256": "9fc015c7ce7c85f6455acef16c79e93adc1475a627fefecb0163f0be313139e2",
+          "width": 1024,
+          "height": 837
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp",
+          "sha256": "737abba2ad1b85b5a7d9c18f439ce179986f310589589f0eb59290dc053635d7",
+          "width": 961,
+          "height": 937
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp",
+          "sha256": "c8c64b9bf91cc64cf8e8a3dcf46dbc23ceae7e926df59ba5c53ca4f2fa9986b3",
+          "width": 900,
+          "height": 823
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp",
+          "sha256": "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd",
+          "width": 800,
+          "height": 884
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp",
+          "sha256": "4fe725c83b8b40b74a6441fd80361dc5a4a7559a7692ae622d210a34a2533b1a",
+          "width": 922,
+          "height": 904
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0b5adf927dc2ab0d.webp",
+          "sha256": "dd326628d2e717b0be4bc6d68e4bde082c3e888ff53b8e38d2891c9305aafec3",
+          "width": 764,
+          "height": 783
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "33",
+          "stage": 2
+        },
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "57",
+          "stage": 2
+        },
+        {
+          "familyId": "22",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "42",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "60",
+          "stage": 3
+        },
+        {
+          "familyId": "49",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 3
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "36",
+          "stage": 3
+        },
+        {
+          "familyId": "41",
+          "stage": 2
+        },
+        {
+          "familyId": "13",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88",
+        "unsupported image dimensions 176x173",
+        "unsupported image dimensions 162x168",
+        "unsupported image dimensions 166x188"
+      ]
+    },
+    "774": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png",
+          "sha256": "bb9fb39273db70acb0cbc6a6b2e407d6f2cb9da6d8393c644b67724c5859ed1f",
+          "width": 1024,
+          "height": 903
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/913ce990c73acbd4.webp",
+          "sha256": "32c0e1eedd644149b986104b9448b2191d1e6a98aca8bfb1ef01debad59e522a",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/774/view"
+    },
+    "849": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/6ee9f17f820b3dd5.webp",
+          "sha256": "04bdda57035ede5d5c1ba6d2c29df0d1797d8880477f919145e546381741024e",
+          "width": 1024,
+          "height": 940
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp",
+          "sha256": "2ea713d1c78f38bf1673b2d4f4985fe70a8a48cb753cd450e0abe86fc70c260f",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp",
+          "sha256": "c687dc360716bc98fac6408e2cd92db70e6900b90d08fb0483aca499cc78df0f",
+          "width": 1024,
+          "height": 1020
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/45f5da5757166e9f.webp",
+          "sha256": "eb0f31e0d1efa76cd6df35370625a8e4f01eb92089cf96f3939bbaf9110c6a81",
+          "width": 640,
+          "height": 793
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e01b8fad7046fd11.webp",
+          "sha256": "53ffbd7ac9fbfd638db653d8dc23a225ea6fbefad8858679976d6a471c8acfe3",
+          "width": 1009,
+          "height": 955
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp",
+          "sha256": "9033e7a2b1c18bbe6854d788acfdc8889a06949f55879324e54218d5296f101b",
+          "width": 939,
+          "height": 964
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e03db564754e19a4.webp",
+          "sha256": "7c87fb2a38384a9a2add4e011e8fbe8ece6bd4d5b593f6e602a74989c9198bbf",
+          "width": 954,
+          "height": 949
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/39bf05cae3e10162.webp",
+          "sha256": "2ee1e475985d65a84f1da8525fd6cae11bb030d073c5792556076046caacc875",
+          "width": 397,
+          "height": 391
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp",
+          "sha256": "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd",
+          "width": 800,
+          "height": 884
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "54",
+          "stage": 3
+        },
+        {
+          "familyId": "51",
+          "stage": 2
+        },
+        {
+          "familyId": "35",
+          "stage": 3
+        },
+        {
+          "familyId": "59",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "56",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "43",
+          "stage": 2
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "38",
+          "stage": 3
+        },
+        {
+          "familyId": "73",
+          "stage": 3
+        },
+        {
+          "familyId": "48",
+          "stage": 3
+        },
+        {
+          "familyId": "77",
+          "stage": 3
+        },
+        {
+          "familyId": "30",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88",
+        "unsupported image dimensions 206x195",
+        "unsupported image dimensions 189x161"
+      ]
+    },
+    "882": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c5564a718311eed2.webp",
+          "sha256": "4f16e254ffaebdee8a152bf2ccbcb59c719e7194697dacfd402cbc45df266f9b",
+          "width": 671,
+          "height": 511
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png",
+          "sha256": "b102cc3682662a0589864171f8b870ceb3aa56dff117e8c90f11b1f2593584de",
+          "width": 1024,
+          "height": 983
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png",
+          "sha256": "96877c530936a827ea89690d61bbc5653a47bdfdf8f3b1411a2a438df06f948d",
+          "width": 1024,
+          "height": 977
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp",
+          "sha256": "c687dc360716bc98fac6408e2cd92db70e6900b90d08fb0483aca499cc78df0f",
+          "width": 1024,
+          "height": 1020
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8017a3ef49848b8c.png",
+          "sha256": "1da51478361c901e7a2b55cc312283f5591ef2b6dde056f8d3318651dc332e02",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp",
+          "sha256": "d7ff71922c16405a183f42c545ad6ff165344efcbb6bcab9f1ab6f3d7382c1b0",
+          "width": 853,
+          "height": 727
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp",
+          "sha256": "4fe725c83b8b40b74a6441fd80361dc5a4a7559a7692ae622d210a34a2533b1a",
+          "width": 922,
+          "height": 904
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/abe6c875c4edea8c.png",
+          "sha256": "b64060dbceceee79bf1d3a92be1bd477acbd2518a6174edad393372cbcbf128d",
+          "width": 1024,
+          "height": 866
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e03db564754e19a4.webp",
+          "sha256": "7c87fb2a38384a9a2add4e011e8fbe8ece6bd4d5b593f6e602a74989c9198bbf",
+          "width": 954,
+          "height": 949
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "19",
+          "stage": 3
+        },
+        {
+          "familyId": "40",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 4
+        },
+        {
+          "familyId": "35",
+          "stage": 3
+        },
+        {
+          "familyId": "32",
+          "stage": 2
+        },
+        {
+          "familyId": "44",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "36",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "20",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "37",
+          "stage": 2
+        },
+        {
+          "familyId": "48",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88",
+        "unsupported image dimensions 191x184"
+      ]
+    },
+    "903": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/af215102f279f8bb.webp",
+          "sha256": "89bea6f85eef9f1147cc61a41bd88288b4891ce7aa8c77a1dfad72b7b91fb0ea",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/903/view"
+    },
+    "955": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/2574a9d39f4668fd.webp",
+          "sha256": "b4dd0ff7f18e2587810b2a1ee7a117f0688aa3f22082bd973257d831d29091a0",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/955/view"
+    },
+    "971": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/448ee994594017b5.webp",
+          "sha256": "7623270ba498dd3aba2fd8f57559a2bd6bded4080f14a3e65ccecdd524fd8d5b",
+          "width": 699,
+          "height": 496
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b90e6b09bd33f612.webp",
+          "sha256": "bb862aace4b793098d00f59075af9116f474c7e73be5030759c293861ff19de0",
+          "width": 296,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp",
+          "sha256": "e184e253dc4db2bf59b16b060a76af5c41d6fb89990f54d5a68f7987c6b36288",
+          "width": 916,
+          "height": 717
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/bdb4c32d9647ba43.webp",
+          "sha256": "76eec23609be256fc7fd7419b0a247bca9c984855c20603274b34e8b9b554ce4",
+          "width": 900,
+          "height": 900
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "66",
+          "stage": 1
+        },
+        {
+          "familyId": "35",
+          "stage": 2
+        },
+        {
+          "familyId": "11",
+          "stage": 2
+        },
+        {
+          "familyId": "60",
+          "stage": 1
+        },
+        {
+          "familyId": "29",
+          "stage": 2
+        },
+        {
+          "familyId": "36",
+          "stage": 2
+        },
+        {
+          "familyId": "39",
+          "stage": 2
+        },
+        {
+          "familyId": "49",
+          "stage": 2
+        },
+        {
+          "familyId": "38",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 219x189",
+        "unsupported image dimensions 157x181",
+        "unsupported image dimensions 216x160",
+        "unsupported image dimensions 179x185",
+        "unsupported image dimensions 171x172",
+        "unsupported image dimensions 162x135"
+      ]
+    },
+    "974": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/ea06a3b112822527.webp",
+          "sha256": "46c6a16b9dfd65d203652b2a2cb05cf0e521dc04f36d4c0b6aa61ce2f1d0388c",
+          "width": 736,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/974/view"
+    },
+    "977": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp",
+          "sha256": "9033e7a2b1c18bbe6854d788acfdc8889a06949f55879324e54218d5296f101b",
+          "width": 939,
+          "height": 964
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp",
+          "sha256": "7e2a6788efab65748487081ffae02aba05f1168de7b9761d55c2337bddf9b5ac",
+          "width": 828,
+          "height": 836
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png",
+          "sha256": "99cbb82cbce51d891093a8cc0f163c27f43346ff5425de6d3b8765cef5c088b9",
+          "width": 1024,
+          "height": 938
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp",
+          "sha256": "a3144532c1e611ef9db1280233c468873bbbc32d80e0dbb725e935bf8c35fb53",
+          "width": 1024,
+          "height": 874
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp",
+          "sha256": "8d9e5b01ee1a13bb1d1249589f9532ae64da6a96a56ecd26c8bb08f812d35cf8",
+          "width": 1171,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp",
+          "sha256": "737abba2ad1b85b5a7d9c18f439ce179986f310589589f0eb59290dc053635d7",
+          "width": 961,
+          "height": 937
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp",
+          "sha256": "7d9ee452d255f46914d5aab278845b551814491fc931a1252690df9aa52eb67e",
+          "width": 1024,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ba4a7712a7a2aab9.png",
+          "sha256": "92af093a45bdb8cc8679793cbf90109d7f4f48c85ae500fb314d9ee1cf4dfee1",
+          "width": 1024,
+          "height": 894
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp",
+          "sha256": "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd",
+          "width": 800,
+          "height": 884
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "73",
+          "stage": 3
+        },
+        {
+          "familyId": "64",
+          "stage": 3
+        },
+        {
+          "familyId": "66",
+          "stage": 3
+        },
+        {
+          "familyId": "65",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "71",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 3
+        },
+        {
+          "familyId": "60",
+          "stage": 3
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "70",
+          "stage": 2
+        },
+        {
+          "familyId": "31",
+          "stage": 3
+        },
+        {
+          "familyId": "72",
+          "stage": 3
+        },
+        {
+          "familyId": "30",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 209x162",
+        "unsupported image dimensions 188x182"
+      ]
+    },
+    "1019": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/a936258256172061.webp",
+          "sha256": "e35d44f75c966a099159a9fcac743ed9599429c47dae58271729a67e76734613",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/1019/view"
+    },
+    "1036": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e5abe0f8b0de8ebc.webp",
+          "sha256": "1c1e2ba4fc28a293bde9c59306ac88a7b8743c09f093832fd26db63ce1da5440",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/214776bd1c4b9dcd.png",
+          "sha256": "9fc015c7ce7c85f6455acef16c79e93adc1475a627fefecb0163f0be313139e2",
+          "width": 1024,
+          "height": 837
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp",
+          "sha256": "737abba2ad1b85b5a7d9c18f439ce179986f310589589f0eb59290dc053635d7",
+          "width": 961,
+          "height": 937
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp",
+          "sha256": "c8c64b9bf91cc64cf8e8a3dcf46dbc23ceae7e926df59ba5c53ca4f2fa9986b3",
+          "width": 900,
+          "height": 823
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp",
+          "sha256": "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd",
+          "width": 800,
+          "height": 884
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp",
+          "sha256": "4fe725c83b8b40b74a6441fd80361dc5a4a7559a7692ae622d210a34a2533b1a",
+          "width": 922,
+          "height": 904
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0b5adf927dc2ab0d.webp",
+          "sha256": "dd326628d2e717b0be4bc6d68e4bde082c3e888ff53b8e38d2891c9305aafec3",
+          "width": 764,
+          "height": 783
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "33",
+          "stage": 2
+        },
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "57",
+          "stage": 2
+        },
+        {
+          "familyId": "22",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "42",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "60",
+          "stage": 3
+        },
+        {
+          "familyId": "49",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 3
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "36",
+          "stage": 3
+        },
+        {
+          "familyId": "41",
+          "stage": 2
+        },
+        {
+          "familyId": "13",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 176x173",
+        "unsupported image dimensions 162x168",
+        "unsupported image dimensions 166x188"
+      ]
+    },
+    "1061": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/72bce4738ca0a1bc.webp",
+          "sha256": "bde0067c5db9fafbb20b6f0bebbf7e724bffbcf7a74ca2d127e0c48c64306bc6",
+          "width": 720,
+          "height": 1560
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/1061/view"
+    },
+    "1144": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fa8916618ee1c8f0.webp",
+          "sha256": "3a807fc1c8b0261b68de39fbdcfa9f9bd6b540d9a07da28e59c357f1fcb16a36",
+          "width": 850,
+          "height": 850
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp",
+          "sha256": "e184e253dc4db2bf59b16b060a76af5c41d6fb89990f54d5a68f7987c6b36288",
+          "width": 916,
+          "height": 717
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp",
+          "sha256": "2ea713d1c78f38bf1673b2d4f4985fe70a8a48cb753cd450e0abe86fc70c260f",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp",
+          "sha256": "60fa86318ec99ba147bdcbafb7b7143214db60d739019826058ddfb976f6aba7",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0373196f654ad11c.webp",
+          "sha256": "59049d2fec423fad34efa695d94da96b0be8c8c0ce947b968e1c80b25f46ecbc",
+          "width": 613,
+          "height": 511
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png",
+          "sha256": "e9c30bc1eef56df588cab4afc7fce5c7ce50dc45ee3af5858f4c0e8a3408352b",
+          "width": 800,
+          "height": 834
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png",
+          "sha256": "9891bdae0f1d4d41a5dbbbf3acb39566975c721789383e915a784b2e5572f13b",
+          "width": 825,
+          "height": 745
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb03ed2bef9c71d7.png",
+          "sha256": "e9f6cf5748fc5550f2b2a93f15d756eddb1cf55227f2b3d78bd01e234b41554c",
+          "width": 804,
+          "height": 635
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp",
+          "sha256": "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3",
+          "width": 739,
+          "height": 766
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3586a611a8f88c64.webp",
+          "sha256": "a25fd78a17b604da77f8a89a316f911bcae8e2efa7de19fab4d2bb4df38a8b99",
+          "width": 696,
+          "height": 734
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp",
+          "sha256": "d7ff71922c16405a183f42c545ad6ff165344efcbb6bcab9f1ab6f3d7382c1b0",
+          "width": 853,
+          "height": 727
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "35",
+          "stage": 2
+        },
+        {
+          "familyId": "11",
+          "stage": 2
+        },
+        {
+          "familyId": "40",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 2
+        },
+        {
+          "familyId": "51",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 2
+        },
+        {
+          "familyId": "19",
+          "stage": 2
+        },
+        {
+          "familyId": "17",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 2
+        },
+        {
+          "familyId": "20",
+          "stage": 2
+        },
+        {
+          "familyId": "31",
+          "stage": 2
+        },
+        {
+          "familyId": "60",
+          "stage": 2
+        },
+        {
+          "familyId": "44",
+          "stage": 2
+        },
+        {
+          "familyId": "36",
+          "stage": 2
+        },
+        {
+          "familyId": "48",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 219x189",
+        "unsupported image dimensions 157x181",
+        "unsupported image dimensions 216x160",
+        "unsupported image dimensions 144x155"
+      ]
+    },
+    "1286": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png",
+          "sha256": "99cbb82cbce51d891093a8cc0f163c27f43346ff5425de6d3b8765cef5c088b9",
+          "width": 1024,
+          "height": 938
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp",
+          "sha256": "2ea713d1c78f38bf1673b2d4f4985fe70a8a48cb753cd450e0abe86fc70c260f",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp",
+          "sha256": "c687dc360716bc98fac6408e2cd92db70e6900b90d08fb0483aca499cc78df0f",
+          "width": 1024,
+          "height": 1020
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/62af1c1780fe8124.webp",
+          "sha256": "1e2d57015a98e97515d43303317b9a5ba5fe226aa907f70a2384472bad102b1b",
+          "width": 1024,
+          "height": 861
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png",
+          "sha256": "96877c530936a827ea89690d61bbc5653a47bdfdf8f3b1411a2a438df06f948d",
+          "width": 1024,
+          "height": 977
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp",
+          "sha256": "7d9ee452d255f46914d5aab278845b551814491fc931a1252690df9aa52eb67e",
+          "width": 1024,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp",
+          "sha256": "d7ff71922c16405a183f42c545ad6ff165344efcbb6bcab9f1ab6f3d7382c1b0",
+          "width": 853,
+          "height": 727
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ace6da187755ff32.webp",
+          "sha256": "42bacd4921a9340037b102c46e21aff79295b1ebf2403f2af7da73f811cfa022",
+          "width": 1024,
+          "height": 905
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/bcb1218989dcaaf2.png",
+          "sha256": "9af825b111ae07cf3030069fdde26cfb6c962d9f18899495f05929cedf2ac978",
+          "width": 1255,
+          "height": 1007
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp",
+          "sha256": "8d9e5b01ee1a13bb1d1249589f9532ae64da6a96a56ecd26c8bb08f812d35cf8",
+          "width": 1171,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp",
+          "sha256": "a3144532c1e611ef9db1280233c468873bbbc32d80e0dbb725e935bf8c35fb53",
+          "width": 1024,
+          "height": 874
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ba4a7712a7a2aab9.png",
+          "sha256": "92af093a45bdb8cc8679793cbf90109d7f4f48c85ae500fb314d9ee1cf4dfee1",
+          "width": 1024,
+          "height": 894
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "66",
+          "stage": 3
+        },
+        {
+          "familyId": "51",
+          "stage": 2
+        },
+        {
+          "familyId": "35",
+          "stage": 3
+        },
+        {
+          "familyId": "55",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 4
+        },
+        {
+          "familyId": "31",
+          "stage": 3
+        },
+        {
+          "familyId": "44",
+          "stage": 2
+        },
+        {
+          "familyId": "73",
+          "stage": 4
+        },
+        {
+          "familyId": "70",
+          "stage": 3
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 3
+        },
+        {
+          "familyId": "71",
+          "stage": 3
+        },
+        {
+          "familyId": "57",
+          "stage": 2
+        },
+        {
+          "familyId": "72",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x88",
+        "unsupported image dimensions 176x173"
+      ]
+    },
+    "1294": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/bdd5db37cb0eb433.webp",
+          "sha256": "92356b6859a26f2c6140f0385a8448a9450123935c5edcdf54adf0d15acacd75",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/1294/view"
+    },
+    "1368": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/10/9cffc8c9af9378b5.webp",
+          "sha256": "6455b6d38639d95b181e39f2af87ccb16ec1ad7ec2c2e694272188bf0bd7fc5f",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/1368/view"
+    },
+    "1556": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0402f9f86a97b80d.webp",
+          "sha256": "003dd85ada966bfea6c49787796d17bb3b68d9e146912ebdb7a7d2d0858e3c66",
+          "width": 1280,
+          "height": 924
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png",
+          "sha256": "96877c530936a827ea89690d61bbc5653a47bdfdf8f3b1411a2a438df06f948d",
+          "width": 1024,
+          "height": 977
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/204b394eccc7c4d8.webp",
+          "sha256": "4192374c1857666006b07c527d9b26fffa5e2d016b2fabba6c30ba0afb99129c",
+          "width": 1024,
+          "height": 863
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0a1f6dc9576d2be3.webp",
+          "sha256": "f7cf462e84a00ce1abe106f19c45e100431c23a5850a5c2a960ee7acf0b8e620",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b5ead914dec98e1.webp",
+          "sha256": "8f3f4be5cd3cb1ba5c3da78c62b7dc4a7e50f836904b341f12ea735d9098f0c9",
+          "width": 300,
+          "height": 239
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp",
+          "sha256": "7d9ee452d255f46914d5aab278845b551814491fc931a1252690df9aa52eb67e",
+          "width": 1024,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png",
+          "sha256": "e9c30bc1eef56df588cab4afc7fce5c7ce50dc45ee3af5858f4c0e8a3408352b",
+          "width": 800,
+          "height": 834
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/abe6c875c4edea8c.png",
+          "sha256": "b64060dbceceee79bf1d3a92be1bd477acbd2518a6174edad393372cbcbf128d",
+          "width": 1024,
+          "height": 866
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp",
+          "sha256": "8d9e5b01ee1a13bb1d1249589f9532ae64da6a96a56ecd26c8bb08f812d35cf8",
+          "width": 1171,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp",
+          "sha256": "4fe725c83b8b40b74a6441fd80361dc5a4a7559a7692ae622d210a34a2533b1a",
+          "width": 922,
+          "height": 904
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "54",
+          "stage": 4
+        },
+        {
+          "familyId": "11",
+          "stage": 4
+        },
+        {
+          "familyId": "35",
+          "stage": 4
+        },
+        {
+          "familyId": "40",
+          "stage": 4
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "51",
+          "stage": 3
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "19",
+          "stage": 4
+        },
+        {
+          "familyId": "48",
+          "stage": 4
+        },
+        {
+          "familyId": "31",
+          "stage": 3
+        },
+        {
+          "familyId": "17",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "20",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 3
+        },
+        {
+          "familyId": "36",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 100x91"
+      ]
+    },
+    "1577": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png",
+          "sha256": "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2",
+          "width": 1614,
+          "height": 1299
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp",
+          "sha256": "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496",
+          "width": 1024,
+          "height": 951
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/28a6720dda4d065b.webp",
+          "sha256": "57ca9940b24f45524e401f65d283f9d569ed2a6c3e88aed4ae0cf2852c597fdd",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/1577/view"
+    },
+    "2719": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png",
+          "sha256": "99cbb82cbce51d891093a8cc0f163c27f43346ff5425de6d3b8765cef5c088b9",
+          "width": 1024,
+          "height": 938
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp",
+          "sha256": "7e2a6788efab65748487081ffae02aba05f1168de7b9761d55c2337bddf9b5ac",
+          "width": 828,
+          "height": 836
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp",
+          "sha256": "9033e7a2b1c18bbe6854d788acfdc8889a06949f55879324e54218d5296f101b",
+          "width": 939,
+          "height": 964
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp",
+          "sha256": "a3144532c1e611ef9db1280233c468873bbbc32d80e0dbb725e935bf8c35fb53",
+          "width": 1024,
+          "height": 874
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp",
+          "sha256": "8d9e5b01ee1a13bb1d1249589f9532ae64da6a96a56ecd26c8bb08f812d35cf8",
+          "width": 1171,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ba4a7712a7a2aab9.png",
+          "sha256": "92af093a45bdb8cc8679793cbf90109d7f4f48c85ae500fb314d9ee1cf4dfee1",
+          "width": 1024,
+          "height": 894
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp",
+          "sha256": "7d9ee452d255f46914d5aab278845b551814491fc931a1252690df9aa52eb67e",
+          "width": 1024,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp",
+          "sha256": "737abba2ad1b85b5a7d9c18f439ce179986f310589589f0eb59290dc053635d7",
+          "width": 961,
+          "height": 937
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp",
+          "sha256": "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd",
+          "width": 800,
+          "height": 884
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "66",
+          "stage": 3
+        },
+        {
+          "familyId": "64",
+          "stage": 3
+        },
+        {
+          "familyId": "73",
+          "stage": 3
+        },
+        {
+          "familyId": "65",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "71",
+          "stage": 3
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "72",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 3
+        },
+        {
+          "familyId": "60",
+          "stage": 3
+        },
+        {
+          "familyId": "69",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 209x162",
+        "unsupported image dimensions 128x107"
+      ]
+    },
+    "2940": {
+      "status": "review",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp",
+          "sha256": "5971d6998972d33b6a2339433b2fa36e0fb344c68a8f8bf0b742c77bde68a3a4",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/c84463d9635bee63.webp",
+          "sha256": "f22e092db64d27ca870b840de58a69b42974285818ff51d8babc7e86510ac483",
+          "width": 738,
+          "height": 1600
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7541c564c15515d1.webp",
+          "sha256": "f2deec7e886648b6defd211384a30e024dd3cfc90e780bf607f88ef54a831373",
+          "width": 738,
+          "height": 1600
+        }
+      ],
+      "structuredError": "404 Client Error: Not Found for url: https://ttugaguide.kr/index.php/strat/raid/2940/view"
+    },
+    "3007": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png",
+          "sha256": "b102cc3682662a0589864171f8b870ceb3aa56dff117e8c90f11b1f2593584de",
+          "width": 1024,
+          "height": 983
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c5564a718311eed2.webp",
+          "sha256": "4f16e254ffaebdee8a152bf2ccbcb59c719e7194697dacfd402cbc45df266f9b",
+          "width": 671,
+          "height": 511
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp",
+          "sha256": "c687dc360716bc98fac6408e2cd92db70e6900b90d08fb0483aca499cc78df0f",
+          "width": 1024,
+          "height": 1020
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8017a3ef49848b8c.png",
+          "sha256": "1da51478361c901e7a2b55cc312283f5591ef2b6dde056f8d3318651dc332e02",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48e1c506136e876f.webp",
+          "sha256": "cb5d80142de646bc76c9774f5423ec0343b75e41bc4e6ff6aaff1cb8ac33bff0",
+          "width": 985,
+          "height": 919
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp",
+          "sha256": "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1",
+          "width": 983,
+          "height": 895
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp",
+          "sha256": "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43",
+          "width": 925,
+          "height": 785
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp",
+          "sha256": "d7ff71922c16405a183f42c545ad6ff165344efcbb6bcab9f1ab6f3d7382c1b0",
+          "width": 853,
+          "height": 727
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp",
+          "sha256": "4fe725c83b8b40b74a6441fd80361dc5a4a7559a7692ae622d210a34a2533b1a",
+          "width": 922,
+          "height": 904
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp",
+          "sha256": "7d9ee452d255f46914d5aab278845b551814491fc931a1252690df9aa52eb67e",
+          "width": 1024,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/62af1c1780fe8124.webp",
+          "sha256": "1e2d57015a98e97515d43303317b9a5ba5fe226aa907f70a2384472bad102b1b",
+          "width": 1024,
+          "height": 861
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "40",
+          "stage": 3
+        },
+        {
+          "familyId": "19",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "35",
+          "stage": 3
+        },
+        {
+          "familyId": "32",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "63",
+          "stage": 3
+        },
+        {
+          "familyId": "34",
+          "stage": 3
+        },
+        {
+          "familyId": "26",
+          "stage": 2
+        },
+        {
+          "familyId": "44",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "36",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 3
+        },
+        {
+          "familyId": "55",
+          "stage": 3
+        },
+        {
+          "familyId": "37",
+          "stage": 2
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 191x184"
+      ]
+    },
+    "3418": {
+      "status": "structured_candidate",
+      "images": [
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png",
+          "sha256": "b102cc3682662a0589864171f8b870ceb3aa56dff117e8c90f11b1f2593584de",
+          "width": 1024,
+          "height": 983
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp",
+          "sha256": "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3",
+          "width": 1001,
+          "height": 987
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png",
+          "sha256": "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35",
+          "width": 1024,
+          "height": 833
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/792eef91807e05f9.png",
+          "sha256": "a4136de6a10e820c703ecda3cda2e543e3f2f7a5926061c2bf31478182c91df0",
+          "width": 761,
+          "height": 737
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp",
+          "sha256": "60fa86318ec99ba147bdcbafb7b7143214db60d739019826058ddfb976f6aba7",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3eeba4f4f3bb2990.webp",
+          "sha256": "546004bc24f6a3c339897efc16cc61a1238b20d51e82338e6b63a9f84e5d7890",
+          "width": 681,
+          "height": 844
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp",
+          "sha256": "c8c64b9bf91cc64cf8e8a3dcf46dbc23ceae7e926df59ba5c53ca4f2fa9986b3",
+          "width": 900,
+          "height": 823
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp",
+          "sha256": "7d9ee452d255f46914d5aab278845b551814491fc931a1252690df9aa52eb67e",
+          "width": 1024,
+          "height": 943
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e5abe0f8b0de8ebc.webp",
+          "sha256": "1c1e2ba4fc28a293bde9c59306ac88a7b8743c09f093832fd26db63ce1da5440",
+          "width": 300,
+          "height": 300
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp",
+          "sha256": "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f",
+          "width": 1024,
+          "height": 936
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp",
+          "sha256": "4fe725c83b8b40b74a6441fd80361dc5a4a7559a7692ae622d210a34a2533b1a",
+          "width": 922,
+          "height": 904
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp",
+          "sha256": "737abba2ad1b85b5a7d9c18f439ce179986f310589589f0eb59290dc053635d7",
+          "width": 961,
+          "height": 937
+        },
+        {
+          "url": "https://ttugaguide.kr/index.php/uploads/2026/12/e6486ada34834f3a.webp",
+          "sha256": "66b5d8e87c497538263993e95205e6aa8bd9cf3b1b060c53f21f427dd26426f3",
+          "width": 768,
+          "height": 1344
+        }
+      ],
+      "slots": [
+        {
+          "familyId": "40",
+          "stage": 3
+        },
+        {
+          "familyId": "11",
+          "stage": 3
+        },
+        {
+          "familyId": "22",
+          "stage": 2
+        },
+        {
+          "familyId": "29",
+          "stage": 3
+        },
+        {
+          "familyId": "42",
+          "stage": 2
+        },
+        {
+          "familyId": "34",
+          "stage": 2
+        },
+        {
+          "familyId": "45",
+          "stage": 2
+        },
+        {
+          "familyId": "49",
+          "stage": 3
+        },
+        {
+          "familyId": "31",
+          "stage": 3
+        },
+        {
+          "familyId": "41",
+          "stage": 2
+        },
+        {
+          "familyId": "33",
+          "stage": 2
+        },
+        {
+          "familyId": "30",
+          "stage": 2
+        },
+        {
+          "familyId": "25",
+          "stage": 3
+        },
+        {
+          "familyId": "36",
+          "stage": 3
+        },
+        {
+          "familyId": "60",
+          "stage": 3
+        }
+      ],
+      "structuredSource": "detail",
+      "errors": [
+        "unsupported image dimensions 162x168",
+        "unsupported image dimensions 166x188",
+        "unsupported image dimensions 162x135"
+      ]
+    }
+  },
+  "errors": [],
+  "pages": [
+    {
+      "page": 1,
+      "ids": [
+        141,
+        199,
+        369,
+        1036,
+        1294,
+        3007,
+        2940,
+        1061,
+        849,
+        605,
+        602,
+        241,
+        150,
+        138,
+        955,
+        243,
+        1577,
+        1556,
+        1144,
+        903,
+        882,
+        244
+      ]
+    },
+    {
+      "page": 2,
+      "ids": [
+        141,
+        199,
+        369,
+        1036,
+        1294,
+        163,
+        156,
+        3418,
+        2719,
+        1368,
+        1019,
+        971,
+        774,
+        739,
+        656,
+        337,
+        325,
+        308,
+        307,
+        242,
+        140,
+        1286,
+        977
+      ]
+    },
+    {
+      "page": 3,
+      "ids": [
+        141,
+        199,
+        369,
+        1036,
+        1294,
+        974,
+        604,
+        452,
+        267,
+        265,
+        264
+      ]
+    },
+    {
+      "page": 4,
+      "ids": [
+        141,
+        199,
+        369,
+        1036,
+        1294
+      ]
+    },
+    {
+      "page": 5,
+      "ids": [
+        141,
+        199,
+        369,
+        1036,
+        1294
+      ]
+    }
+  ],
+  "htmlSources": {
+    "https://ttugaguide.kr/index.php/strat?kind=raid&view=table&page=1": "8bea06a97b9bcf3a3e38f5832ae03b73d468a1a26af792872fceac19b3247ab0",
+    "https://ttugaguide.kr/index.php/strat?kind=raid&view=table&page=2": "fb833954a5cbdf5a060d1a28d47f2334f0664aec78761ba3f772f78c7ba2ca16",
+    "https://ttugaguide.kr/index.php/strat?kind=raid&view=table&page=3": "5191621dbbc66d7344892371bc5da8bf7d37645a38a4fd346aa08d198ea0c5ff",
+    "https://ttugaguide.kr/index.php/strat?kind=raid&view=table&page=4": "b44b56aa448fdc263de8379566b9e58f24ed426b0ab5395be78fdb6acdfc2f65",
+    "https://ttugaguide.kr/index.php/strat?kind=raid&view=table&page=5": "a3e4159844c4096f960b2406b4e9c487c9f356ad6e55ea8ae9cda2232b17aae4",
+    "https://ttugaguide.kr/index.php/strat/raid/138": "37ab09b6e7cb44ca52b233e43be15db98a9181cd734915457191d116ff48f1a1",
+    "https://ttugaguide.kr/index.php/strat/raid/140": "433e687526cfed15f3853759d1476313e079afb37490a1ec4c88ed311685cc0a",
+    "https://ttugaguide.kr/index.php/strat/raid/141": "c65625f699b1494d50a0cc40dc8a1863bc4768f27d3c5c73df66b832db2f1cd4",
+    "https://ttugaguide.kr/index.php/strat/raid/150": "1a1f06cf5a9eec8b4f9962829fa44cd57c48046740025307a31abefc14f26188",
+    "https://ttugaguide.kr/index.php/strat/raid/156": "67612b93c13658d9af5bea96b29c371373b58f4ee4b3c1e5bc6ada0af060c543",
+    "https://ttugaguide.kr/index.php/strat/raid/163": "1a4dc7a882a01dd8e1a33f071665870bbdeca731948f5eb08af0100cfe0eaa85",
+    "https://ttugaguide.kr/index.php/strat/raid/199": "a26f17866bc4386203f4d21b3ef8d4bc273e3af0f00f81deb195f2bb6a2915de",
+    "https://ttugaguide.kr/index.php/strat/raid/241": "a560378a33ace88455994d4257f583e14e31ef0f0f2c944a84cfd48731731f94",
+    "https://ttugaguide.kr/index.php/strat/raid/242": "c5f812fd1bc6ec039014d18a01a08e734211f2b44c85b41e0313083a06de8c1a",
+    "https://ttugaguide.kr/index.php/strat/raid/243": "2e0610c292bcd82b8edf83e71acbb2df305b84ce775a76df5f367bb9b277eaaf",
+    "https://ttugaguide.kr/index.php/strat/raid/244": "aa660a687e0c921acf26095936eb8b7de2f098d9b31d6d114013ecd3b9171155",
+    "https://ttugaguide.kr/index.php/strat/raid/264": "cb41d27f63eec5f3c635fef6a3d8b46660fae1713d28d56d0c6f2f16a5291917",
+    "https://ttugaguide.kr/index.php/strat/raid/265": "3a7b70cb3f226ce86086562fb60d787f013a568f397a5de2f808a7d1a9c2be1d",
+    "https://ttugaguide.kr/index.php/strat/raid/267": "09199123cdd7d60de36e75a1273e9e5e51dabb7e387eacb6ae47a7015a57605c",
+    "https://ttugaguide.kr/index.php/strat/raid/307": "7b83657104abc7f8b7fe4b8b6fdfa84465dab1d9437f1828bac0275ddabfefcb",
+    "https://ttugaguide.kr/index.php/strat/raid/308": "ef7177da2fe600db4993cdc283d46514685120ac486d1ee7f28d5b90f82213b5",
+    "https://ttugaguide.kr/index.php/strat/raid/325": "6091d64fd5ed34130092afe12620db33a05f9ebcdacb576318590876e0bc6afb",
+    "https://ttugaguide.kr/index.php/strat/raid/337": "62849a662874dee61af5b8c0c2030f6366b9e47bd132227c63370ecbf84602ea",
+    "https://ttugaguide.kr/index.php/strat/raid/369": "6d980bb724d4a16d525759fc686b6d89f0f8b092b88502dd3991e3df5c2822b5",
+    "https://ttugaguide.kr/index.php/strat/raid/452": "43e982167ca7292a4c66e2d366b1e10ebcc65a0ba390d0b18d3e6646b829e0f6",
+    "https://ttugaguide.kr/index.php/strat/raid/602": "eb2286f7563a109f9712f617021b7ae0065d6eccafac3eb06578c3b0176bce0e",
+    "https://ttugaguide.kr/index.php/strat/raid/604": "3cd03a3222831d1d2c8a9de9ebef1aa16de981142020b5b5f8faa175598d128f",
+    "https://ttugaguide.kr/index.php/strat/raid/605": "a749d4589781a2f7fdbb35821143e9cdcd05032b4ad99e2c410da152409a7e1d",
+    "https://ttugaguide.kr/index.php/strat/raid/656": "ae5928388e5c8a7709439acc97cd95d95c4dddab5b162e22bafafbab6ca5b91f",
+    "https://ttugaguide.kr/index.php/strat/raid/739": "c7a4f3e16040f046fb79b4eabaca6ba52fdf2a3631135502959d7609d2ac7fc8",
+    "https://ttugaguide.kr/index.php/strat/raid/774": "5948530f5cfa388fc11e336a57d74959b2bb9cd2ff6374f2a4db29fd29b2ce0d",
+    "https://ttugaguide.kr/index.php/strat/raid/849": "f32004164982190ab9bb1c0445f15f43b08b86adc90f713b54c72ac900d91390",
+    "https://ttugaguide.kr/index.php/strat/raid/882": "7ac77f9447aee96737c58cb466e796785c6f875a916403c4bb8f560737836705",
+    "https://ttugaguide.kr/index.php/strat/raid/903": "03fbeabdc6149f94895eb9bcf7a2d5bb7baf629817ab066bc2e408a3fb8d7132",
+    "https://ttugaguide.kr/index.php/strat/raid/955": "9d6601789ed67fe57913c7b668504c727cbdc29b4e8442c3c091b11231e14048",
+    "https://ttugaguide.kr/index.php/strat/raid/971": "76df213b3f77af60667c2464cfa30747c54b8a78dd4bee6c34bdac4b8ee47d51",
+    "https://ttugaguide.kr/index.php/strat/raid/974": "db808e74e95ee76d33f535c0faf15b5f16572ee0b3cf369fc3885356c6254821",
+    "https://ttugaguide.kr/index.php/strat/raid/977": "b53f1b013f28f1512ea65638f8ff949c0956ab29aac19f6504a5bf9efec4fcd5",
+    "https://ttugaguide.kr/index.php/strat/raid/1019": "fa3192a0f2de6c42348cb58695712fcb0041bd2ed02bbab1071363391f72c31a",
+    "https://ttugaguide.kr/index.php/strat/raid/1036": "9508ebe376e577be125ac8e5e3033baa959cd825aea5b18db8962c53821bdddb",
+    "https://ttugaguide.kr/index.php/strat/raid/1061": "0d8fe2638f889b94a3773bc44a0d7edb126747c195d07b9b0003ed3d530d4d14",
+    "https://ttugaguide.kr/index.php/strat/raid/1144": "fa99beb4fba38316e19c4d1da15011e11e5e83046cac1686acc38bedb2adfd81",
+    "https://ttugaguide.kr/index.php/strat/raid/1286": "3cef7ef88cbd5f0225c8dcd5925e3592bda4d4cbeab5e3f3228428ad22c55728",
+    "https://ttugaguide.kr/index.php/strat/raid/1294": "1071e00b3bd34338db70b281180702c25e51d9048a01d8d78bba2b085a256382",
+    "https://ttugaguide.kr/index.php/strat/raid/1368": "a74e8921ead1db8bd72549c24667011703a7d88d2d25ebec4a20ec943fe4e889",
+    "https://ttugaguide.kr/index.php/strat/raid/1556": "a654856e1334d335379d6faa6602e69c789ab3a63a5432dd81e757837da00388",
+    "https://ttugaguide.kr/index.php/strat/raid/1577": "964ac0afc8a39eedff516b545798663af15d7ec40895b3372533253267d6e630",
+    "https://ttugaguide.kr/index.php/strat/raid/2719": "8a8d6473305530a64917901714df4b8518543dcac5d20ee22480ec527ba58059",
+    "https://ttugaguide.kr/index.php/strat/raid/2940": "e74292ff19f68017e3370a457ceed31e96087d2a5efea16ef5d5f4976c54093b",
+    "https://ttugaguide.kr/index.php/strat/raid/3007": "241442d5967e58ce0a63ec93a37d72f1538e6fce3d33b978df7029b8061170d9",
+    "https://ttugaguide.kr/index.php/strat/raid/3418": "6a8b06c7f77a7e5bd6dba0aec8198ed0b07c8d6245a71ae6a8691ef52a6e9c6d"
+  },
+  "imageIndex": {
+    "bb9fb39273db70acb0cbc6a6b2e407d6f2cb9da6d8393c644b67724c5859ed1f": [
+      {
+        "postId": "138",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png"
+      },
+      {
+        "postId": "156",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png"
+      },
+      {
+        "postId": "774",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png"
+      }
+    ],
+    "f8697a7b9aeb60c68d71fd2ed61334ada57150a32c04ee88d2ca2bd0f810c2f3": [
+      {
+        "postId": "138",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/366c7b22f9fcf9de.webp"
+      }
+    ],
+    "0c76b18e29e3ba304a09e7787de2feaceebf5258182ee26a2baa235783845dc2": [
+      {
+        "postId": "140",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "141",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "903",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "955",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "1019",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "1061",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "1294",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "1368",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      },
+      {
+        "postId": "1577",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7ad54bbbd8f5438b.png"
+      }
+    ],
+    "9260b7d6c98e6d8e85d6eed545cc6bcf3e1b39392bfa213853d0dd2206ec6496": [
+      {
+        "postId": "140",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "141",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "903",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "955",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "1019",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "1061",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "1294",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "1368",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      },
+      {
+        "postId": "1577",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp"
+      }
+    ],
+    "46f2d93895d5937a0c1dbced618ea7a17de5b17b7333a4702521df8b67cb75e0": [
+      {
+        "postId": "140",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9129e0cf4bfd9014.webp"
+      }
+    ],
+    "81be7dc43d8866f2af68b05305a4f3a68b5733bfd3e6d58c93af9bd0a817a7e5": [
+      {
+        "postId": "141",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/6a2fc918810e8ce0.webp"
+      }
+    ],
+    "f8f4dbe8464a994e37350ec3391007bf2ab4213b0255cd3e2011802e2b5efab5": [
+      {
+        "postId": "150",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "241",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "242",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "243",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "244",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "264",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "267",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "307",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      },
+      {
+        "postId": "308",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp"
+      }
+    ],
+    "36064fe680e0a1ae640600c154210be95cd1efb6421140f370c49dec3e5acb0d": [
+      {
+        "postId": "150",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/06e50a3fb9ec245b.webp"
+      }
+    ],
+    "08bfa4568fc6f0a9ac3e268c9531a148f79df1eb871af1f1330940a86d02cd69": [
+      {
+        "postId": "156",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/80ead6810523b2c7.webp"
+      }
+    ],
+    "4e47aa6ea6ead372a9cabfc824f1f428aa82c51a480e3297058782cbe5f5c0ff": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/926d613ce7e0e21e.webp"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/926d613ce7e0e21e.webp"
+      }
+    ],
+    "a33bd7cec7d3111fc32f53c06982b4234b130a55bd281c7cf9f94d1397e37a50": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp"
+      },
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp"
+      },
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp"
+      }
+    ],
+    "448ecf5b3f19ce8b4d54bf7ff8fb537d86c76a15266e91e3ec6c29630c2b7059": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/53147aff2c68a0bf.webp"
+      }
+    ],
+    "cb23a091084b7cf58a73bf29430b3bbe9d60766eaef7052cc02db7d95ec8de28": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fad7d3727a297423.webp"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fad7d3727a297423.webp"
+      }
+    ],
+    "6081f26742901fab3244507cd175a8f68b36071051033c1e258dbc77a950fa78": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/37ac715edd15de1d.webp"
+      }
+    ],
+    "e860d5b866229ed56def0cc745f780e5223be7f0f2a1cd2a0a9755fd0fa24845": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/82a337f21b740a26.webp"
+      }
+    ],
+    "60fa86318ec99ba147bdcbafb7b7143214db60d739019826058ddfb976f6aba7": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp"
+      },
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp"
+      },
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp"
+      }
+    ],
+    "ed22aaa040b523be613f7a1819064331fd7be6121b3e18f99b8aaf5fb88509f0": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8078c85458d69852.webp"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8078c85458d69852.webp"
+      }
+    ],
+    "c481b97b62db0c24539ed5667a2848cf5b41a2c147a752c83418619ff443fdcc": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp"
+      },
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp"
+      }
+    ],
+    "7de6a8210de3d9936eee8c5bc68adbf921c51c4d81b589356a114835c7ab7868": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e7c71441cf6c278.webp"
+      }
+    ],
+    "2914f3c576f82ad1e92b1bbd7cbd36550429c5a97cd5ef41826790301dcfd4ff": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/f396bd6bcebc017a.png"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/f396bd6bcebc017a.png"
+      }
+    ],
+    "9891bdae0f1d4d41a5dbbbf3acb39566975c721789383e915a784b2e5572f13b": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png"
+      },
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png"
+      },
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png"
+      }
+    ],
+    "fc2332f6a0b4f5e0e850083c6689b0e110713f0f8d24c25ac6cd7153fe172ede": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/cb3d3b897259efbc.webp"
+      }
+    ],
+    "afde39fa7123295ff579f69de39011470689d2553b6dfb19858418b45e07a798": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/13af855475102b3f.webp"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/13af855475102b3f.webp"
+      }
+    ],
+    "9b0f341b52c18db1f43745194d34285d40481277daa90e64c4f268b7d867e735": [
+      {
+        "postId": "163",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/297dede744e9249f.webp"
+      }
+    ],
+    "3a807fc1c8b0261b68de39fbdcfa9f9bd6b540d9a07da28e59c357f1fcb16a36": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fa8916618ee1c8f0.webp"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fa8916618ee1c8f0.webp"
+      }
+    ],
+    "96ea6940aa5e3007fd77e3afbdea29024f9b2ad1ea2866e7e00cd7170d15b2c0": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073a1d527aade253.webp"
+      }
+    ],
+    "b0329d57ff48d80d2e651cb90cfa5a7daeacc438af960afb844a8b0f78c03151": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3540bc5cfc36553c.webp"
+      }
+    ],
+    "62cbb108683cda12e21618ede8f71b2db166ebb02920e87bc78abaabf1bd6c43": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      },
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      },
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp"
+      }
+    ],
+    "8c66e93c8f55ed065cc8b3af6314b410c036b3f61f0568e3d78995d3864be8d3": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp"
+      }
+    ],
+    "4d00f1f877e286635aeb88670c79d621e30fc304f6b4ece96b374a98e162bb0a": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9952ab02507f43c3.webp"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/9952ab02507f43c3.webp"
+      }
+    ],
+    "e184e253dc4db2bf59b16b060a76af5c41d6fb89990f54d5a68f7987c6b36288": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp"
+      },
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp"
+      },
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp"
+      },
+      {
+        "postId": "971",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp"
+      }
+    ],
+    "a0329a16900015885e90a5932cd9c5df2b36dd97c5426d46277976509d629c6d": [
+      {
+        "postId": "199",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48271685b067e503.webp"
+      },
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48271685b067e503.webp"
+      }
+    ],
+    "161620cf61a8e10776aad65658ce599d7a5c2608160b22abd84c35b7068b845f": [
+      {
+        "postId": "241",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/981eb8e4dc04a52f.webp"
+      }
+    ],
+    "1874784dfe87b3fbfef2d873cc61a9c524f51efa1993bae73eaaf54f0d469273": [
+      {
+        "postId": "242",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c4d1101e09bba700.webp"
+      }
+    ],
+    "b0dbcbac257df4d30c0b2e6f22bd82b54af406d18a62dc40f4a6edd65fb8bf6a": [
+      {
+        "postId": "243",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/45bc4c7023607864.webp"
+      }
+    ],
+    "c947319a171814a41dbb8e661ef71665e2e5f3a5860a78d68dcecd687a93f73c": [
+      {
+        "postId": "244",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/56b728b5c5e4f588.webp"
+      }
+    ],
+    "55e59baa06df8b3b8410f6fe4c1d462f2a688f78260442a10f497fdc825a38d2": [
+      {
+        "postId": "264",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1334719fba5b1afc.webp"
+      }
+    ],
+    "99cbb82cbce51d891093a8cc0f163c27f43346ff5425de6d3b8765cef5c088b9": [
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png"
+      }
+    ],
+    "4990341046f3e3a6582343d126951adb0be837c68d5f8c493a35576f03caf6fb": [
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e557fc9a536e4d07.webp"
+      }
+    ],
+    "65cd95d6fbf2fc8a1c836aaa8f4680b428f977e6343adb4efd62663bfe83247c": [
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/238d230f43de110c.webp"
+      },
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/238d230f43de110c.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/238d230f43de110c.webp"
+      }
+    ],
+    "2f4808d42ab51b18168a9881321267d49c9a0b881e7cd56ddcf9321166da2dd4": [
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/86dbf18cf06fd46a.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/86dbf18cf06fd46a.webp"
+      }
+    ],
+    "1524617c10c03f737be3cfdf520cdfa1e3cdaf006f9790a496ac7c8adb453a26": [
+      {
+        "postId": "265",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/5c8235482414d616.webp"
+      }
+    ],
+    "c927e88484c547fc9e49ec9778a036165609c2aab380a0131e6b60eba03768f2": [
+      {
+        "postId": "267",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8baf727c0915333b.webp"
+      }
+    ],
+    "cad7a501cdbe85e1b5921c4c1799ec70e5e987a49e9268c1faa777fd5b75bcf1": [
+      {
+        "postId": "307",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d6e1606d7619560e.webp"
+      }
+    ],
+    "7d5fbdbe30cd299b44d180f6fa7e6749aac5db18644f86ab3a464a620bf08a8d": [
+      {
+        "postId": "308",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e97155c052b15a13.webp"
+      }
+    ],
+    "9c67ffee8227a0674fea1aee3cf1645c9c366ee733f2ebffea43056d9967094c": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e30d1d6228189aa4.png"
+      }
+    ],
+    "bd446685cfeea72d9c8e6d6e6965811fb35708a61bf2d6b41b9ce77f65dfcfa4": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/60594819dcd92f6d.webp"
+      }
+    ],
+    "6fea73944a125bf2852db5144a57be7d338025f2c918a96bf4d85474ddaf9ca3": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp"
+      }
+    ],
+    "a25fd78a17b604da77f8a89a316f911bcae8e2efa7de19fab4d2bb4df38a8b99": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3586a611a8f88c64.webp"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3586a611a8f88c64.webp"
+      }
+    ],
+    "b102cc3682662a0589864171f8b870ceb3aa56dff117e8c90f11b1f2593584de": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png"
+      }
+    ],
+    "54bcfb116f389a3a2bd0de9767512c6c8fe5c8bf759b312a0917f2c2649dfa0e": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4fdad722f8ce8b5b.webp"
+      }
+    ],
+    "c8c64b9bf91cc64cf8e8a3dcf46dbc23ceae7e926df59ba5c53ca4f2fa9986b3": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp"
+      }
+    ],
+    "e754182bf462048b663c4c76ece7244df546e2ee2792cc8c451bdcb74b48911e": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b246cfe904148826.webp"
+      }
+    ],
+    "546004bc24f6a3c339897efc16cc61a1238b20d51e82338e6b63a9f84e5d7890": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3eeba4f4f3bb2990.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3eeba4f4f3bb2990.webp"
+      }
+    ],
+    "8b3dbaef014b9975133a36f5417960d09b97f5aa954cfba77cac525c1ba724ef": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/a87df1dd4c32131c.webp"
+      },
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/a87df1dd4c32131c.webp"
+      }
+    ],
+    "18d25f3e5510ee6b398aeb75f55327796e68374468233dc48cb51efa438a98b4": [
+      {
+        "postId": "325",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/69ad62d30bc10b85.webp"
+      }
+    ],
+    "eb4c5aca4df25f374dd53e32d5606c807f0dc9889b634ba280dc28883ac67008": [
+      {
+        "postId": "337",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/b243d452502d84ec.webp"
+      }
+    ],
+    "fab65cd744d5d28b56786ca6824a23b164d758c6469bd185e046147fba88d1b2": [
+      {
+        "postId": "337",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e0d609d25733b844.webp"
+      }
+    ],
+    "f17f43186be861554c28ed90488201875425c9d6169803d3c01b02b3d0bacae5": [
+      {
+        "postId": "337",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e72a489a6b1748ed.webp"
+      }
+    ],
+    "68acadd22494093458581207856639c4a89ab90b9c1e678d26ee1d981174a3e0": [
+      {
+        "postId": "337",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/2e1e4a4df6921364.webp"
+      }
+    ],
+    "c92bc38fb58342844047fb0b301240a632d2676c1edd5ba13aae9e961a9d7c0f": [
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4c5ec7203fc41275.webp"
+      },
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4c5ec7203fc41275.webp"
+      }
+    ],
+    "94e28212acc93611f0196f715bf62d45d4a043e74dedea05f48a48a6865a04f5": [
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/44d855889bcdb5ae.webp"
+      }
+    ],
+    "227f44af8d59efed4f5f83740035827c0acb9c32832b5e9e0789de4c1d8eae2b": [
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/37c7ca9ff12db34e.webp"
+      }
+    ],
+    "381c9a7a8b8942a0c99e37138d8415ef4ccccca0fe1c718281edd23f22bdc576": [
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/efc0fae2eff0fb83.webp"
+      },
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/efc0fae2eff0fb83.webp"
+      }
+    ],
+    "c059df862af86d9b9c65346464490f07399ebae9bced4f403eda8edb4542a53c": [
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d3e63de0e1d31426.webp"
+      }
+    ],
+    "e9c30bc1eef56df588cab4afc7fce5c7ce50dc45ee3af5858f4c0e8a3408352b": [
+      {
+        "postId": "369",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png"
+      },
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png"
+      }
+    ],
+    "d8ca354a8bcdf9725671d09151b63c06567a0b7650651cd4f05334031c4cc65a": [
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/a8dbef159e33a398.webp"
+      }
+    ],
+    "7623270ba498dd3aba2fd8f57559a2bd6bded4080f14a3e65ccecdd524fd8d5b": [
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/448ee994594017b5.webp"
+      },
+      {
+        "postId": "971",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/448ee994594017b5.webp"
+      }
+    ],
+    "c8073f2984fd2c27e299410768bdc5fee503be70ba30da4fbbf34b366e82fb8a": [
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/614e1c2885734f4f.webp"
+      }
+    ],
+    "b04344a0b0110933b67630b321cda1cfceaf8b7737a5f3d5997dceb5ab82eb0c": [
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/5a372edd119c82ea.webp"
+      }
+    ],
+    "2b00e46b09abe9748219cdc05c5abb77308cbe096dbacf76652bc7f9ae3f88f3": [
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e7b5c10a9931e822.webp"
+      }
+    ],
+    "f06702b1b8f8b78cf03aa09988d6510f9e02e7a40490df81954f5b88420eb275": [
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/1d812fdf520a0e2f.webp"
+      }
+    ],
+    "f099db4d4378efa6b68ae84494d9b29d82ed10b9ae9b241c9e3c3420b6052a27": [
+      {
+        "postId": "452",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/83a4b6500c9f89b3.webp"
+      }
+    ],
+    "4f16e254ffaebdee8a152bf2ccbcb59c719e7194697dacfd402cbc45df266f9b": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c5564a718311eed2.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c5564a718311eed2.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/c5564a718311eed2.webp"
+      }
+    ],
+    "2ea713d1c78f38bf1673b2d4f4985fe70a8a48cb753cd450e0abe86fc70c260f": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp"
+      }
+    ],
+    "2779aad8c80775ea3f40f214bf7c1027279a57fcf9bda5afe78479f426ea4b35": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png"
+      }
+    ],
+    "56c34d8fc4f52474ca8e5da1737923aef08b67d5c0afb72852573ded4a08d83f": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp"
+      }
+    ],
+    "e9f6cf5748fc5550f2b2a93f15d756eddb1cf55227f2b3d78bd01e234b41554c": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb03ed2bef9c71d7.png"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb03ed2bef9c71d7.png"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb03ed2bef9c71d7.png"
+      }
+    ],
+    "298668152656b11008937d4a5381d8f06a2464bef48b1bb32ede02a20faf41f1": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp"
+      }
+    ],
+    "d7ff71922c16405a183f42c545ad6ff165344efcbb6bcab9f1ab6f3d7382c1b0": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp"
+      },
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp"
+      }
+    ],
+    "9033e7a2b1c18bbe6854d788acfdc8889a06949f55879324e54218d5296f101b": [
+      {
+        "postId": "602",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp"
+      },
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp"
+      }
+    ],
+    "7e2a6788efab65748487081ffae02aba05f1168de7b9761d55c2337bddf9b5ac": [
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp"
+      }
+    ],
+    "53ffbd7ac9fbfd638db653d8dc23a225ea6fbefad8858679976d6a471c8acfe3": [
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e01b8fad7046fd11.webp"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e01b8fad7046fd11.webp"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e01b8fad7046fd11.webp"
+      }
+    ],
+    "2e0ac8615545ea89042ed2acc6c068ac038a1767b214aa48f23dcef9dc0022b0": [
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/608b2b3d36cbb337.png"
+      },
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/608b2b3d36cbb337.png"
+      }
+    ],
+    "737abba2ad1b85b5a7d9c18f439ce179986f310589589f0eb59290dc053635d7": [
+      {
+        "postId": "604",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp"
+      }
+    ],
+    "32985ef79fce862aab0ed97e5c416fca2fe027ae12efcaf265065df37e8f6543": [
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48ddaa467f8c9b0b.webp"
+      }
+    ],
+    "75cbbaf167784a917769c0f6aa420a04bc5a7430ceb30c4e9a3a139573c67bcd": [
+      {
+        "postId": "605",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp"
+      },
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp"
+      },
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp"
+      },
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp"
+      }
+    ],
+    "16e502b0865ec40f78a049236f2d3101865a9d2cec2b197b9f5256295461ff76": [
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/bc9447eccbc00781.png"
+      }
+    ],
+    "a3144532c1e611ef9db1280233c468873bbbc32d80e0dbb725e935bf8c35fb53": [
+      {
+        "postId": "656",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp"
+      },
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp"
+      }
+    ],
+    "1c1e2ba4fc28a293bde9c59306ac88a7b8743c09f093832fd26db63ce1da5440": [
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e5abe0f8b0de8ebc.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e5abe0f8b0de8ebc.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e5abe0f8b0de8ebc.webp"
+      }
+    ],
+    "9fc015c7ce7c85f6455acef16c79e93adc1475a627fefecb0163f0be313139e2": [
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/214776bd1c4b9dcd.png"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/214776bd1c4b9dcd.png"
+      }
+    ],
+    "4fe725c83b8b40b74a6441fd80361dc5a4a7559a7692ae622d210a34a2533b1a": [
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp"
+      }
+    ],
+    "dd326628d2e717b0be4bc6d68e4bde082c3e888ff53b8e38d2891c9305aafec3": [
+      {
+        "postId": "739",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0b5adf927dc2ab0d.webp"
+      },
+      {
+        "postId": "1036",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0b5adf927dc2ab0d.webp"
+      }
+    ],
+    "32c0e1eedd644149b986104b9448b2191d1e6a98aca8bfb1ef01debad59e522a": [
+      {
+        "postId": "774",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/913ce990c73acbd4.webp"
+      }
+    ],
+    "04bdda57035ede5d5c1ba6d2c29df0d1797d8880477f919145e546381741024e": [
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/6ee9f17f820b3dd5.webp"
+      }
+    ],
+    "c687dc360716bc98fac6408e2cd92db70e6900b90d08fb0483aca499cc78df0f": [
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp"
+      }
+    ],
+    "eb0f31e0d1efa76cd6df35370625a8e4f01eb92089cf96f3939bbaf9110c6a81": [
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/45f5da5757166e9f.webp"
+      }
+    ],
+    "7c87fb2a38384a9a2add4e011e8fbe8ece6bd4d5b593f6e602a74989c9198bbf": [
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e03db564754e19a4.webp"
+      },
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/e03db564754e19a4.webp"
+      }
+    ],
+    "2ee1e475985d65a84f1da8525fd6cae11bb030d073c5792556076046caacc875": [
+      {
+        "postId": "849",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/39bf05cae3e10162.webp"
+      }
+    ],
+    "96877c530936a827ea89690d61bbc5653a47bdfdf8f3b1411a2a438df06f948d": [
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png"
+      }
+    ],
+    "1da51478361c901e7a2b55cc312283f5591ef2b6dde056f8d3318651dc332e02": [
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8017a3ef49848b8c.png"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/8017a3ef49848b8c.png"
+      }
+    ],
+    "b64060dbceceee79bf1d3a92be1bd477acbd2518a6174edad393372cbcbf128d": [
+      {
+        "postId": "882",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/abe6c875c4edea8c.png"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/abe6c875c4edea8c.png"
+      }
+    ],
+    "89bea6f85eef9f1147cc61a41bd88288b4891ce7aa8c77a1dfad72b7b91fb0ea": [
+      {
+        "postId": "903",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/af215102f279f8bb.webp"
+      }
+    ],
+    "b4dd0ff7f18e2587810b2a1ee7a117f0688aa3f22082bd973257d831d29091a0": [
+      {
+        "postId": "955",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/2574a9d39f4668fd.webp"
+      }
+    ],
+    "bb862aace4b793098d00f59075af9116f474c7e73be5030759c293861ff19de0": [
+      {
+        "postId": "971",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/b90e6b09bd33f612.webp"
+      }
+    ],
+    "76eec23609be256fc7fd7419b0a247bca9c984855c20603274b34e8b9b554ce4": [
+      {
+        "postId": "971",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/bdb4c32d9647ba43.webp"
+      }
+    ],
+    "46c6a16b9dfd65d203652b2a2cb05cf0e521dc04f36d4c0b6aa61ce2f1d0388c": [
+      {
+        "postId": "974",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/ea06a3b112822527.webp"
+      }
+    ],
+    "8d9e5b01ee1a13bb1d1249589f9532ae64da6a96a56ecd26c8bb08f812d35cf8": [
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp"
+      }
+    ],
+    "7d9ee452d255f46914d5aab278845b551814491fc931a1252690df9aa52eb67e": [
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp"
+      },
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp"
+      },
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp"
+      }
+    ],
+    "92af093a45bdb8cc8679793cbf90109d7f4f48c85ae500fb314d9ee1cf4dfee1": [
+      {
+        "postId": "977",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ba4a7712a7a2aab9.png"
+      },
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ba4a7712a7a2aab9.png"
+      },
+      {
+        "postId": "2719",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ba4a7712a7a2aab9.png"
+      }
+    ],
+    "e35d44f75c966a099159a9fcac743ed9599429c47dae58271729a67e76734613": [
+      {
+        "postId": "1019",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/a936258256172061.webp"
+      }
+    ],
+    "bde0067c5db9fafbb20b6f0bebbf7e724bffbcf7a74ca2d127e0c48c64306bc6": [
+      {
+        "postId": "1061",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/72bce4738ca0a1bc.webp"
+      }
+    ],
+    "59049d2fec423fad34efa695d94da96b0be8c8c0ce947b968e1c80b25f46ecbc": [
+      {
+        "postId": "1144",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0373196f654ad11c.webp"
+      }
+    ],
+    "1e2d57015a98e97515d43303317b9a5ba5fe226aa907f70a2384472bad102b1b": [
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/62af1c1780fe8124.webp"
+      },
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/62af1c1780fe8124.webp"
+      }
+    ],
+    "42bacd4921a9340037b102c46e21aff79295b1ebf2403f2af7da73f811cfa022": [
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/ace6da187755ff32.webp"
+      }
+    ],
+    "9af825b111ae07cf3030069fdde26cfb6c962d9f18899495f05929cedf2ac978": [
+      {
+        "postId": "1286",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/bcb1218989dcaaf2.png"
+      }
+    ],
+    "92356b6859a26f2c6140f0385a8448a9450123935c5edcdf54adf0d15acacd75": [
+      {
+        "postId": "1294",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/bdd5db37cb0eb433.webp"
+      }
+    ],
+    "6455b6d38639d95b181e39f2af87ccb16ec1ad7ec2c2e694272188bf0bd7fc5f": [
+      {
+        "postId": "1368",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/10/9cffc8c9af9378b5.webp"
+      }
+    ],
+    "003dd85ada966bfea6c49787796d17bb3b68d9e146912ebdb7a7d2d0858e3c66": [
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0402f9f86a97b80d.webp"
+      }
+    ],
+    "4192374c1857666006b07c527d9b26fffa5e2d016b2fabba6c30ba0afb99129c": [
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/204b394eccc7c4d8.webp"
+      }
+    ],
+    "f7cf462e84a00ce1abe106f19c45e100431c23a5850a5c2a960ee7acf0b8e620": [
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/0a1f6dc9576d2be3.webp"
+      }
+    ],
+    "8f3f4be5cd3cb1ba5c3da78c62b7dc4a7e50f836904b341f12ea735d9098f0c9": [
+      {
+        "postId": "1556",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/3b5ead914dec98e1.webp"
+      }
+    ],
+    "57ca9940b24f45524e401f65d283f9d569ed2a6c3e88aed4ae0cf2852c597fdd": [
+      {
+        "postId": "1577",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/28a6720dda4d065b.webp"
+      }
+    ],
+    "5971d6998972d33b6a2339433b2fa36e0fb344c68a8f8bf0b742c77bde68a3a4": [
+      {
+        "postId": "2940",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp"
+      }
+    ],
+    "f22e092db64d27ca870b840de58a69b42974285818ff51d8babc7e86510ac483": [
+      {
+        "postId": "2940",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/c84463d9635bee63.webp"
+      }
+    ],
+    "f2deec7e886648b6defd211384a30e024dd3cfc90e780bf607f88ef54a831373": [
+      {
+        "postId": "2940",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/11/7541c564c15515d1.webp"
+      }
+    ],
+    "cb5d80142de646bc76c9774f5423ec0343b75e41bc4e6ff6aaff1cb8ac33bff0": [
+      {
+        "postId": "3007",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/48e1c506136e876f.webp"
+      }
+    ],
+    "a4136de6a10e820c703ecda3cda2e543e3f2f7a5926061c2bf31478182c91df0": [
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/09/792eef91807e05f9.png"
+      }
+    ],
+    "66b5d8e87c497538263993e95205e6aa8bd9cf3b1b060c53f21f427dd26426f3": [
+      {
+        "postId": "3418",
+        "url": "https://ttugaguide.kr/index.php/uploads/2026/12/e6486ada34834f3a.webp"
+      }
+    ]
+  },
+  "paginationStop": "empty_or_repeated_page"
+}

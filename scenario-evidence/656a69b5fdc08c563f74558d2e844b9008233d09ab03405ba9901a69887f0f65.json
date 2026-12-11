@@ -1,0 +1,20 @@
+{
+  "liveScenarioAccepted": true,
+  "source": "preserved_baseline_plus_new_sha_candidates",
+  "developmentOnly": true,
+  "publishUsage": false,
+  "accuracyVerified": false,
+  "sourceFingerprint": "10c6f4ce0744e6a5ef4479f65ba4ab39e31db62cbe6ff395a00329a45003afd9",
+  "boards": 3103,
+  "slots": 46533,
+  "baselineImages": 3140,
+  "retainedAddedBoards": 67,
+  "cumulativeAddedBoards": 67,
+  "activeImages": 3225,
+  "newImages": 18,
+  "newIncludedBoards": 0,
+  "newIncludedSlots": 0,
+  "changedHistoricalRecords": 277,
+  "missingHistoricalRecords": 0,
+  "reviewCount": 182
+}

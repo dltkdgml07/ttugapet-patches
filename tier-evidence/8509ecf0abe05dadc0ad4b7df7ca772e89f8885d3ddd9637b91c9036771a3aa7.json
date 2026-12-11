@@ -1,0 +1,4548 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-10T22:20:28.924478+00:00",
+  "sources": {
+    "total": "ok",
+    "newbie": "ok",
+    "dojo": "ok",
+    "gold": "ok",
+    "jjom": "ok",
+    "x2cadbf": "ok",
+    "look": "ok"
+  },
+  "boards": [
+    {
+      "key": "total",
+      "label": "총 랭킹",
+      "url": "https://ttugaguide.kr/index.php/tier?set=total",
+      "patch": "11.18",
+      "modified": "11.25",
+      "editor": "Ebebe",
+      "groups": [
+        {
+          "grade": "S+",
+          "description": "속성별 1위",
+          "items": [
+            {
+              "name": "실눈매구",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0d8a663bceb6bd1c.webp?w=96"
+            },
+            {
+              "name": "블루스웰",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/60594819dcd92f6d.webp?w=96"
+            },
+            {
+              "name": "맨티키리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png?w=96"
+            },
+            {
+              "name": "왕돌북이",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5af966e607c941c4.png?w=96"
+            },
+            {
+              "name": "일렉 알파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6b71f64aae18512.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "S",
+          "description": "컨텐츠 4개이상",
+          "items": [
+            {
+              "name": "엠퍼러플",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/abf9d47934a96d5a.webp?w=96"
+            },
+            {
+              "name": "플레임티탄",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/99ec18e3cd585f67.webp?w=96"
+            },
+            {
+              "name": "헬트리온",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/204b394eccc7c4d8.webp?w=96"
+            },
+            {
+              "name": "그랩몬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0402f9f86a97b80d.webp?w=96"
+            },
+            {
+              "name": "드림강치킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/01b3a56703c41467.webp?w=96"
+            },
+            {
+              "name": "빙달냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/edfc5e3d533e0069.webp?w=96"
+            },
+            {
+              "name": "에스텔레핀",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5a2c0f91b4326811.webp?w=96"
+            },
+            {
+              "name": "페어리징어",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/004f4f3423e81a8d.webp?w=96"
+            },
+            {
+              "name": "초월킹과구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/55184200826102d2.png?w=96"
+            },
+            {
+              "name": "메테오톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4d254cb739a771a3.webp?w=96"
+            },
+            {
+              "name": "손오몽",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ace6da187755ff32.webp?w=96"
+            },
+            {
+              "name": "로드투스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/49ae80237db7b56d.webp?w=96"
+            },
+            {
+              "name": "버니히메",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377c5aa19f1b1ecc.webp?w=96"
+            },
+            {
+              "name": "볼티킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp?w=96"
+            },
+            {
+              "name": "썬드리우스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/61bf80e93dc3566a.webp?w=96"
+            },
+            {
+              "name": "천둥마",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ce1b1d899da802f4.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "A",
+          "description": "컨텐츠 3개이상",
+          "items": [
+            {
+              "name": "배불뚝껍",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3b5ead914dec98e1.webp?w=96"
+            },
+            {
+              "name": "카진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c8ad0f78aa0b6de9.webp?w=96"
+            },
+            {
+              "name": "크로노울",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/95fba844240a5286.webp?w=96"
+            },
+            {
+              "name": "파라다이쉬룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2cb801bbac8730e3.webp?w=96"
+            },
+            {
+              "name": "판대협",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/190bc7fc91265c85.webp?w=96"
+            },
+            {
+              "name": "대사제구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6d177ec842f9cc0.webp?w=96"
+            },
+            {
+              "name": "갤럭시램",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b48dcf9f200cc2aa.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "B",
+          "description": "컨텐츠 2개이상",
+          "items": [
+            {
+              "name": "롱테일톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c1a86e44773c4ccf.png?w=96"
+            },
+            {
+              "name": "스테이키돈",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0957af1f04fd9e26.webp?w=96"
+            },
+            {
+              "name": "호랑권존",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/528d3db4ba383009.webp?w=96"
+            },
+            {
+              "name": "그랜드펭",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/119a1a10047e278a.png?w=96"
+            },
+            {
+              "name": "인스머스의 군주",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fd506d2fdad12d3b.webp?w=96"
+            },
+            {
+              "name": "골든플라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e30d1d6228189aa4.png?w=96"
+            },
+            {
+              "name": "네이처스파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/59220aaff6f1ebff.webp?w=96"
+            },
+            {
+              "name": "팬텀블룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/feca6d920363b34f.webp?w=96"
+            },
+            {
+              "name": "반메훔무기",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0de419b4b3e1742c.png?w=96"
+            },
+            {
+              "name": "일렉디바칸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/46c2980e2bb45a26.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "C",
+          "description": "특정 컨텐츠 1개",
+          "items": [
+            {
+              "name": "블레이징크",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/710197ec3577ba9d.webp?w=96"
+            },
+            {
+              "name": "빙설웅",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/af0ed992f694748c.png?w=96"
+            },
+            {
+              "name": "젤로리아",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9f3b58913ef802bb.webp?w=96"
+            },
+            {
+              "name": "비틀맨",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png?w=96"
+            },
+            {
+              "name": "빌런파카",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7a97448f08a8a318.webp?w=96"
+            },
+            {
+              "name": "해탈선인킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ba23f7cf8bab2e37.png?w=96"
+            },
+            {
+              "name": "루팡굴",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87f0eb1dd2dad39.webp?w=96"
+            },
+            {
+              "name": "마운틴피어스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d61062e860d52dd2.png?w=96"
+            },
+            {
+              "name": "젬하트넬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377276a57d3f2cf7.webp?w=96"
+            },
+            {
+              "name": "캐슬더지",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8c55135c49282020.webp?w=96"
+            },
+            {
+              "name": "캥전더리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a5e858b350a83864.webp?w=96"
+            },
+            {
+              "name": "라이진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp?w=96"
+            },
+            {
+              "name": "오로라반디",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "D",
+          "description": "연구필요",
+          "items": [
+            {
+              "name": "와다다닭",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/81",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ac6f3f8bd3d8e529.webp?w=96"
+            },
+            {
+              "name": "바나바바",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/27a584768f3bc8c1.png?w=96"
+            },
+            {
+              "name": "다둥쥐",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/e833ecd567a1ed0c.png?w=96"
+            },
+            {
+              "name": "메가기니",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/461a418ad7602ba3.webp?w=96"
+            },
+            {
+              "name": "메가볼트비",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d5c054a7e934e739.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "E",
+          "description": "미안 얘들아",
+          "items": [
+            {
+              "name": "장인뽁",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/53b62127899a095b.webp?w=96"
+            },
+            {
+              "name": "무노로드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/49cce4e9b1108304.png?w=96"
+            },
+            {
+              "name": "미즈카게자드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e0d609d25733b844.webp?w=96"
+            },
+            {
+              "name": "하만드라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/92e6d70bed4df119.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "영양실조",
+          "description": "특정 컨텐츠 사용 및 초반 유용",
+          "items": [
+            {
+              "name": "펑다람",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/17",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png?w=96"
+            },
+            {
+              "name": "굳세게",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/43",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/93625ecc104e0ba2.webp?w=96"
+            },
+            {
+              "name": "어부바라",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/56",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/45f5da5757166e9f.webp?w=96"
+            },
+            {
+              "name": "쿨쿨도치",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/65",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2aa111ae8abdf777.webp?w=96"
+            },
+            {
+              "name": "지직둥어",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/21",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d4a13ea81dc7c0c2.webp?w=96"
+            },
+            {
+              "name": "쿠쿵갱",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/16",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8ed74a1c5d2f9c3d.webp?w=96"
+            }
+          ]
+        }
+      ],
+      "rev": "be895fdf040b96092fccc052"
+    },
+    {
+      "key": "newbie",
+      "label": "뉴비",
+      "url": "https://ttugaguide.kr/index.php/tier?set=newbie",
+      "patch": "11.18",
+      "modified": "11.28",
+      "editor": "Ebebe",
+      "groups": [
+        {
+          "grade": "S+",
+          "description": "속성별 1위",
+          "items": [
+            {
+              "name": "불꽃댕",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fad7d3727a297423.webp?w=96"
+            },
+            {
+              "name": "이슬웜",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/14efa5e7dadef570.webp?w=96"
+            },
+            {
+              "name": "멘티니",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/53147aff2c68a0bf.webp?w=96"
+            },
+            {
+              "name": "스톤자드",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/448ee994594017b5.webp?w=96"
+            },
+            {
+              "name": "볼티언",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e09d9debeec90786.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "S",
+          "description": "4T 추천",
+          "items": [
+            {
+              "name": "동글여우",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8078c85458d69852.webp?w=96"
+            },
+            {
+              "name": "블루플릭",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/13af855475102b3f.webp?w=96"
+            },
+            {
+              "name": "엠버웜",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/efc0fae2eff0fb83.webp?w=96"
+            },
+            {
+              "name": "이하라이",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3b8eabcb9c7277e7.webp?w=96"
+            },
+            {
+              "name": "잽쉬림",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f396bd6bcebc017a.png?w=96"
+            },
+            {
+              "name": "공강치",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9aec72309aaf9567.webp?w=96"
+            },
+            {
+              "name": "꼬물징어",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4dfc0acad78bff8f.webp?w=96"
+            },
+            {
+              "name": "꼬집게",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b102ed6e0cb0703a.png?w=96"
+            },
+            {
+              "name": "돌피",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2990b1a4b0dfa683.webp?w=96"
+            },
+            {
+              "name": "얼음냥",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bf0413326917d48b.webp?w=96"
+            },
+            {
+              "name": "용과구리",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b263622afa563d31.webp?w=96"
+            },
+            {
+              "name": "판꼬물",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4e7c71441cf6c278.webp?w=96"
+            },
+            {
+              "name": "돌북이",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5a372edd119c82ea.webp?w=96"
+            },
+            {
+              "name": "분신몽",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a8dbef159e33a398.webp?w=96"
+            },
+            {
+              "name": "베이비콘",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fa12868b034f6404.webp?w=96"
+            },
+            {
+              "name": "썬디",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f65f046093fd2c91.webp?w=96"
+            },
+            {
+              "name": "에그버니",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp?w=96"
+            },
+            {
+              "name": "일렉 파운",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fe4944ac3023326e.webp?w=96"
+            },
+            {
+              "name": "찌륵뱃",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/82a337f21b740a26.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "A",
+          "description": "3T 추천",
+          "items": [
+            {
+              "name": "뜨끈챙",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/37c7ca9ff12db34e.webp?w=96"
+            },
+            {
+              "name": "본투피쉬",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4c5ec7203fc41275.webp?w=96"
+            },
+            {
+              "name": "부릅펭",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/744780795458e8d8.webp?w=96"
+            },
+            {
+              "name": "똑딱부옹",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/17418b8be5574b4b.webp?w=96"
+            },
+            {
+              "name": "쉬루미",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp?w=96"
+            },
+            {
+              "name": "어두미",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8b5a35982e381125.webp?w=96"
+            },
+            {
+              "name": "해바라미",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b90e6b09bd33f612.webp?w=96"
+            },
+            {
+              "name": "동구리",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cd02b96504023d1e.webp?w=96"
+            },
+            {
+              "name": "포슬양",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cb3d3b897259efbc.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "B",
+          "description": "3T 추천 · 제한적",
+          "items": [
+            {
+              "name": "권랑이",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/44d855889bcdb5ae.webp?w=96"
+            },
+            {
+              "name": "따가볼",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4fdad722f8ce8b5b.webp?w=96"
+            },
+            {
+              "name": "메롱파카",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4390be33dc400e08.webp?w=96"
+            },
+            {
+              "name": "앰풀스파",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8e9ce069dea9c805.webp?w=96"
+            },
+            {
+              "name": "동자뱀",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87df1dd4c32131c.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "C",
+          "description": "특정 컨텐츠용",
+          "items": [
+            {
+              "name": "사발돈",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/eb11e96acff27527.webp?w=96"
+            },
+            {
+              "name": "푸슈컹크",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/926d613ce7e0e21e.webp?w=96"
+            },
+            {
+              "name": "아쿠레온",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/31f4176c64a01cb1.webp?w=96"
+            },
+            {
+              "name": "졸레리",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/233e41073ac7af20.webp?w=96"
+            },
+            {
+              "name": "그린비틀",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/69ad62d30bc10b85.webp?w=96"
+            },
+            {
+              "name": "글리트넬",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b1b86811ff21dd2e.webp?w=96"
+            },
+            {
+              "name": "노굴",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1d812fdf520a0e2f.webp?w=96"
+            },
+            {
+              "name": "뚜로몬",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/136a28bcf7a3857f.webp?w=96"
+            },
+            {
+              "name": "뿅더지",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fe1b27bc1a0865a8.webp?w=96"
+            },
+            {
+              "name": "마네키",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a3dd2e783824932e.webp?w=96"
+            },
+            {
+              "name": "점반디",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/602ff1688c8b24d7.webp?w=96"
+            },
+            {
+              "name": "찌부리",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a4e7d17f605ea92e.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "D",
+          "description": "4T 되어야 쓸만함",
+          "items": [
+            {
+              "name": "탱글뽁",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d3e63de0e1d31426.webp?w=96"
+            },
+            {
+              "name": "멍무노",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/67b9a3fb926712ef.webp?w=96"
+            },
+            {
+              "name": "백꼼",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2f6eef896d4ab0f2.png?w=96"
+            },
+            {
+              "name": "무서웡",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7b5f066b3eada727.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "E",
+          "description": "육성 비추천",
+          "items": [
+            {
+              "name": "히뽀",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/614e1c2885734f4f.webp?w=96"
+            },
+            {
+              "name": "캐비기니",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/56d919166d3c9286.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "NEWBIE",
+          "description": "초반 추천",
+          "items": [
+            {
+              "name": "불꽃짹",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/37",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/297dede744e9249f.webp?w=96"
+            },
+            {
+              "name": "팡다람",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/17",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/37ac715edd15de1d.webp?w=96"
+            },
+            {
+              "name": "귤피바라",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/56",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/12eb0e9ab04d6d28.webp?w=96"
+            },
+            {
+              "name": "수줍게",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/43",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/721a6fc9e127d8ef.webp?w=96"
+            },
+            {
+              "name": "스트배스",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/28",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3ebe4c1836b8db19.webp?w=96"
+            },
+            {
+              "name": "파릇꼬꼬",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/41",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1ba0a23d2c4f47af.webp?w=96"
+            },
+            {
+              "name": "머드피그",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/69",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5c97b93c3a40c882.webp?w=96"
+            },
+            {
+              "name": "졸음도치",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/65",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9d6170f578d2635f.webp?w=96"
+            },
+            {
+              "name": "멍둥어",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/21",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ef37b75e9fef8907.png?w=96"
+            },
+            {
+              "name": "파직갱",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/16",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a4e9c5c1a31d2c67.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "연구필요",
+          "description": "NEW 타타",
+          "items": [
+            {
+              "name": "꼬꼬닭",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/81",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/52263ca962f36f8a.png?w=96"
+            },
+            {
+              "name": "미니콩",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/10/b2a36fd6b3f6bb00.webp?w=96"
+            },
+            {
+              "name": "뒷짐쥐",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/10/132f65a825e8ebdc.webp?w=96"
+            },
+            {
+              "name": "플러버",
+              "stage": null,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/9d9f85b5436b8620.png?w=96"
+            }
+          ]
+        }
+      ],
+      "rev": "b6c8755fa84ca1390a7acaa0"
+    },
+    {
+      "key": "dojo",
+      "label": "도장",
+      "url": "https://ttugaguide.kr/index.php/tier?set=dojo",
+      "patch": "11.04",
+      "modified": "11.07",
+      "editor": "김진수",
+      "groups": [
+        {
+          "grade": "물",
+          "description": "",
+          "items": [
+            {
+              "name": "공강치",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9aec72309aaf9567.webp?w=96"
+            },
+            {
+              "name": "꼬물징어",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4dfc0acad78bff8f.webp?w=96"
+            },
+            {
+              "name": "꼬집게",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b102ed6e0cb0703a.png?w=96"
+            },
+            {
+              "name": "부릅펭",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/744780795458e8d8.webp?w=96"
+            },
+            {
+              "name": "얼음냥",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bf0413326917d48b.webp?w=96"
+            },
+            {
+              "name": "이슬웜",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/14efa5e7dadef570.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "불",
+          "description": "",
+          "items": [
+            {
+              "name": "권랑이",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/44d855889bcdb5ae.webp?w=96"
+            },
+            {
+              "name": "동글여우",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8078c85458d69852.webp?w=96"
+            },
+            {
+              "name": "불꽃댕",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fad7d3727a297423.webp?w=96"
+            },
+            {
+              "name": "엠버웜",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/efc0fae2eff0fb83.webp?w=96"
+            },
+            {
+              "name": "잽쉬림",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f396bd6bcebc017a.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "풀",
+          "description": "",
+          "items": [
+            {
+              "name": "맨티니",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/53147aff2c68a0bf.webp?w=96"
+            },
+            {
+              "name": "메롱파카",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4390be33dc400e08.webp?w=96"
+            },
+            {
+              "name": "앰풀스파",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8e9ce069dea9c805.webp?w=96"
+            },
+            {
+              "name": "용과구리",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b263622afa563d31.webp?w=96"
+            },
+            {
+              "name": "판꼬물",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4e7c71441cf6c278.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "바위",
+          "description": "",
+          "items": [
+            {
+              "name": "돌북이",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5a372edd119c82ea.webp?w=96"
+            },
+            {
+              "name": "동구리",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cd02b96504023d1e.webp?w=96"
+            },
+            {
+              "name": "동자뱀",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87df1dd4c32131c.webp?w=96"
+            },
+            {
+              "name": "분신몽",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a8dbef159e33a398.webp?w=96"
+            },
+            {
+              "name": "스톤자드",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/448ee994594017b5.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "전기",
+          "description": "",
+          "items": [
+            {
+              "name": "베이비콘",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fa12868b034f6404.webp?w=96"
+            },
+            {
+              "name": "볼티언",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e09d9debeec90786.webp?w=96"
+            },
+            {
+              "name": "썬디",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f65f046093fd2c91.webp?w=96"
+            },
+            {
+              "name": "에그버니",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp?w=96"
+            },
+            {
+              "name": "일렉 파운",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fe4944ac3023326e.webp?w=96"
+            },
+            {
+              "name": "포슬양",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cb3d3b897259efbc.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "서브 타타",
+          "description": "",
+          "items": [
+            {
+              "name": "뜨끈챙",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/37c7ca9ff12db34e.webp?w=96"
+            },
+            {
+              "name": "블루플릭",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/13af855475102b3f.webp?w=96"
+            },
+            {
+              "name": "사발돈",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/eb11e96acff27527.webp?w=96"
+            },
+            {
+              "name": "돌피",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2990b1a4b0dfa683.webp?w=96"
+            },
+            {
+              "name": "백꼼",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2f6eef896d4ab0f2.png?w=96"
+            },
+            {
+              "name": "본투피시",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4c5ec7203fc41275.webp?w=96"
+            },
+            {
+              "name": "아쿠레온",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/31f4176c64a01cb1.webp?w=96"
+            },
+            {
+              "name": "쉬루미",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp?w=96"
+            },
+            {
+              "name": "스트배스",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/28",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3ebe4c1836b8db19.webp?w=96"
+            },
+            {
+              "name": "어두미",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8b5a35982e381125.webp?w=96"
+            },
+            {
+              "name": "글리트넬",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b1b86811ff21dd2e.webp?w=96"
+            },
+            {
+              "name": "노굴",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1d812fdf520a0e2f.webp?w=96"
+            },
+            {
+              "name": "뚜로몬",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/136a28bcf7a3857f.webp?w=96"
+            },
+            {
+              "name": "졸음도치",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/65",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9d6170f578d2635f.webp?w=96"
+            },
+            {
+              "name": "마네키",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a3dd2e783824932e.webp?w=96"
+            },
+            {
+              "name": "찌륵뱃",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/82a337f21b740a26.webp?w=96"
+            },
+            {
+              "name": "찌부리",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a4e7d17f605ea92e.webp?w=96"
+            },
+            {
+              "name": "파직갱",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/16",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a4e9c5c1a31d2c67.webp?w=96"
+            }
+          ]
+        }
+      ],
+      "rev": "31467b2bdc0ce23a5b50dd8d"
+    },
+    {
+      "key": "gold",
+      "label": "골드러쉬",
+      "url": "https://ttugaguide.kr/index.php/tier?set=gold",
+      "patch": "11.18",
+      "modified": "11.24",
+      "editor": "김진수",
+      "groups": [
+        {
+          "grade": "S+",
+          "description": "기존 덱 + 실드 덱",
+          "items": [
+            {
+              "name": "실눈매구",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0d8a663bceb6bd1c.webp?w=96"
+            },
+            {
+              "name": "헬트리온",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/204b394eccc7c4d8.webp?w=96"
+            },
+            {
+              "name": "그랩몬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0402f9f86a97b80d.webp?w=96"
+            },
+            {
+              "name": "드림강치킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/01b3a56703c41467.webp?w=96"
+            },
+            {
+              "name": "블루스웰",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/60594819dcd92f6d.webp?w=96"
+            },
+            {
+              "name": "빙달냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/edfc5e3d533e0069.webp?w=96"
+            },
+            {
+              "name": "페어리징어",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/004f4f3423e81a8d.webp?w=96"
+            },
+            {
+              "name": "맨티키리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png?w=96"
+            },
+            {
+              "name": "손오몽",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ace6da187755ff32.webp?w=96"
+            },
+            {
+              "name": "왕돌북이",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5af966e607c941c4.png?w=96"
+            },
+            {
+              "name": "로드투스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/49ae80237db7b56d.webp?w=96"
+            },
+            {
+              "name": "썬드리우스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/61bf80e93dc3566a.webp?w=96"
+            },
+            {
+              "name": "일렉 알파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6b71f64aae18512.webp?w=96"
+            },
+            {
+              "name": "천둥마",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ce1b1d899da802f4.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "S",
+          "description": "",
+          "items": [
+            {
+              "name": "롱테일톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c1a86e44773c4ccf.png?w=96"
+            },
+            {
+              "name": "플레임티탄",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/99ec18e3cd585f67.webp?w=96"
+            },
+            {
+              "name": "크로노울",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/95fba844240a5286.webp?w=96"
+            },
+            {
+              "name": "메테오톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4d254cb739a771a3.webp?w=96"
+            },
+            {
+              "name": "버니히메",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377c5aa19f1b1ecc.webp?w=96"
+            },
+            {
+              "name": "볼티킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "A",
+          "description": "실드덱 전용",
+          "items": [
+            {
+              "name": "스테이키돈",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0957af1f04fd9e26.webp?w=96"
+            },
+            {
+              "name": "네이처스파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/59220aaff6f1ebff.webp?w=96"
+            },
+            {
+              "name": "비틀맨",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png?w=96"
+            },
+            {
+              "name": "초월킹과구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/55184200826102d2.png?w=96"
+            },
+            {
+              "name": "대사제구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6d177ec842f9cc0.webp?w=96"
+            },
+            {
+              "name": "오로라반디",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "B",
+          "description": "위에꺼 쓰세요",
+          "items": [
+            {
+              "name": "배불뚝껍",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3b5ead914dec98e1.webp?w=96"
+            },
+            {
+              "name": "그랜드펭",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/119a1a10047e278a.png?w=96"
+            },
+            {
+              "name": "빙설웅",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/af0ed992f694748c.png?w=96"
+            },
+            {
+              "name": "에스텔레핀",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5a2c0f91b4326811.webp?w=96"
+            },
+            {
+              "name": "인스머스의 군주",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fd506d2fdad12d3b.webp?w=96"
+            },
+            {
+              "name": "파라다이쉬룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2cb801bbac8730e3.webp?w=96"
+            },
+            {
+              "name": "판대협",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/190bc7fc91265c85.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "C",
+          "description": "성능 미확인",
+          "items": [
+            {
+              "name": "블레이징크",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/710197ec3577ba9d.webp?w=96"
+            },
+            {
+              "name": "무노로드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/49cce4e9b1108304.png?w=96"
+            },
+            {
+              "name": "빌런파카",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7a97448f08a8a318.webp?w=96"
+            },
+            {
+              "name": "마운틴피어스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d61062e860d52dd2.png?w=96"
+            },
+            {
+              "name": "캐슬더지",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8c55135c49282020.webp?w=96"
+            },
+            {
+              "name": "캥전더리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a5e858b350a83864.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "연구필요",
+          "description": "",
+          "items": [
+            {
+              "name": "장인뽁",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/53b62127899a095b.webp?w=96"
+            },
+            {
+              "name": "호랑권존",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/528d3db4ba383009.webp?w=96"
+            },
+            {
+              "name": "미즈카게자드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e0d609d25733b844.webp?w=96"
+            },
+            {
+              "name": "바나바바",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/27a584768f3bc8c1.png?w=96"
+            },
+            {
+              "name": "해탈선인킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ba23f7cf8bab2e37.png?w=96"
+            },
+            {
+              "name": "다둥쥐",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/e833ecd567a1ed0c.png?w=96"
+            },
+            {
+              "name": "루팡굴",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87f0eb1dd2dad39.webp?w=96"
+            },
+            {
+              "name": "젬하트넬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377276a57d3f2cf7.webp?w=96"
+            },
+            {
+              "name": "하만드라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/92e6d70bed4df119.png?w=96"
+            },
+            {
+              "name": "메가기니",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/461a418ad7602ba3.webp?w=96"
+            },
+            {
+              "name": "메가볼트비",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d5c054a7e934e739.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "미안 얘들아",
+          "description": "",
+          "items": [
+            {
+              "name": "엠퍼러플",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/abf9d47934a96d5a.webp?w=96"
+            },
+            {
+              "name": "카진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c8ad0f78aa0b6de9.webp?w=96"
+            },
+            {
+              "name": "젤로리아",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9f3b58913ef802bb.webp?w=96"
+            },
+            {
+              "name": "골든플라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e30d1d6228189aa4.png?w=96"
+            },
+            {
+              "name": "팬텀블룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/feca6d920363b34f.webp?w=96"
+            },
+            {
+              "name": "반메훔무기",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0de419b4b3e1742c.png?w=96"
+            },
+            {
+              "name": "라이냥",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c30df39ce8003bec.webp?w=96"
+            },
+            {
+              "name": "갤럭시램",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b48dcf9f200cc2aa.webp?w=96"
+            },
+            {
+              "name": "라이진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp?w=96"
+            },
+            {
+              "name": "일렉디바칸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/46c2980e2bb45a26.webp?w=96"
+            }
+          ]
+        }
+      ],
+      "rev": "7fb65bca3e7373d70e4797f0"
+    },
+    {
+      "key": "jjom",
+      "label": "쫌비웨이브",
+      "url": "https://ttugaguide.kr/index.php/tier?set=jjom",
+      "patch": "11.18",
+      "modified": "11.24",
+      "editor": "장첸",
+      "groups": [
+        {
+          "grade": "S+",
+          "description": "현 메타 필수픽",
+          "items": [
+            {
+              "name": "배불뚝껍",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3b5ead914dec98e1.webp?w=96"
+            },
+            {
+              "name": "플레임티탄",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/99ec18e3cd585f67.webp?w=96"
+            },
+            {
+              "name": "드림강치킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/01b3a56703c41467.webp?w=96"
+            },
+            {
+              "name": "블루스웰",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/60594819dcd92f6d.webp?w=96"
+            },
+            {
+              "name": "인스머스의 군주",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fd506d2fdad12d3b.webp?w=96"
+            },
+            {
+              "name": "맨티키리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png?w=96"
+            },
+            {
+              "name": "초월킹과구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/55184200826102d2.png?w=96"
+            },
+            {
+              "name": "캐슬더지",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8c55135c49282020.webp?w=96"
+            },
+            {
+              "name": "캥전더리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a5e858b350a83864.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "S",
+          "description": "좋아요",
+          "items": [
+            {
+              "name": "실눈매구",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0d8a663bceb6bd1c.webp?w=96"
+            },
+            {
+              "name": "그랩몬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0402f9f86a97b80d.webp?w=96"
+            },
+            {
+              "name": "왕돌북이",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5af966e607c941c4.png?w=96"
+            },
+            {
+              "name": "일렉 알파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6b71f64aae18512.webp?w=96"
+            },
+            {
+              "name": "천둥마",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ce1b1d899da802f4.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "A",
+          "description": "때에 따라 쓸만함",
+          "items": [
+            {
+              "name": "호랑권존",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/528d3db4ba383009.webp?w=96"
+            },
+            {
+              "name": "팬텀블룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/feca6d920363b34f.webp?w=96"
+            },
+            {
+              "name": "대사제구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6d177ec842f9cc0.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "B",
+          "description": "가능하면 위에꺼 쓰세요",
+          "items": [
+            {
+              "name": "크로노울",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/95fba844240a5286.webp?w=96"
+            },
+            {
+              "name": "메테오톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4d254cb739a771a3.webp?w=96"
+            },
+            {
+              "name": "손오몽",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ace6da187755ff32.webp?w=96"
+            },
+            {
+              "name": "라이진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp?w=96"
+            },
+            {
+              "name": "메가볼트비",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d5c054a7e934e739.png?w=96"
+            },
+            {
+              "name": "볼티킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "비추",
+          "description": "나가있어 ..",
+          "items": [
+            {
+              "name": "롱테일톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c1a86e44773c4ccf.png?w=96"
+            },
+            {
+              "name": "블레이징크",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/710197ec3577ba9d.webp?w=96"
+            },
+            {
+              "name": "장인뽁",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/53b62127899a095b.webp?w=96"
+            },
+            {
+              "name": "헬트리온",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/204b394eccc7c4d8.webp?w=96"
+            },
+            {
+              "name": "무노로드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/49cce4e9b1108304.png?w=96"
+            },
+            {
+              "name": "미즈카게자드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e0d609d25733b844.webp?w=96"
+            },
+            {
+              "name": "빙달냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/edfc5e3d533e0069.webp?w=96"
+            },
+            {
+              "name": "빙설웅",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/af0ed992f694748c.png?w=96"
+            },
+            {
+              "name": "네이처스파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/59220aaff6f1ebff.webp?w=96"
+            },
+            {
+              "name": "비틀맨",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png?w=96"
+            },
+            {
+              "name": "빌런파카",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7a97448f08a8a318.webp?w=96"
+            },
+            {
+              "name": "해탈선인킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ba23f7cf8bab2e37.png?w=96"
+            },
+            {
+              "name": "마운틴피어스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d61062e860d52dd2.png?w=96"
+            },
+            {
+              "name": "반메훔무기",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0de419b4b3e1742c.png?w=96"
+            },
+            {
+              "name": "젬하트넬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377276a57d3f2cf7.webp?w=96"
+            },
+            {
+              "name": "하만드라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/92e6d70bed4df119.png?w=96"
+            },
+            {
+              "name": "갤럭시램",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b48dcf9f200cc2aa.webp?w=96"
+            },
+            {
+              "name": "메가기니",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/461a418ad7602ba3.webp?w=96"
+            },
+            {
+              "name": "썬드리우스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/61bf80e93dc3566a.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "서폿 S+",
+          "description": "현 메타 필수픽",
+          "items": [
+            {
+              "name": "카진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c8ad0f78aa0b6de9.webp?w=96"
+            },
+            {
+              "name": "에스텔레핀",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5a2c0f91b4326811.webp?w=96"
+            },
+            {
+              "name": "골든플라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e30d1d6228189aa4.png?w=96"
+            },
+            {
+              "name": "로드투스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/49ae80237db7b56d.webp?w=96"
+            },
+            {
+              "name": "버니히메",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377c5aa19f1b1ecc.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "서폿 A",
+          "description": "상황에 따라 쓰세요",
+          "items": [
+            {
+              "name": "스테이키돈",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0957af1f04fd9e26.webp?w=96"
+            },
+            {
+              "name": "엠퍼러플",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/abf9d47934a96d5a.webp?w=96"
+            },
+            {
+              "name": "와다다닭",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/81",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ac6f3f8bd3d8e529.webp?w=96"
+            },
+            {
+              "name": "페어리징어",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/004f4f3423e81a8d.webp?w=96"
+            },
+            {
+              "name": "파라다이쉬룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2cb801bbac8730e3.webp?w=96"
+            },
+            {
+              "name": "오로라반디",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "서폿 B",
+          "description": "미안 얘들아",
+          "items": [
+            {
+              "name": "루팡굴",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87f0eb1dd2dad39.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "서폿 비추",
+          "description": "누구세요..?",
+          "items": [
+            {
+              "name": "판대협",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/190bc7fc91265c85.webp?w=96"
+            },
+            {
+              "name": "일렉디바칸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/46c2980e2bb45a26.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "번외",
+          "description": "같이 하는 사람을 열받게 할수있음.",
+          "items": [
+            {
+              "name": "그랜드펭",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/119a1a10047e278a.png?w=96"
+            },
+            {
+              "name": "젤로리아",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9f3b58913ef802bb.webp?w=96"
+            },
+            {
+              "name": "바나바바",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/27a584768f3bc8c1.png?w=96"
+            },
+            {
+              "name": "다둥쥐",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/e833ecd567a1ed0c.png?w=96"
+            }
+          ]
+        }
+      ],
+      "rev": "41a46d6c00c2f837d58901ae"
+    },
+    {
+      "key": "x2cadbf",
+      "label": "쫌웨 칩",
+      "url": "https://ttugaguide.kr/index.php/tier?set=x2cadbf",
+      "patch": "11.18",
+      "modified": "11.25",
+      "editor": "김진수",
+      "groups": [
+        {
+          "grade": "S+",
+          "description": "뽑으면 다음 라운드 진출 가능",
+          "items": [
+            {
+              "name": "잔디밭관리",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/395939c03877d0e0.webp?w=96"
+            },
+            {
+              "name": "재부팅",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e096993b1286fa0d.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "S",
+          "description": "S+ 없을때 뽑아야함",
+          "items": [
+            {
+              "name": "상성뒤집기",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/518cbdd8c7124694.webp?w=96"
+            },
+            {
+              "name": "유리바주카",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e688d0f7fdf0bc72.webp?w=96"
+            },
+            {
+              "name": "프로무빙러",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/515d2e8b8be751c3.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "A",
+          "description": "나쁘지않음",
+          "items": [
+            {
+              "name": "뒷라인부스터",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e0274c0382ebf569.webp?w=96"
+            },
+            {
+              "name": "든든한후방",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bcf8cbf8c3b4feb3.webp?w=96"
+            },
+            {
+              "name": "물의기운1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ea8a33562858dd8a.webp?w=96"
+            },
+            {
+              "name": "물의기운2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/064f00cf1a6ace9c.webp?w=96"
+            },
+            {
+              "name": "물의기운3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/579c6892071a8cfc.webp?w=96"
+            },
+            {
+              "name": "불의기운1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2aecd5a4d7975ee5.webp?w=96"
+            },
+            {
+              "name": "불의기운2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/06dabe96bf3a5b12.webp?w=96"
+            },
+            {
+              "name": "불의기운3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fbf8deb63a0ac65c.webp?w=96"
+            },
+            {
+              "name": "성수의경계",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/79949ee9f6798718.webp?w=96"
+            },
+            {
+              "name": "센터데뷔",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/876140057ef8c2e7.webp?w=96"
+            },
+            {
+              "name": "소수정예",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/faee85f83ea449ae.webp?w=96"
+            },
+            {
+              "name": "슬롯머신2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/659db2dcfbd53e67.webp?w=96"
+            },
+            {
+              "name": "슬롯머신3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/03c89ded6f9ab136.webp?w=96"
+            },
+            {
+              "name": "슬롯머신4",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cef0d1d0b60fa756.webp?w=96"
+            },
+            {
+              "name": "운명의데스티니1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/6b3ca09bbef17d91.webp?w=96"
+            },
+            {
+              "name": "운명의데스티니2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/39e73e5befa45e99.webp?w=96"
+            },
+            {
+              "name": "운명의데스티니3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ddc84b85a77f749e.webp?w=96"
+            },
+            {
+              "name": "원쁠원",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e859c6a70a34becc.webp?w=96"
+            },
+            {
+              "name": "원히어로",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cf661b30aa0a2715.webp?w=96"
+            },
+            {
+              "name": "응급용붕대",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9479e63fc0af524d.webp?w=96"
+            },
+            {
+              "name": "자동사냥",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/16962b535d573c3b.webp?w=96"
+            },
+            {
+              "name": "자이언트킬러",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/89013ea5158e37c8.webp?w=96"
+            },
+            {
+              "name": "전기의기운1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7b894552f18e78fc.webp?w=96"
+            },
+            {
+              "name": "전기의기운2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/6a9f05db10c39354.webp?w=96"
+            },
+            {
+              "name": "전기의기운3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4eb9c3cdff3346de.webp?w=96"
+            },
+            {
+              "name": "풀의기운1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b9d99c73f4ed6aa0.webp?w=96"
+            },
+            {
+              "name": "풀의기운2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1afa2a4ce8784149.webp?w=96"
+            },
+            {
+              "name": "풀의기운3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/189c5cb1045942e0.webp?w=96"
+            },
+            {
+              "name": "가드 배지1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0362536298ace137.webp?w=96"
+            },
+            {
+              "name": "딜러 배지1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0c5645db93721f83.webp?w=96"
+            },
+            {
+              "name": "서폿 배지1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/237099838e171efe.webp?w=96"
+            },
+            {
+              "name": "아껴둔 보람",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/97a36a2d18e1d672.webp?w=96"
+            },
+            {
+              "name": "가드 배지2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ad376a55e6859ce3.webp?w=96"
+            },
+            {
+              "name": "딜러 배지2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/60be7a886989ab06.webp?w=96"
+            },
+            {
+              "name": "서폿 배지2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/eb13444420452ad2.webp?w=96"
+            },
+            {
+              "name": "가드 배지3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/f917dc505769eb69.webp?w=96"
+            },
+            {
+              "name": "딜러 배지3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/c9dc59239d52e71c.webp?w=96"
+            },
+            {
+              "name": "서폿 배지3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/fafa28e34c9cd9fa.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "E",
+          "description": "리셋이 빠름",
+          "items": [
+            {
+              "name": "광합성1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2809e33d5487ca5b.webp?w=96"
+            },
+            {
+              "name": "광합성2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/67185cc32a81edcd.webp?w=96"
+            },
+            {
+              "name": "광합성3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3152c833f69e8adf.webp?w=96"
+            },
+            {
+              "name": "바위의기운1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/76323cc310d6fe3a.webp?w=96"
+            },
+            {
+              "name": "바위의기운2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/983d33b23edced57.webp?w=96"
+            },
+            {
+              "name": "바위의기운3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/31b15d588b41ed00.webp?w=96"
+            },
+            {
+              "name": "비정규직",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/65506c3b9696b03c.webp?w=96"
+            },
+            {
+              "name": "성벽",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ff3d16bfe4eb9645.webp?w=96"
+            },
+            {
+              "name": "이별선물",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1164c42648f2f60a.webp?w=96"
+            },
+            {
+              "name": "트리오",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/964a25876075d1ae.webp?w=96"
+            },
+            {
+              "name": "현상금헌터1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f773a0ddc45d1352.webp?w=96"
+            },
+            {
+              "name": "현상금헌터2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/75594c24f41c374e.webp?w=96"
+            },
+            {
+              "name": "현상금헌터3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/629e624e73d28317.webp?w=96"
+            },
+            {
+              "name": "탱커 배지1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/c173d6c391ed24cd.webp?w=96"
+            },
+            {
+              "name": "힐러 배지1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d2bd861f9e76904d.webp?w=96"
+            },
+            {
+              "name": "이능 배지1",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/2bbdc64947a67581.webp?w=96"
+            },
+            {
+              "name": "이능 배지2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/34f4d6f98a2e2cd5.webp?w=96"
+            },
+            {
+              "name": "힐러 배지2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/edcc8c1262e46770.webp?w=96"
+            },
+            {
+              "name": "탱커 배지2",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/b64426cedc06c116.webp?w=96"
+            },
+            {
+              "name": "이능 배지3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0673aef8535aa860.webp?w=96"
+            },
+            {
+              "name": "힐러 배지3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/3935f4780232c6a5.webp?w=96"
+            },
+            {
+              "name": "탱커 배지3",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/5a5c0b1eb5a5b43d.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "특수",
+          "description": "첫번째 칩으로 나왔을때만 좋음",
+          "items": [
+            {
+              "name": "업그레이드패치",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2676ff2712b74fb9.webp?w=96"
+            },
+            {
+              "name": "평준화",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0c34aa89910a116f.webp?w=96"
+            },
+            {
+              "name": "땅따먹기",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/46b039c511be3267.webp?w=96"
+            },
+            {
+              "name": "타생 어게인",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/c6f0bea2591f7286.webp?w=96"
+            },
+            {
+              "name": "배수의 진",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/c57d7f41eed52fca.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "지뢰",
+          "description": "뽑으면 ㅈ됨",
+          "items": [
+            {
+              "name": "셔플",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3f0d8e5dc02b1b0c.webp?w=96"
+            },
+            {
+              "name": "고진감래",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/81d35bdb72104939.webp?w=96"
+            },
+            {
+              "name": "타타 홀로 집에",
+              "stage": null,
+              "url": "",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/b02f0e9785c57ef6.webp?w=96"
+            }
+          ]
+        }
+      ],
+      "rev": "6e1a35d11f9e1bbea6e81502"
+    },
+    {
+      "key": "look",
+      "label": "외모",
+      "url": "https://ttugaguide.kr/index.php/tier?set=look",
+      "patch": "11.04",
+      "modified": "12.02",
+      "editor": "",
+      "groups": [
+        {
+          "grade": "S+",
+          "description": "한눈에 반함",
+          "items": [
+            {
+              "name": "실눈매구",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0d8a663bceb6bd1c.webp?w=96"
+            },
+            {
+              "name": "엠퍼러플",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/abf9d47934a96d5a.webp?w=96"
+            },
+            {
+              "name": "블루스웰",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/60594819dcd92f6d.webp?w=96"
+            },
+            {
+              "name": "에스텔레핀",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5a2c0f91b4326811.webp?w=96"
+            },
+            {
+              "name": "아마니타",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/07370da603ef2268.webp?w=96"
+            },
+            {
+              "name": "네이처스파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/59220aaff6f1ebff.webp?w=96"
+            },
+            {
+              "name": "맨티키리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/58b01ea606fbffd0.png?w=96"
+            },
+            {
+              "name": "파라다이쉬룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2cb801bbac8730e3.webp?w=96"
+            },
+            {
+              "name": "해탈선인킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ba23f7cf8bab2e37.png?w=96"
+            },
+            {
+              "name": "젬하트넬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377276a57d3f2cf7.webp?w=96"
+            },
+            {
+              "name": "찌부리",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a4e7d17f605ea92e.webp?w=96"
+            },
+            {
+              "name": "버니히메",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/377c5aa19f1b1ecc.webp?w=96"
+            },
+            {
+              "name": "천둥마",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ce1b1d899da802f4.png?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "S",
+          "description": "예쁨",
+          "items": [
+            {
+              "name": "동글여우",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8078c85458d69852.webp?w=96"
+            },
+            {
+              "name": "실눈여우",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/443e55ca04e460eb.webp?w=96"
+            },
+            {
+              "name": "실눈미호",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/48",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e03db564754e19a4.webp?w=96"
+            },
+            {
+              "name": "카엔냥",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/62af1c1780fe8124.webp?w=96"
+            },
+            {
+              "name": "화염나비",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/540c79ec5b3134f1.webp?w=96"
+            },
+            {
+              "name": "버니징어",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d8f4ae58463c879d.webp?w=96"
+            },
+            {
+              "name": "블루리플",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d63069deff0abb22.webp?w=96"
+            },
+            {
+              "name": "엘로핀",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/39bf05cae3e10162.webp?w=96"
+            },
+            {
+              "name": "젤로라",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2ed0a4a4cdc89d43.webp?w=96"
+            },
+            {
+              "name": "퀸징어",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0f955ec4f129af01.webp?w=96"
+            },
+            {
+              "name": "빙달냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/edfc5e3d533e0069.webp?w=96"
+            },
+            {
+              "name": "젤로리아",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9f3b58913ef802bb.webp?w=96"
+            },
+            {
+              "name": "페어리징어",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/004f4f3423e81a8d.webp?w=96"
+            },
+            {
+              "name": "맨티오라",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2f851341f3ad7243.webp?w=96"
+            },
+            {
+              "name": "맨티퀸",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/dfca6f51a229d4a7.webp?w=96"
+            },
+            {
+              "name": "써니플라",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4e2377774e4e629c.webp?w=96"
+            },
+            {
+              "name": "킹과구리",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3b6c99c3c424aae7.webp?w=96"
+            },
+            {
+              "name": "포레스파",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/eb9b9c28c917748f.webp?w=96"
+            },
+            {
+              "name": "골든플라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e30d1d6228189aa4.png?w=96"
+            },
+            {
+              "name": "크로노울",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/95fba844240a5286.webp?w=96"
+            },
+            {
+              "name": "팬텀블룸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/feca6d920363b34f.webp?w=96"
+            },
+            {
+              "name": "스타버니",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/319b0d064030419b.webp?w=96"
+            },
+            {
+              "name": "섬광반디",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2694c7b82033e797.png?w=96"
+            },
+            {
+              "name": "스타퀸",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/15f99a02e4fdc481.png?w=96"
+            },
+            {
+              "name": "갤럭시램",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b48dcf9f200cc2aa.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "A",
+          "description": "멋있음",
+          "items": [
+            {
+              "name": "권랑이",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/44d855889bcdb5ae.webp?w=96"
+            },
+            {
+              "name": "호랑사부",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/48ddaa467f8c9b0b.webp?w=96"
+            },
+            {
+              "name": "랍스타이슨",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/abe6c875c4edea8c.png?w=96"
+            },
+            {
+              "name": "헬하운댕",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b556dba400b770ef.webp?w=96"
+            },
+            {
+              "name": "호랑대사",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/48e1c506136e876f.webp?w=96"
+            },
+            {
+              "name": "스테이키돈",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0957af1f04fd9e26.webp?w=96"
+            },
+            {
+              "name": "카진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c8ad0f78aa0b6de9.webp?w=96"
+            },
+            {
+              "name": "플레임티탄",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/99ec18e3cd585f67.webp?w=96"
+            },
+            {
+              "name": "헬트리온",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/204b394eccc7c4d8.webp?w=96"
+            },
+            {
+              "name": "호랑권존",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/63",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/528d3db4ba383009.webp?w=96"
+            },
+            {
+              "name": "극곰",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bfe038cf1450dc18.png?w=96"
+            },
+            {
+              "name": "그랩몬",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0402f9f86a97b80d.webp?w=96"
+            },
+            {
+              "name": "미즈카게자드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e0d609d25733b844.webp?w=96"
+            },
+            {
+              "name": "빙설웅",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/af0ed992f694748c.png?w=96"
+            },
+            {
+              "name": "인스머스의 군주",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fd506d2fdad12d3b.webp?w=96"
+            },
+            {
+              "name": "다크플",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/50e9420e5ea5b0b6.webp?w=96"
+            },
+            {
+              "name": "초월킹과구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/55184200826102d2.png?w=96"
+            },
+            {
+              "name": "몽당멍",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/82",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/f307001dfa52d696.png?w=96"
+            },
+            {
+              "name": "큰돌북이",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5ffd3c35fdeb5068.webp?w=96"
+            },
+            {
+              "name": "훈트펜",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/82",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ac74a3111df0c8db.png?w=96"
+            },
+            {
+              "name": "두둥구리",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ba4a7712a7a2aab9.png?w=96"
+            },
+            {
+              "name": "무신몽",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/924481064ca993e7.webp?w=96"
+            },
+            {
+              "name": "바위북이",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/428b99d5c118267e.webp?w=96"
+            },
+            {
+              "name": "반야무기",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/073015951980e412.webp?w=96"
+            },
+            {
+              "name": "스톤질라",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c06c1b3ae515a015.png?w=96"
+            },
+            {
+              "name": "젬마이넬",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f7b95ba0b55e8c2b.webp?w=96"
+            },
+            {
+              "name": "캥권왕",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/89e30956054a25db.webp?w=96"
+            },
+            {
+              "name": "다둥쥐",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/e833ecd567a1ed0c.png?w=96"
+            },
+            {
+              "name": "대사제구리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6d177ec842f9cc0.webp?w=96"
+            },
+            {
+              "name": "마운틴피어스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d61062e860d52dd2.png?w=96"
+            },
+            {
+              "name": "메테오톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4d254cb739a771a3.webp?w=96"
+            },
+            {
+              "name": "반메훔무기",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0de419b4b3e1742c.png?w=96"
+            },
+            {
+              "name": "손오몽",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ace6da187755ff32.webp?w=96"
+            },
+            {
+              "name": "왕돌북이",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5af966e607c941c4.png?w=96"
+            },
+            {
+              "name": "볼티우스",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fa8916618ee1c8f0.webp?w=96"
+            },
+            {
+              "name": "썬디리르",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d91ded34fd5064b4.webp?w=96"
+            },
+            {
+              "name": "볼티핀",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d39914c5bb1234a5.png?w=96"
+            },
+            {
+              "name": "썬더램",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e269e966f4068c93.webp?w=96"
+            },
+            {
+              "name": "썬더콘",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e1e6a00fba35329d.webp?w=96"
+            },
+            {
+              "name": "썬더투스",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fb5779cd778881f6.webp?w=96"
+            },
+            {
+              "name": "썬둘버린",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e674e83430dfe01f.webp?w=96"
+            },
+            {
+              "name": "원디기니",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9279376298745b5a.webp?w=96"
+            },
+            {
+              "name": "일렉 엘크",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/608b2b3d36cbb337.png?w=96"
+            },
+            {
+              "name": "메가기니",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/461a418ad7602ba3.webp?w=96"
+            },
+            {
+              "name": "볼티킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e40d844e5f19858a.webp?w=96"
+            },
+            {
+              "name": "썬드리우스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/61bf80e93dc3566a.webp?w=96"
+            },
+            {
+              "name": "오로라반디",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp?w=96"
+            },
+            {
+              "name": "일렉 알파",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6b71f64aae18512.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "B",
+          "description": "귀여움",
+          "items": [
+            {
+              "name": "불꽃댕",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fad7d3727a297423.webp?w=96"
+            },
+            {
+              "name": "불꽃짹",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/37",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/297dede744e9249f.webp?w=96"
+            },
+            {
+              "name": "블루플릭",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/13af855475102b3f.webp?w=96"
+            },
+            {
+              "name": "이하라이",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3b8eabcb9c7277e7.webp?w=96"
+            },
+            {
+              "name": "팡다람",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/17",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/37ac715edd15de1d.webp?w=96"
+            },
+            {
+              "name": "버거돈",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e0dc7303e87b86b6.webp?w=96"
+            },
+            {
+              "name": "블루혼",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9f4e60fbbd2e10fa.webp?w=96"
+            },
+            {
+              "name": "펑다람",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/17",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8217791f1526242f.png?w=96"
+            },
+            {
+              "name": "히네코",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/55",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ff8d7a32a444627a.webp?w=96"
+            },
+            {
+              "name": "공강치",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9aec72309aaf9567.webp?w=96"
+            },
+            {
+              "name": "귤피바라",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/56",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/12eb0e9ab04d6d28.webp?w=96"
+            },
+            {
+              "name": "꼬물징어",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/30",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4dfc0acad78bff8f.webp?w=96"
+            },
+            {
+              "name": "돌피",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2990b1a4b0dfa683.webp?w=96"
+            },
+            {
+              "name": "멍무노",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/67b9a3fb926712ef.webp?w=96"
+            },
+            {
+              "name": "백꼼",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2f6eef896d4ab0f2.png?w=96"
+            },
+            {
+              "name": "부릅펭",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/744780795458e8d8.webp?w=96"
+            },
+            {
+              "name": "수줍게",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/43",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/721a6fc9e127d8ef.webp?w=96"
+            },
+            {
+              "name": "얼음냥",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bf0413326917d48b.webp?w=96"
+            },
+            {
+              "name": "졸레리",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/233e41073ac7af20.webp?w=96"
+            },
+            {
+              "name": "꽁꽁냥",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bdb4c32d9647ba43.webp?w=96"
+            },
+            {
+              "name": "돌러블",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/77",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/799a0cada7bd408f.webp?w=96"
+            },
+            {
+              "name": "미스티",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/527a0c0ebccb1e24.png?w=96"
+            },
+            {
+              "name": "백곰",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/14",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/52870da475144891.png?w=96"
+            },
+            {
+              "name": "어부바라",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/56",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/45f5da5757166e9f.webp?w=96"
+            },
+            {
+              "name": "꽁냥킹",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/38",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e01b8fad7046fd11.webp?w=96"
+            },
+            {
+              "name": "따가볼",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4fdad722f8ce8b5b.webp?w=96"
+            },
+            {
+              "name": "똑딱부옹",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/17418b8be5574b4b.webp?w=96"
+            },
+            {
+              "name": "맨티니",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/11",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/53147aff2c68a0bf.webp?w=96"
+            },
+            {
+              "name": "미니콩",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/10/b2a36fd6b3f6bb00.webp?w=96"
+            },
+            {
+              "name": "쉬루미",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/14ec4dbf95f3f428.webp?w=96"
+            },
+            {
+              "name": "스트배스",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/28",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3ebe4c1836b8db19.webp?w=96"
+            },
+            {
+              "name": "앰풀스파",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8e9ce069dea9c805.webp?w=96"
+            },
+            {
+              "name": "어두미",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8b5a35982e381125.webp?w=96"
+            },
+            {
+              "name": "용과구리",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b263622afa563d31.webp?w=96"
+            },
+            {
+              "name": "파릇꼬꼬",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/41",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1ba0a23d2c4f47af.webp?w=96"
+            },
+            {
+              "name": "판꼬물",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4e7c71441cf6c278.webp?w=96"
+            },
+            {
+              "name": "해바라미",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b90e6b09bd33f612.webp?w=96"
+            },
+            {
+              "name": "럭키꼬꼬",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/41",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/051b3edb2e4b537d.webp?w=96"
+            },
+            {
+              "name": "보틀스파",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/13",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0b5adf927dc2ab0d.webp?w=96"
+            },
+            {
+              "name": "빅과구리",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/49",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/17a4d29adc4aaf43.webp?w=96"
+            },
+            {
+              "name": "선프리티",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/60",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3586a611a8f88c64.webp?w=96"
+            },
+            {
+              "name": "스트배배스",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/28",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b246cfe904148826.webp?w=96"
+            },
+            {
+              "name": "틱토울",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e5abe0f8b0de8ebc.webp?w=96"
+            },
+            {
+              "name": "판동이",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c02dc31162d64500.webp?w=96"
+            },
+            {
+              "name": "슬로울",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/33",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2e761951ade97b01.png?w=96"
+            },
+            {
+              "name": "판식이",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4f96ed94703f68c6.png?w=96"
+            },
+            {
+              "name": "판대협",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/57",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/190bc7fc91265c85.webp?w=96"
+            },
+            {
+              "name": "글리트넬",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b1b86811ff21dd2e.webp?w=96"
+            },
+            {
+              "name": "노굴",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1d812fdf520a0e2f.webp?w=96"
+            },
+            {
+              "name": "돌북이",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/64",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5a372edd119c82ea.webp?w=96"
+            },
+            {
+              "name": "무서웡",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7b5f066b3eada727.webp?w=96"
+            },
+            {
+              "name": "분신몽",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a8dbef159e33a398.webp?w=96"
+            },
+            {
+              "name": "뿅더지",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fe1b27bc1a0865a8.webp?w=96"
+            },
+            {
+              "name": "스톤자드",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/448ee994594017b5.webp?w=96"
+            },
+            {
+              "name": "졸음도치",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/65",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9d6170f578d2635f.webp?w=96"
+            },
+            {
+              "name": "도둑굴",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e557fc9a536e4d07.webp?w=96"
+            },
+            {
+              "name": "몽둥몽",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/73",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/48271685b067e503.webp?w=96"
+            },
+            {
+              "name": "괴도굴",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/af159e68f6de1d38.webp?w=96"
+            },
+            {
+              "name": "롱훈트",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/82",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/cfc118be2f3c5ea0.png?w=96"
+            },
+            {
+              "name": "루팡굴",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/76",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87f0eb1dd2dad39.webp?w=96"
+            },
+            {
+              "name": "회오리훈트",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/82",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0e038ffcbc19eda3.png?w=96"
+            },
+            {
+              "name": "마네키",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a3dd2e783824932e.webp?w=96"
+            },
+            {
+              "name": "멍둥어",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/21",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ef37b75e9fef8907.png?w=96"
+            },
+            {
+              "name": "베이비콘",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fa12868b034f6404.webp?w=96"
+            },
+            {
+              "name": "볼티언",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/40",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e09d9debeec90786.webp?w=96"
+            },
+            {
+              "name": "썬디",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/53",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f65f046093fd2c91.webp?w=96"
+            },
+            {
+              "name": "에그버니",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/29",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/1f3fc8de8c917589.webp?w=96"
+            },
+            {
+              "name": "일렉 파운",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fe4944ac3023326e.webp?w=96"
+            },
+            {
+              "name": "점반디",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/602ff1688c8b24d7.webp?w=96"
+            },
+            {
+              "name": "찌륵뱃",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/82a337f21b740a26.webp?w=96"
+            },
+            {
+              "name": "파직갱",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/16",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a4e9c5c1a31d2c67.webp?w=96"
+            },
+            {
+              "name": "포슬양",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cb3d3b897259efbc.webp?w=96"
+            },
+            {
+              "name": "플러버",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/9d9f85b5436b8620.png?w=96"
+            },
+            {
+              "name": "구름양",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/47",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9952ab02507f43c3.webp?w=96"
+            },
+            {
+              "name": "덴네코",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a8fc231349c2cedd.webp?w=96"
+            },
+            {
+              "name": "일렉 가젤",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/39",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/61d6e09b72258043.webp?w=96"
+            },
+            {
+              "name": "일렉콘",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/50",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/34c605d88813ebf3.png?w=96"
+            },
+            {
+              "name": "일렉투스",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7accab5e2584fed2.webp?w=96"
+            },
+            {
+              "name": "쿠쿵갱",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/16",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8ed74a1c5d2f9c3d.webp?w=96"
+            },
+            {
+              "name": "라이냥",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c30df39ce8003bec.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "C",
+          "description": "취향을 탐",
+          "items": [
+            {
+              "name": "엠버웜",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/efc0fae2eff0fb83.webp?w=96"
+            },
+            {
+              "name": "잽쉬림",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f396bd6bcebc017a.png?w=96"
+            },
+            {
+              "name": "푸슈컹크",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/926d613ce7e0e21e.webp?w=96"
+            },
+            {
+              "name": "가스컹크",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3662b89dddbc1cad.webp?w=96"
+            },
+            {
+              "name": "불댕댕",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/35",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/993f0b7a4ba2948c.webp?w=96"
+            },
+            {
+              "name": "호롱나비",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/34",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/47cbb8b0eed0214e.webp?w=96"
+            },
+            {
+              "name": "화륵짹",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/37",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b19f0cb03a7cb5f2.webp?w=96"
+            },
+            {
+              "name": "블래스텅크",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a1162048c3fa9b2d.webp?w=96"
+            },
+            {
+              "name": "블루톱스",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/808f8d70e0b7c52d.webp?w=96"
+            },
+            {
+              "name": "롱테일톱스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/36",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c1a86e44773c4ccf.png?w=96"
+            },
+            {
+              "name": "꼬집게",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b102ed6e0cb0703a.png?w=96"
+            },
+            {
+              "name": "아쿠레온",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/31f4176c64a01cb1.webp?w=96"
+            },
+            {
+              "name": "이슬웜",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/25",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/14efa5e7dadef570.webp?w=96"
+            },
+            {
+              "name": "졸레리나",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/62",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/43bbf73bc59ebaec.webp?w=96"
+            },
+            {
+              "name": "통통강치",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8cbd5edd37cb42d4.png?w=96"
+            },
+            {
+              "name": "드림강치킹",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/01b3a56703c41467.webp?w=96"
+            },
+            {
+              "name": "메롱파카",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4390be33dc400e08.webp?w=96"
+            },
+            {
+              "name": "가시몬",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/792eef91807e05f9.png?w=96"
+            },
+            {
+              "name": "섀도플",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/58",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8e3cad993434d971.webp?w=96"
+            },
+            {
+              "name": "헐루시니",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/31",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2152fde50a6ceee6.webp?w=96"
+            },
+            {
+              "name": "선인킹",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/42",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/214776bd1c4b9dcd.png?w=96"
+            },
+            {
+              "name": "동구리",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/cd02b96504023d1e.webp?w=96"
+            },
+            {
+              "name": "동자뱀",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87df1dd4c32131c.webp?w=96"
+            },
+            {
+              "name": "덩구리",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/72",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/238d230f43de110c.webp?w=96"
+            },
+            {
+              "name": "록자드",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/66",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/283ad85c315ac489.webp?w=96"
+            },
+            {
+              "name": "반야콘다",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/71",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5c8235482414d616.webp?w=96"
+            },
+            {
+              "name": "정찰더지",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c537c94fd8a6b2d6.png?w=96"
+            },
+            {
+              "name": "젬스토넬",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/67",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/86dbf18cf06fd46a.webp?w=96"
+            },
+            {
+              "name": "방콕기니",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3540bc5cfc36553c.webp?w=96"
+            },
+            {
+              "name": "야광반디",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/27",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/515dadd4de6d8fb0.webp?w=96"
+            },
+            {
+              "name": "일렉트루칸",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/07dd67e86cffdba0.png?w=96"
+            },
+            {
+              "name": "라이진냥",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/52",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/9ca741c596da6572.webp?w=96"
+            },
+            {
+              "name": "일렉디바칸",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/46c2980e2bb45a26.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "D",
+          "description": "아쉬움",
+          "items": [
+            {
+              "name": "뜨끈챙",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/37c7ca9ff12db34e.webp?w=96"
+            },
+            {
+              "name": "사발돈",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/eb11e96acff27527.webp?w=96"
+            },
+            {
+              "name": "탱글뽁",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d3e63de0e1d31426.webp?w=96"
+            },
+            {
+              "name": "훅프론",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/20",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fb03ed2bef9c71d7.png?w=96"
+            },
+            {
+              "name": "샤브돈",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/18",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/26aa3cd941c0e7a8.webp?w=96"
+            },
+            {
+              "name": "블레이징크",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/44",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/710197ec3577ba9d.webp?w=96"
+            },
+            {
+              "name": "굳세게",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/43",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/93625ecc104e0ba2.webp?w=96"
+            },
+            {
+              "name": "버럭펭",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/69b5665924c27e96.png?w=96"
+            },
+            {
+              "name": "아쿠자드",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/ea43ca7a1eb1a4b8.webp?w=96"
+            },
+            {
+              "name": "콰직게",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/74e73bff22049d6c.png?w=96"
+            },
+            {
+              "name": "강치킹",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/12",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3aff1799d89cee16.webp?w=96"
+            },
+            {
+              "name": "왕집게",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/54",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/6ee9f17f820b3dd5.webp?w=96"
+            },
+            {
+              "name": "황제펭",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/71a765d7b2adf3f3.png?w=96"
+            },
+            {
+              "name": "그랜드펭",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/59",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/119a1a10047e278a.png?w=96"
+            },
+            {
+              "name": "악동파카",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3eeba4f4f3bb2990.webp?w=96"
+            },
+            {
+              "name": "비틀맨",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/73403017562d7d23.png?w=96"
+            },
+            {
+              "name": "뒷짐쥐",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/10/132f65a825e8ebdc.webp?w=96"
+            },
+            {
+              "name": "뚜로몬",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/136a28bcf7a3857f.webp?w=96"
+            },
+            {
+              "name": "드루왕",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/e7b5c10a9931e822.webp?w=96"
+            },
+            {
+              "name": "어부쥐",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/10/b006d2e82be2deb0.webp?w=96"
+            },
+            {
+              "name": "쿨쿨도치",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/65",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2aa111ae8abdf777.webp?w=96"
+            },
+            {
+              "name": "캥전더리",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/74",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a5e858b350a83864.webp?w=96"
+            },
+            {
+              "name": "캐비기니",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/15",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/56d919166d3c9286.webp?w=96"
+            },
+            {
+              "name": "지직부리",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/46",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/073a1d527aade253.webp?w=96"
+            },
+            {
+              "name": "로드투스",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/26",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/49ae80237db7b56d.webp?w=96"
+            }
+          ]
+        },
+        {
+          "grade": "E",
+          "description": "많이 아쉬움",
+          "items": [
+            {
+              "name": "꼬꼬닭",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/81",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/52263ca962f36f8a.png?w=96"
+            },
+            {
+              "name": "불두껍",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0373196f654ad11c.webp?w=96"
+            },
+            {
+              "name": "초밥뽁",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8017a3ef49848b8c.png?w=96"
+            },
+            {
+              "name": "푸다닭",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/81",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/7930ba93d53ed111.png?w=96"
+            },
+            {
+              "name": "낼름맹꽁",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c5564a718311eed2.webp?w=96"
+            },
+            {
+              "name": "달인뽁",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/6dafa8a3e1f6ebc7.png?w=96"
+            },
+            {
+              "name": "화다닭",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/81",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/59a222ee4f359d10.png?w=96"
+            },
+            {
+              "name": "배불뚝껍",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/19",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3b5ead914dec98e1.webp?w=96"
+            },
+            {
+              "name": "와다다닭",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/81",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ac6f3f8bd3d8e529.webp?w=96"
+            },
+            {
+              "name": "장인뽁",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/32",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/53b62127899a095b.webp?w=96"
+            },
+            {
+              "name": "본투피시",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/4c5ec7203fc41275.webp?w=96"
+            },
+            {
+              "name": "어항무노",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d8ced60aeee62717.webp?w=96"
+            },
+            {
+              "name": "파이렛피시",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/84c79ff9a8a773b3.webp?w=96"
+            },
+            {
+              "name": "무노바타",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/dcc5d7a394f2ef00.webp?w=96"
+            },
+            {
+              "name": "미즈닌자드",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/24",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/341240b2dfe840dd.webp?w=96"
+            },
+            {
+              "name": "스패로우피시",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/51",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0a1f6dc9576d2be3.webp?w=96"
+            },
+            {
+              "name": "무노로드",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/23",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/49cce4e9b1108304.png?w=96"
+            },
+            {
+              "name": "그린비틀",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/69ad62d30bc10b85.webp?w=96"
+            },
+            {
+              "name": "바나콩",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/10/272e6d45378713b5.webp?w=96"
+            },
+            {
+              "name": "쿨비틀",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d4e72f2500e7468f.webp?w=96"
+            },
+            {
+              "name": "멀바파카",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a98868680adc37db.webp?w=96"
+            },
+            {
+              "name": "몸짱비틀",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/22",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/85c3e7a8fd7fc480.png?w=96"
+            },
+            {
+              "name": "바나킹",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/f378da70b2713f75.png?w=96"
+            },
+            {
+              "name": "바나바바",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/79",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/27a584768f3bc8c1.png?w=96"
+            },
+            {
+              "name": "빌런파카",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/45",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/7a97448f08a8a318.webp?w=96"
+            },
+            {
+              "name": "머드피그",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/69",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5c97b93c3a40c882.webp?w=96"
+            },
+            {
+              "name": "히뽀",
+              "stage": 1,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/614e1c2885734f4f.webp?w=96"
+            },
+            {
+              "name": "로큰피그",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/69",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/47878cf4fe2dbd56.png?w=96"
+            },
+            {
+              "name": "불도저몬",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bc9447eccbc00781.png?w=96"
+            },
+            {
+              "name": "히퐁",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2ac5c2d492b3f11d.png?w=96"
+            },
+            {
+              "name": "벙커더지",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/bcb1218989dcaaf2.png?w=96"
+            },
+            {
+              "name": "불도저킹",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/68",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/3916a7771955a063.webp?w=96"
+            },
+            {
+              "name": "육아쥐",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/78",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/8c59ff928b29bb83.png?w=96"
+            },
+            {
+              "name": "하아망",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/2cded85f63d4d375.webp?w=96"
+            },
+            {
+              "name": "캐슬더지",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/70",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/8c55135c49282020.webp?w=96"
+            },
+            {
+              "name": "하만드라",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/75",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/92e6d70bed4df119.png?w=96"
+            },
+            {
+              "name": "볼티버",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/1cc91db96da47bfe.png?w=96"
+            },
+            {
+              "name": "지직둥어",
+              "stage": 2,
+              "url": "https://ttugaguide.kr/index.php/dex/21",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/09/d4a13ea81dc7c0c2.webp?w=96"
+            },
+            {
+              "name": "쓰리핀",
+              "stage": 3,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/75ea90ab2adcdce4.png?w=96"
+            },
+            {
+              "name": "메가볼트비",
+              "stage": 4,
+              "url": "https://ttugaguide.kr/index.php/dex/80",
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d5c054a7e934e739.png?w=96"
+            }
+          ]
+        }
+      ],
+      "rev": "04180721c20058e2e6cebe8f"
+    }
+  ],
+  "usage": {
+    "schema": 2,
+    "countBy": "family",
+    "attemptedAt": "2026-12-10T05:37:14.185922+00:00",
+    "cutoff": "2026-12-02",
+    "modes": {
+      "sc": {
+        "countBy": "family",
+        "checkedAt": "2026-12-10T05:38:37.442244+00:00",
+        "cutoff": "2026-12-02",
+        "examined": 60,
+        "excluded": 60,
+        "errors": 0,
+        "pages": 3,
+        "limit": 60,
+        "all": {
+          "sample": 0,
+          "counts": {},
+          "groups": {}
+        },
+        "current": {
+          "sample": 0,
+          "counts": {},
+          "groups": {}
+        },
+        "dateFrom": null,
+        "dateTo": null
+      },
+      "raid": {
+        "countBy": "family",
+        "checkedAt": "2026-12-10T05:39:43.362562+00:00",
+        "cutoff": "2026-12-02",
+        "examined": 46,
+        "excluded": 24,
+        "errors": 2,
+        "pages": 3,
+        "limit": 100,
+        "all": {
+          "sample": 20,
+          "counts": {
+            "11": 17,
+            "31": 19,
+            "40": 8,
+            "50": 1,
+            "47": 3,
+            "15": 1,
+            "73": 10,
+            "46": 1,
+            "57": 5,
+            "16": 1,
+            "39": 3,
+            "29": 19,
+            "21": 1,
+            "26": 13,
+            "53": 1,
+            "35": 10,
+            "19": 6,
+            "17": 6,
+            "48": 8,
+            "51": 7,
+            "37": 4,
+            "36": 11,
+            "32": 3,
+            "34": 19,
+            "63": 3,
+            "44": 8,
+            "20": 7,
+            "13": 2,
+            "25": 14,
+            "33": 3,
+            "42": 3,
+            "22": 3,
+            "49": 4,
+            "30": 8,
+            "60": 7,
+            "41": 3,
+            "55": 2,
+            "59": 1,
+            "43": 1,
+            "77": 1,
+            "38": 3,
+            "56": 1,
+            "54": 2,
+            "45": 1,
+            "64": 6,
+            "72": 6,
+            "66": 7,
+            "69": 4,
+            "71": 6,
+            "65": 5,
+            "70": 4,
+            "68": 1,
+            "67": 2,
+            "75": 1,
+            "76": 2,
+            "74": 1
+          },
+          "groups": {
+            "어인 쫌비": {
+              "sample": 2,
+              "counts": {
+                "11": 2,
+                "31": 2,
+                "40": 2,
+                "50": 1,
+                "47": 2,
+                "15": 1,
+                "73": 2,
+                "46": 1,
+                "57": 1,
+                "16": 1,
+                "39": 2,
+                "29": 2,
+                "21": 1,
+                "26": 2,
+                "53": 1,
+                "64": 1,
+                "38": 1,
+                "66": 1,
+                "49": 1,
+                "60": 1,
+                "34": 1
+              }
+            },
+            "결재 쫌비": {
+              "sample": 8,
+              "counts": {
+                "35": 8,
+                "31": 7,
+                "19": 6,
+                "17": 6,
+                "48": 7,
+                "51": 4,
+                "37": 4,
+                "36": 8,
+                "32": 3,
+                "34": 8,
+                "29": 7,
+                "63": 3,
+                "26": 7,
+                "44": 7,
+                "20": 7,
+                "11": 7,
+                "25": 7,
+                "40": 5,
+                "55": 1,
+                "38": 1,
+                "30": 1,
+                "39": 1,
+                "73": 1,
+                "54": 1,
+                "60": 1,
+                "47": 1,
+                "57": 1
+              }
+            },
+            "건달 쫌비": {
+              "sample": 3,
+              "counts": {
+                "11": 3,
+                "13": 2,
+                "25": 3,
+                "31": 3,
+                "33": 3,
+                "42": 3,
+                "22": 3,
+                "49": 3,
+                "36": 3,
+                "57": 2,
+                "30": 3,
+                "29": 3,
+                "60": 3,
+                "41": 3,
+                "34": 3,
+                "40": 1,
+                "45": 1
+              }
+            },
+            "취객 쫌비": {
+              "sample": 1,
+              "counts": {
+                "35": 1,
+                "31": 1,
+                "59": 1,
+                "43": 1,
+                "77": 1,
+                "38": 1,
+                "56": 1,
+                "73": 1,
+                "48": 1,
+                "51": 1,
+                "54": 1,
+                "30": 1,
+                "29": 1,
+                "26": 1,
+                "34": 1
+              }
+            },
+            "가왕 쫌비": {
+              "sample": 6,
+              "counts": {
+                "11": 5,
+                "25": 4,
+                "31": 6,
+                "64": 5,
+                "72": 6,
+                "73": 6,
+                "66": 6,
+                "69": 4,
+                "30": 3,
+                "29": 6,
+                "60": 2,
+                "26": 3,
+                "71": 6,
+                "34": 6,
+                "65": 5,
+                "70": 4,
+                "68": 1,
+                "67": 2,
+                "35": 1,
+                "51": 2,
+                "57": 1,
+                "55": 1,
+                "44": 1,
+                "75": 1,
+                "76": 2,
+                "74": 1
+              }
+            }
+          }
+        },
+        "current": {
+          "sample": 2,
+          "counts": {
+            "11": 2,
+            "25": 2,
+            "19": 1,
+            "31": 2,
+            "35": 1,
+            "40": 2,
+            "37": 1,
+            "36": 2,
+            "32": 1,
+            "55": 1,
+            "29": 2,
+            "63": 1,
+            "26": 1,
+            "44": 1,
+            "34": 2,
+            "33": 1,
+            "45": 1,
+            "42": 1,
+            "22": 1,
+            "49": 1,
+            "30": 1,
+            "60": 1,
+            "41": 1
+          },
+          "groups": {
+            "결재 쫌비": {
+              "sample": 1,
+              "counts": {
+                "11": 1,
+                "25": 1,
+                "19": 1,
+                "31": 1,
+                "35": 1,
+                "40": 1,
+                "37": 1,
+                "36": 1,
+                "32": 1,
+                "55": 1,
+                "29": 1,
+                "63": 1,
+                "26": 1,
+                "44": 1,
+                "34": 1
+              }
+            },
+            "건달 쫌비": {
+              "sample": 1,
+              "counts": {
+                "11": 1,
+                "25": 1,
+                "31": 1,
+                "40": 1,
+                "33": 1,
+                "45": 1,
+                "42": 1,
+                "22": 1,
+                "49": 1,
+                "36": 1,
+                "30": 1,
+                "29": 1,
+                "60": 1,
+                "41": 1,
+                "34": 1
+              }
+            }
+          }
+        },
+        "dateFrom": "2026-09-13",
+        "dateTo": "2026-12-08"
+      }
+    },
+    "status": {
+      "sc": "ok",
+      "raid": "partial"
+    }
+  }
+}

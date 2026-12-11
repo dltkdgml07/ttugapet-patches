@@ -1,0 +1,2329 @@
+{
+  "schema": 1,
+  "raid": {
+    "boards": 46,
+    "totalSlots": 684,
+    "knownSlots": 680,
+    "unknownSlots": 4,
+    "families": [
+      {
+        "familyId": 11,
+        "name": "맨티니",
+        "knownSlots": 35,
+        "slotCountRange": [
+          35,
+          39
+        ],
+        "adoptionCountRange": [
+          35,
+          36
+        ],
+        "adoptionRateRange": [
+          0.7608695652173914,
+          0.782608695652174
+        ],
+        "slotShareRange": [
+          0.05116959064327485,
+          0.05701754385964912
+        ]
+      },
+      {
+        "familyId": 12,
+        "name": "공강치",
+        "knownSlots": 4,
+        "slotCountRange": [
+          4,
+          8
+        ],
+        "adoptionCountRange": [
+          4,
+          7
+        ],
+        "adoptionRateRange": [
+          0.08695652173913043,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.005847953216374269,
+          0.011695906432748537
+        ]
+      },
+      {
+        "familyId": 13,
+        "name": "앰풀스파",
+        "knownSlots": 6,
+        "slotCountRange": [
+          6,
+          10
+        ],
+        "adoptionCountRange": [
+          6,
+          10
+        ],
+        "adoptionRateRange": [
+          0.13043478260869565,
+          0.21739130434782608
+        ],
+        "slotShareRange": [
+          0.008771929824561403,
+          0.014619883040935672
+        ]
+      },
+      {
+        "familyId": 14,
+        "name": "백꼼",
+        "knownSlots": 1,
+        "slotCountRange": [
+          1,
+          5
+        ],
+        "adoptionCountRange": [
+          1,
+          5
+        ],
+        "adoptionRateRange": [
+          0.021739130434782608,
+          0.10869565217391304
+        ],
+        "slotShareRange": [
+          0.0014619883040935672,
+          0.007309941520467836
+        ]
+      },
+      {
+        "familyId": 15,
+        "name": "캐비기니",
+        "knownSlots": 2,
+        "slotCountRange": [
+          2,
+          6
+        ],
+        "adoptionCountRange": [
+          2,
+          5
+        ],
+        "adoptionRateRange": [
+          0.043478260869565216,
+          0.10869565217391304
+        ],
+        "slotShareRange": [
+          0.0029239766081871343,
+          0.008771929824561403
+        ]
+      },
+      {
+        "familyId": 16,
+        "name": "파직갱",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          6
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.13043478260869565
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 17,
+        "name": "팡다람",
+        "knownSlots": 10,
+        "slotCountRange": [
+          10,
+          14
+        ],
+        "adoptionCountRange": [
+          10,
+          14
+        ],
+        "adoptionRateRange": [
+          0.21739130434782608,
+          0.30434782608695654
+        ],
+        "slotShareRange": [
+          0.014619883040935672,
+          0.02046783625730994
+        ]
+      },
+      {
+        "familyId": 18,
+        "name": "사발돈",
+        "knownSlots": 1,
+        "slotCountRange": [
+          1,
+          5
+        ],
+        "adoptionCountRange": [
+          1,
+          5
+        ],
+        "adoptionRateRange": [
+          0.021739130434782608,
+          0.10869565217391304
+        ],
+        "slotShareRange": [
+          0.0014619883040935672,
+          0.007309941520467836
+        ]
+      },
+      {
+        "familyId": 19,
+        "name": "뜨끈챙",
+        "knownSlots": 8,
+        "slotCountRange": [
+          8,
+          12
+        ],
+        "adoptionCountRange": [
+          8,
+          12
+        ],
+        "adoptionRateRange": [
+          0.17391304347826086,
+          0.2608695652173913
+        ],
+        "slotShareRange": [
+          0.011695906432748537,
+          0.017543859649122806
+        ]
+      },
+      {
+        "familyId": 20,
+        "name": "잽쉬림",
+        "knownSlots": 13,
+        "slotCountRange": [
+          13,
+          17
+        ],
+        "adoptionCountRange": [
+          13,
+          16
+        ],
+        "adoptionRateRange": [
+          0.2826086956521739,
+          0.34782608695652173
+        ],
+        "slotShareRange": [
+          0.019005847953216373,
+          0.024853801169590642
+        ]
+      },
+      {
+        "familyId": 21,
+        "name": "멍둥어",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          6
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.13043478260869565
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 22,
+        "name": "그린비틀",
+        "knownSlots": 7,
+        "slotCountRange": [
+          7,
+          11
+        ],
+        "adoptionCountRange": [
+          7,
+          11
+        ],
+        "adoptionRateRange": [
+          0.15217391304347827,
+          0.2391304347826087
+        ],
+        "slotShareRange": [
+          0.01023391812865497,
+          0.01608187134502924
+        ]
+      },
+      {
+        "familyId": 23,
+        "name": "멍무노",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 24,
+        "name": "아쿠레온",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 25,
+        "name": "이슬웜",
+        "knownSlots": 30,
+        "slotCountRange": [
+          30,
+          34
+        ],
+        "adoptionCountRange": [
+          30,
+          32
+        ],
+        "adoptionRateRange": [
+          0.6521739130434783,
+          0.6956521739130435
+        ],
+        "slotShareRange": [
+          0.043859649122807015,
+          0.049707602339181284
+        ]
+      },
+      {
+        "familyId": 26,
+        "name": "찌륵뱃",
+        "knownSlots": 35,
+        "slotCountRange": [
+          35,
+          39
+        ],
+        "adoptionCountRange": [
+          34,
+          34
+        ],
+        "adoptionRateRange": [
+          0.7391304347826086,
+          0.7391304347826086
+        ],
+        "slotShareRange": [
+          0.05116959064327485,
+          0.05701754385964912
+        ]
+      },
+      {
+        "familyId": 27,
+        "name": "점반디",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 28,
+        "name": "스트배스",
+        "knownSlots": 4,
+        "slotCountRange": [
+          4,
+          8
+        ],
+        "adoptionCountRange": [
+          4,
+          8
+        ],
+        "adoptionRateRange": [
+          0.08695652173913043,
+          0.17391304347826086
+        ],
+        "slotShareRange": [
+          0.005847953216374269,
+          0.011695906432748537
+        ]
+      },
+      {
+        "familyId": 29,
+        "name": "에그버니",
+        "knownSlots": 45,
+        "slotCountRange": [
+          45,
+          49
+        ],
+        "adoptionCountRange": [
+          45,
+          45
+        ],
+        "adoptionRateRange": [
+          0.9782608695652174,
+          0.9782608695652174
+        ],
+        "slotShareRange": [
+          0.06578947368421052,
+          0.07163742690058479
+        ]
+      },
+      {
+        "familyId": 30,
+        "name": "꼬물징어",
+        "knownSlots": 23,
+        "slotCountRange": [
+          23,
+          27
+        ],
+        "adoptionCountRange": [
+          23,
+          26
+        ],
+        "adoptionRateRange": [
+          0.5,
+          0.5652173913043478
+        ],
+        "slotShareRange": [
+          0.033625730994152045,
+          0.039473684210526314
+        ]
+      },
+      {
+        "familyId": 31,
+        "name": "쉬루미",
+        "knownSlots": 43,
+        "slotCountRange": [
+          43,
+          47
+        ],
+        "adoptionCountRange": [
+          43,
+          43
+        ],
+        "adoptionRateRange": [
+          0.9347826086956522,
+          0.9347826086956522
+        ],
+        "slotShareRange": [
+          0.06286549707602339,
+          0.06871345029239766
+        ]
+      },
+      {
+        "familyId": 32,
+        "name": "탱글뽁",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 33,
+        "name": "똑딱부옹",
+        "knownSlots": 6,
+        "slotCountRange": [
+          6,
+          10
+        ],
+        "adoptionCountRange": [
+          6,
+          10
+        ],
+        "adoptionRateRange": [
+          0.13043478260869565,
+          0.21739130434782608
+        ],
+        "slotShareRange": [
+          0.008771929824561403,
+          0.014619883040935672
+        ]
+      },
+      {
+        "familyId": 34,
+        "name": "엠버웜",
+        "knownSlots": 42,
+        "slotCountRange": [
+          42,
+          46
+        ],
+        "adoptionCountRange": [
+          42,
+          42
+        ],
+        "adoptionRateRange": [
+          0.9130434782608695,
+          0.9130434782608695
+        ],
+        "slotShareRange": [
+          0.06140350877192982,
+          0.06725146198830409
+        ]
+      },
+      {
+        "familyId": 35,
+        "name": "불꽃댕",
+        "knownSlots": 20,
+        "slotCountRange": [
+          20,
+          24
+        ],
+        "adoptionCountRange": [
+          20,
+          22
+        ],
+        "adoptionRateRange": [
+          0.43478260869565216,
+          0.4782608695652174
+        ],
+        "slotShareRange": [
+          0.029239766081871343,
+          0.03508771929824561
+        ]
+      },
+      {
+        "familyId": 36,
+        "name": "블루플릭",
+        "knownSlots": 16,
+        "slotCountRange": [
+          16,
+          20
+        ],
+        "adoptionCountRange": [
+          16,
+          20
+        ],
+        "adoptionRateRange": [
+          0.34782608695652173,
+          0.43478260869565216
+        ],
+        "slotShareRange": [
+          0.023391812865497075,
+          0.029239766081871343
+        ]
+      },
+      {
+        "familyId": 37,
+        "name": "불꽃짹",
+        "knownSlots": 5,
+        "slotCountRange": [
+          5,
+          9
+        ],
+        "adoptionCountRange": [
+          5,
+          9
+        ],
+        "adoptionRateRange": [
+          0.10869565217391304,
+          0.1956521739130435
+        ],
+        "slotShareRange": [
+          0.007309941520467836,
+          0.013157894736842105
+        ]
+      },
+      {
+        "familyId": 38,
+        "name": "얼음냥",
+        "knownSlots": 12,
+        "slotCountRange": [
+          12,
+          16
+        ],
+        "adoptionCountRange": [
+          12,
+          15
+        ],
+        "adoptionRateRange": [
+          0.2608695652173913,
+          0.32608695652173914
+        ],
+        "slotShareRange": [
+          0.017543859649122806,
+          0.023391812865497075
+        ]
+      },
+      {
+        "familyId": 39,
+        "name": "일렉 파운",
+        "knownSlots": 7,
+        "slotCountRange": [
+          7,
+          11
+        ],
+        "adoptionCountRange": [
+          7,
+          10
+        ],
+        "adoptionRateRange": [
+          0.15217391304347827,
+          0.21739130434782608
+        ],
+        "slotShareRange": [
+          0.01023391812865497,
+          0.01608187134502924
+        ]
+      },
+      {
+        "familyId": 40,
+        "name": "볼티언",
+        "knownSlots": 20,
+        "slotCountRange": [
+          20,
+          24
+        ],
+        "adoptionCountRange": [
+          20,
+          20
+        ],
+        "adoptionRateRange": [
+          0.43478260869565216,
+          0.43478260869565216
+        ],
+        "slotShareRange": [
+          0.029239766081871343,
+          0.03508771929824561
+        ]
+      },
+      {
+        "familyId": 41,
+        "name": "파릇꼬꼬",
+        "knownSlots": 8,
+        "slotCountRange": [
+          8,
+          12
+        ],
+        "adoptionCountRange": [
+          8,
+          11
+        ],
+        "adoptionRateRange": [
+          0.17391304347826086,
+          0.2391304347826087
+        ],
+        "slotShareRange": [
+          0.011695906432748537,
+          0.017543859649122806
+        ]
+      },
+      {
+        "familyId": 42,
+        "name": "따가볼",
+        "knownSlots": 11,
+        "slotCountRange": [
+          11,
+          15
+        ],
+        "adoptionCountRange": [
+          11,
+          13
+        ],
+        "adoptionRateRange": [
+          0.2391304347826087,
+          0.2826086956521739
+        ],
+        "slotShareRange": [
+          0.01608187134502924,
+          0.021929824561403508
+        ]
+      },
+      {
+        "familyId": 43,
+        "name": "수줍게",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 44,
+        "name": "푸슈컹크",
+        "knownSlots": 17,
+        "slotCountRange": [
+          17,
+          21
+        ],
+        "adoptionCountRange": [
+          17,
+          20
+        ],
+        "adoptionRateRange": [
+          0.3695652173913043,
+          0.43478260869565216
+        ],
+        "slotShareRange": [
+          0.024853801169590642,
+          0.03070175438596491
+        ]
+      },
+      {
+        "familyId": 45,
+        "name": "메롱파카",
+        "knownSlots": 5,
+        "slotCountRange": [
+          5,
+          9
+        ],
+        "adoptionCountRange": [
+          5,
+          9
+        ],
+        "adoptionRateRange": [
+          0.10869565217391304,
+          0.1956521739130435
+        ],
+        "slotShareRange": [
+          0.007309941520467836,
+          0.013157894736842105
+        ]
+      },
+      {
+        "familyId": 46,
+        "name": "찌부리",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 47,
+        "name": "포슬양",
+        "knownSlots": 9,
+        "slotCountRange": [
+          9,
+          13
+        ],
+        "adoptionCountRange": [
+          9,
+          12
+        ],
+        "adoptionRateRange": [
+          0.1956521739130435,
+          0.2608695652173913
+        ],
+        "slotShareRange": [
+          0.013157894736842105,
+          0.019005847953216373
+        ]
+      },
+      {
+        "familyId": 48,
+        "name": "동글여우",
+        "knownSlots": 14,
+        "slotCountRange": [
+          14,
+          18
+        ],
+        "adoptionCountRange": [
+          14,
+          17
+        ],
+        "adoptionRateRange": [
+          0.30434782608695654,
+          0.3695652173913043
+        ],
+        "slotShareRange": [
+          0.02046783625730994,
+          0.02631578947368421
+        ]
+      },
+      {
+        "familyId": 49,
+        "name": "용과구리",
+        "knownSlots": 12,
+        "slotCountRange": [
+          12,
+          16
+        ],
+        "adoptionCountRange": [
+          12,
+          15
+        ],
+        "adoptionRateRange": [
+          0.2608695652173913,
+          0.32608695652173914
+        ],
+        "slotShareRange": [
+          0.017543859649122806,
+          0.023391812865497075
+        ]
+      },
+      {
+        "familyId": 50,
+        "name": "베이비콘",
+        "knownSlots": 4,
+        "slotCountRange": [
+          4,
+          8
+        ],
+        "adoptionCountRange": [
+          4,
+          7
+        ],
+        "adoptionRateRange": [
+          0.08695652173913043,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.005847953216374269,
+          0.011695906432748537
+        ]
+      },
+      {
+        "familyId": 51,
+        "name": "본투피시",
+        "knownSlots": 13,
+        "slotCountRange": [
+          13,
+          17
+        ],
+        "adoptionCountRange": [
+          13,
+          16
+        ],
+        "adoptionRateRange": [
+          0.2826086956521739,
+          0.34782608695652173
+        ],
+        "slotShareRange": [
+          0.019005847953216373,
+          0.024853801169590642
+        ]
+      },
+      {
+        "familyId": 52,
+        "name": "마네키",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 53,
+        "name": "썬디",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          6
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.13043478260869565
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 54,
+        "name": "꼬집게",
+        "knownSlots": 10,
+        "slotCountRange": [
+          10,
+          14
+        ],
+        "adoptionCountRange": [
+          10,
+          13
+        ],
+        "adoptionRateRange": [
+          0.21739130434782608,
+          0.2826086956521739
+        ],
+        "slotShareRange": [
+          0.014619883040935672,
+          0.02046783625730994
+        ]
+      },
+      {
+        "familyId": 55,
+        "name": "이하라이",
+        "knownSlots": 8,
+        "slotCountRange": [
+          8,
+          12
+        ],
+        "adoptionCountRange": [
+          8,
+          11
+        ],
+        "adoptionRateRange": [
+          0.17391304347826086,
+          0.2391304347826087
+        ],
+        "slotShareRange": [
+          0.011695906432748537,
+          0.017543859649122806
+        ]
+      },
+      {
+        "familyId": 56,
+        "name": "귤피바라",
+        "knownSlots": 6,
+        "slotCountRange": [
+          6,
+          10
+        ],
+        "adoptionCountRange": [
+          6,
+          9
+        ],
+        "adoptionRateRange": [
+          0.13043478260869565,
+          0.1956521739130435
+        ],
+        "slotShareRange": [
+          0.008771929824561403,
+          0.014619883040935672
+        ]
+      },
+      {
+        "familyId": 57,
+        "name": "판꼬물",
+        "knownSlots": 15,
+        "slotCountRange": [
+          15,
+          19
+        ],
+        "adoptionCountRange": [
+          15,
+          17
+        ],
+        "adoptionRateRange": [
+          0.32608695652173914,
+          0.3695652173913043
+        ],
+        "slotShareRange": [
+          0.021929824561403508,
+          0.027777777777777776
+        ]
+      },
+      {
+        "familyId": 58,
+        "name": "어두미",
+        "knownSlots": 5,
+        "slotCountRange": [
+          5,
+          9
+        ],
+        "adoptionCountRange": [
+          5,
+          8
+        ],
+        "adoptionRateRange": [
+          0.10869565217391304,
+          0.17391304347826086
+        ],
+        "slotShareRange": [
+          0.007309941520467836,
+          0.013157894736842105
+        ]
+      },
+      {
+        "familyId": 59,
+        "name": "부릅펭",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 60,
+        "name": "해바라미",
+        "knownSlots": 21,
+        "slotCountRange": [
+          21,
+          25
+        ],
+        "adoptionCountRange": [
+          21,
+          23
+        ],
+        "adoptionRateRange": [
+          0.45652173913043476,
+          0.5
+        ],
+        "slotShareRange": [
+          0.03070175438596491,
+          0.03654970760233918
+        ]
+      },
+      {
+        "familyId": 62,
+        "name": "졸레리",
+        "knownSlots": 2,
+        "slotCountRange": [
+          2,
+          6
+        ],
+        "adoptionCountRange": [
+          2,
+          6
+        ],
+        "adoptionRateRange": [
+          0.043478260869565216,
+          0.13043478260869565
+        ],
+        "slotShareRange": [
+          0.0029239766081871343,
+          0.008771929824561403
+        ]
+      },
+      {
+        "familyId": 63,
+        "name": "권랑이",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 64,
+        "name": "돌북이",
+        "knownSlots": 9,
+        "slotCountRange": [
+          9,
+          13
+        ],
+        "adoptionCountRange": [
+          9,
+          13
+        ],
+        "adoptionRateRange": [
+          0.1956521739130435,
+          0.2826086956521739
+        ],
+        "slotShareRange": [
+          0.013157894736842105,
+          0.019005847953216373
+        ]
+      },
+      {
+        "familyId": 65,
+        "name": "졸음도치",
+        "knownSlots": 8,
+        "slotCountRange": [
+          8,
+          12
+        ],
+        "adoptionCountRange": [
+          8,
+          12
+        ],
+        "adoptionRateRange": [
+          0.17391304347826086,
+          0.2608695652173913
+        ],
+        "slotShareRange": [
+          0.011695906432748537,
+          0.017543859649122806
+        ]
+      },
+      {
+        "familyId": 66,
+        "name": "스톤자드",
+        "knownSlots": 12,
+        "slotCountRange": [
+          12,
+          16
+        ],
+        "adoptionCountRange": [
+          12,
+          16
+        ],
+        "adoptionRateRange": [
+          0.2608695652173913,
+          0.34782608695652173
+        ],
+        "slotShareRange": [
+          0.017543859649122806,
+          0.023391812865497075
+        ]
+      },
+      {
+        "familyId": 67,
+        "name": "글리트넬",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 68,
+        "name": "뚜로몬",
+        "knownSlots": 1,
+        "slotCountRange": [
+          1,
+          5
+        ],
+        "adoptionCountRange": [
+          1,
+          5
+        ],
+        "adoptionRateRange": [
+          0.021739130434782608,
+          0.10869565217391304
+        ],
+        "slotShareRange": [
+          0.0014619883040935672,
+          0.007309941520467836
+        ]
+      },
+      {
+        "familyId": 69,
+        "name": "머드피그",
+        "knownSlots": 7,
+        "slotCountRange": [
+          7,
+          11
+        ],
+        "adoptionCountRange": [
+          7,
+          11
+        ],
+        "adoptionRateRange": [
+          0.15217391304347827,
+          0.2391304347826087
+        ],
+        "slotShareRange": [
+          0.01023391812865497,
+          0.01608187134502924
+        ]
+      },
+      {
+        "familyId": 70,
+        "name": "뿅더지",
+        "knownSlots": 8,
+        "slotCountRange": [
+          8,
+          12
+        ],
+        "adoptionCountRange": [
+          8,
+          12
+        ],
+        "adoptionRateRange": [
+          0.17391304347826086,
+          0.2608695652173913
+        ],
+        "slotShareRange": [
+          0.011695906432748537,
+          0.017543859649122806
+        ]
+      },
+      {
+        "familyId": 71,
+        "name": "동자뱀",
+        "knownSlots": 11,
+        "slotCountRange": [
+          11,
+          15
+        ],
+        "adoptionCountRange": [
+          11,
+          15
+        ],
+        "adoptionRateRange": [
+          0.2391304347826087,
+          0.32608695652173914
+        ],
+        "slotShareRange": [
+          0.01608187134502924,
+          0.021929824561403508
+        ]
+      },
+      {
+        "familyId": 72,
+        "name": "동구리",
+        "knownSlots": 10,
+        "slotCountRange": [
+          10,
+          14
+        ],
+        "adoptionCountRange": [
+          10,
+          14
+        ],
+        "adoptionRateRange": [
+          0.21739130434782608,
+          0.30434782608695654
+        ],
+        "slotShareRange": [
+          0.014619883040935672,
+          0.02046783625730994
+        ]
+      },
+      {
+        "familyId": 73,
+        "name": "분신몽",
+        "knownSlots": 23,
+        "slotCountRange": [
+          23,
+          27
+        ],
+        "adoptionCountRange": [
+          23,
+          24
+        ],
+        "adoptionRateRange": [
+          0.5,
+          0.5217391304347826
+        ],
+        "slotShareRange": [
+          0.033625730994152045,
+          0.039473684210526314
+        ]
+      },
+      {
+        "familyId": 74,
+        "name": "무서웡",
+        "knownSlots": 1,
+        "slotCountRange": [
+          1,
+          5
+        ],
+        "adoptionCountRange": [
+          1,
+          5
+        ],
+        "adoptionRateRange": [
+          0.021739130434782608,
+          0.10869565217391304
+        ],
+        "slotShareRange": [
+          0.0014619883040935672,
+          0.007309941520467836
+        ]
+      },
+      {
+        "familyId": 75,
+        "name": "히뽀",
+        "knownSlots": 2,
+        "slotCountRange": [
+          2,
+          6
+        ],
+        "adoptionCountRange": [
+          2,
+          6
+        ],
+        "adoptionRateRange": [
+          0.043478260869565216,
+          0.13043478260869565
+        ],
+        "slotShareRange": [
+          0.0029239766081871343,
+          0.008771929824561403
+        ]
+      },
+      {
+        "familyId": 76,
+        "name": "노굴",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 77,
+        "name": "돌피",
+        "knownSlots": 3,
+        "slotCountRange": [
+          3,
+          7
+        ],
+        "adoptionCountRange": [
+          3,
+          7
+        ],
+        "adoptionRateRange": [
+          0.06521739130434782,
+          0.15217391304347827
+        ],
+        "slotShareRange": [
+          0.0043859649122807015,
+          0.01023391812865497
+        ]
+      },
+      {
+        "familyId": 78,
+        "name": "뒷짐쥐",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 79,
+        "name": "미니콩",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 80,
+        "name": "플러버",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 81,
+        "name": "꼬꼬닭",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      },
+      {
+        "familyId": 82,
+        "name": "몽당멍",
+        "knownSlots": 0,
+        "slotCountRange": [
+          0,
+          4
+        ],
+        "adoptionCountRange": [
+          0,
+          4
+        ],
+        "adoptionRateRange": [
+          0.0,
+          0.08695652173913043
+        ],
+        "slotShareRange": [
+          0.0,
+          0.005847953216374269
+        ]
+      }
+    ],
+    "developmentOnly": true,
+    "publishUsage": false,
+    "accuracyVerified": false,
+    "boardsByPost": {
+      "325": [
+        11,
+        60,
+        40,
+        42,
+        29,
+        30,
+        34,
+        49,
+        31,
+        28,
+        45,
+        25,
+        71,
+        41,
+        22
+      ],
+      "369": [
+        51,
+        35,
+        36,
+        63,
+        19,
+        34,
+        32,
+        26,
+        29,
+        20,
+        31,
+        44,
+        17,
+        37,
+        48
+      ],
+      "452": [
+        73,
+        65,
+        51,
+        66,
+        75,
+        64,
+        29,
+        74,
+        34,
+        11,
+        31,
+        72,
+        76,
+        71,
+        69
+      ],
+      "602": [
+        19,
+        51,
+        35,
+        17,
+        29,
+        11,
+        31,
+        26,
+        25,
+        20,
+        34,
+        44,
+        36,
+        73,
+        48
+      ],
+      "604": [
+        11,
+        40,
+        66,
+        31,
+        29,
+        64,
+        34,
+        26,
+        73,
+        38,
+        39,
+        47,
+        49,
+        60
+      ],
+      "605": [
+        39,
+        34,
+        35,
+        40,
+        11,
+        38,
+        26,
+        20,
+        25,
+        17,
+        44,
+        63,
+        30,
+        36,
+        48
+      ],
+      "656": [
+        68,
+        65,
+        73,
+        64,
+        66,
+        34,
+        69,
+        29,
+        31,
+        72,
+        70,
+        25,
+        71,
+        67,
+        30
+      ],
+      "739": [
+        33,
+        11,
+        57,
+        22,
+        29,
+        42,
+        34,
+        60,
+        49,
+        31,
+        30,
+        25,
+        36,
+        41,
+        13
+      ],
+      "849": [
+        54,
+        51,
+        35,
+        59,
+        34,
+        56,
+        29,
+        43,
+        26,
+        31,
+        38,
+        73,
+        48,
+        77,
+        30
+      ],
+      "882": [
+        19,
+        40,
+        11,
+        35,
+        32,
+        44,
+        29,
+        36,
+        34,
+        26,
+        25,
+        20,
+        31,
+        37,
+        48
+      ],
+      "971": [
+        66,
+        35,
+        11,
+        60,
+        29,
+        36,
+        39,
+        49,
+        38,
+        30
+      ],
+      "977": [
+        11,
+        73,
+        64,
+        66,
+        65,
+        29,
+        71,
+        34,
+        26,
+        60,
+        25,
+        70,
+        31,
+        72,
+        30
+      ],
+      "1036": [
+        33,
+        11,
+        57,
+        22,
+        29,
+        42,
+        34,
+        60,
+        49,
+        31,
+        30,
+        25,
+        36,
+        41,
+        13
+      ],
+      "1144": [
+        35,
+        11,
+        40,
+        29,
+        51,
+        34,
+        19,
+        17,
+        25,
+        20,
+        31,
+        60,
+        44,
+        36,
+        48
+      ],
+      "1286": [
+        66,
+        51,
+        35,
+        55,
+        34,
+        11,
+        31,
+        44,
+        73,
+        70,
+        29,
+        26,
+        71,
+        57,
+        72
+      ],
+      "1556": [
+        54,
+        11,
+        35,
+        40,
+        34,
+        51,
+        29,
+        19,
+        48,
+        31,
+        17,
+        25,
+        20,
+        26,
+        36
+      ],
+      "2719": [
+        66,
+        64,
+        73,
+        65,
+        34,
+        71,
+        29,
+        26,
+        11,
+        25,
+        72,
+        31,
+        60,
+        69,
+        30
+      ],
+      "3007": [
+        40,
+        19,
+        11,
+        35,
+        32,
+        29,
+        63,
+        34,
+        26,
+        44,
+        25,
+        36,
+        31,
+        55,
+        37
+      ],
+      "3418": [
+        40,
+        11,
+        22,
+        29,
+        42,
+        34,
+        45,
+        49,
+        31,
+        41,
+        33,
+        30,
+        25,
+        36,
+        60
+      ],
+      "1061": [
+        54,
+        51,
+        40,
+        44,
+        34,
+        38,
+        29,
+        12,
+        26,
+        31,
+        56,
+        73,
+        60,
+        50,
+        30
+      ],
+      "140": [
+        11,
+        60,
+        46,
+        58,
+        31,
+        49,
+        29,
+        28,
+        38,
+        25,
+        45,
+        57,
+        41,
+        13,
+        22
+      ],
+      "141": [
+        54,
+        51,
+        14,
+        43,
+        29,
+        38,
+        34,
+        59,
+        36,
+        25,
+        30,
+        31,
+        26,
+        12,
+        56
+      ],
+      "138": [
+        19,
+        51,
+        35,
+        34,
+        56,
+        29,
+        47,
+        26,
+        31,
+        38,
+        73,
+        44,
+        60,
+        55,
+        30
+      ],
+      "308": [
+        44,
+        54,
+        11,
+        40,
+        60,
+        29,
+        42,
+        34,
+        31,
+        49,
+        57,
+        55,
+        45,
+        26,
+        48
+      ],
+      "337": [
+        34,
+        11,
+        22,
+        60,
+        49,
+        29,
+        31,
+        42,
+        33,
+        26,
+        58,
+        28,
+        30,
+        57,
+        13
+      ],
+      "903": [
+        54,
+        11,
+        35,
+        34,
+        51,
+        29,
+        44,
+        57,
+        48,
+        31,
+        17,
+        25,
+        20,
+        26,
+        77
+      ],
+      "955": [
+        53,
+        11,
+        40,
+        16,
+        46,
+        26,
+        50,
+        21,
+        31,
+        47,
+        29,
+        39,
+        73,
+        25,
+        57
+      ],
+      "974": [
+        65,
+        66,
+        64,
+        73,
+        11,
+        34,
+        70,
+        29,
+        26,
+        71,
+        31,
+        60,
+        72,
+        30,
+        69
+      ],
+      "1294": [
+        11,
+        73,
+        64,
+        76,
+        66,
+        29,
+        71,
+        34,
+        26,
+        60,
+        25,
+        70,
+        31,
+        72,
+        30
+      ],
+      "1368": [
+        35,
+        11,
+        40,
+        31,
+        34,
+        58,
+        29,
+        55,
+        57,
+        49,
+        25,
+        73,
+        42,
+        26,
+        48
+      ],
+      "1577": [
+        44,
+        31,
+        11,
+        35,
+        47,
+        26,
+        34,
+        48,
+        29,
+        17,
+        57,
+        20,
+        25,
+        77,
+        55
+      ],
+      "163": [
+        44,
+        31,
+        11,
+        35,
+        17,
+        26,
+        34,
+        48,
+        29,
+        57,
+        20,
+        25,
+        47,
+        36,
+        37
+      ],
+      "199": [
+        11,
+        53,
+        40,
+        16,
+        46,
+        15,
+        26,
+        50,
+        21,
+        31,
+        47,
+        29,
+        39,
+        73,
+        57
+      ],
+      "265": [
+        73,
+        64,
+        66,
+        11,
+        34,
+        70,
+        29,
+        65,
+        76,
+        25,
+        72,
+        31,
+        67,
+        71,
+        69
+      ],
+      "150": [
+        54,
+        51,
+        35,
+        34,
+        62,
+        31,
+        47,
+        26,
+        38,
+        29,
+        44,
+        20,
+        73,
+        17,
+        30
+      ],
+      "156": [
+        44,
+        54,
+        11,
+        35,
+        26,
+        29,
+        38,
+        34,
+        31,
+        20,
+        25,
+        47,
+        17,
+        42,
+        55
+      ],
+      "1019": [
+        40,
+        11,
+        13,
+        34,
+        58,
+        29,
+        33,
+        28,
+        49,
+        31,
+        60,
+        30,
+        25,
+        36,
+        41
+      ],
+      "244": [
+        35,
+        26,
+        37,
+        18,
+        29,
+        36,
+        34,
+        19,
+        26,
+        25,
+        20,
+        31,
+        48,
+        57,
+        30
+      ],
+      "241": [
+        43,
+        54,
+        12,
+        40,
+        59,
+        34,
+        38,
+        29,
+        39,
+        73,
+        62,
+        25,
+        26,
+        30,
+        56
+      ],
+      "242": [
+        40,
+        11,
+        22,
+        29,
+        42,
+        34,
+        33,
+        13,
+        45,
+        31,
+        60,
+        30,
+        25,
+        36,
+        41
+      ],
+      "264": [
+        75,
+        73,
+        64,
+        66,
+        65,
+        44,
+        29,
+        70,
+        34,
+        26,
+        31,
+        71,
+        67,
+        72,
+        69
+      ],
+      "267": [
+        65,
+        66,
+        70,
+        73,
+        11,
+        34,
+        72,
+        29,
+        26,
+        71,
+        31,
+        60,
+        69,
+        25,
+        30
+      ],
+      "307": [
+        null,
+        11,
+        40,
+        34,
+        58,
+        35,
+        55,
+        31,
+        42,
+        29,
+        26,
+        41,
+        57,
+        73,
+        48
+      ],
+      "774": [
+        35,
+        11,
+        40,
+        44,
+        29,
+        42,
+        34,
+        47,
+        73,
+        31,
+        49,
+        57,
+        26,
+        20,
+        null
+      ],
+      "2940": [
+        54,
+        51,
+        40,
+        11,
+        34,
+        38,
+        29,
+        12,
+        26,
+        31,
+        30,
+        25,
+        60,
+        null,
+        56
+      ],
+      "243": [
+        53,
+        16,
+        40,
+        15,
+        31,
+        26,
+        29,
+        60,
+        34,
+        null,
+        25,
+        21,
+        50,
+        39,
+        73
+      ]
+    },
+    "pending": [
+      {
+        "postId": "307",
+        "index": 6
+      },
+      {
+        "postId": "774",
+        "index": 27
+      },
+      {
+        "postId": "2940",
+        "index": 22
+      },
+      {
+        "postId": "243",
+        "index": 17
+      }
+    ],
+    "duplicatePolicy": {
+      "posts": [
+        "739",
+        "1036"
+      ],
+      "decision": "retain both pending independent provenance; different authors and publication dates, same layout and boss"
+    },
+    "sourceHashesChecked": 24,
+    "structuredBoardsReconciled": 22,
+    "visualLabelAgreement": {
+      "sample": 341,
+      "matching": {
+        "color": 247,
+        "shape": 244,
+        "hybrid": 256
+      },
+      "independent": false
+    },
+    "incrementalAddedPosts": [],
+    "incrementalReviewQueue": [],
+    "collectionErrors": [],
+    "incrementalPolicy": "append structured new post candidates only; existing records preserved; image review and deletions not automated"
+  },
+  "reports": [
+    "5acd35282839774926743e3017866caee89330c3538ae9545b16b617a54ae70a"
+  ],
+  "pending": {},
+  "developmentOnly": true,
+  "publishUsage": false
+}

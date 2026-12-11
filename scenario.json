@@ -1,0 +1,1066 @@
+{
+  "schema": "scenario_family_usage_candidate_v1770",
+  "content": "scenario",
+  "sourceFingerprint": "10c6f4ce0744e6a5ef4479f65ba4ab39e31db62cbe6ff395a00329a45003afd9",
+  "publishUsage": false,
+  "accuracyVerified": false,
+  "status": "provisional_for_tierlist_development_only",
+  "boards": 3103,
+  "slots": 46533,
+  "families": [
+    {
+      "familyId": 29,
+      "boards": 2895,
+      "slots": 2897,
+      "boardAdoptionPct": 93.29680953915566,
+      "slotSharePct": 6.2256892957685945,
+      "names": [
+        "에그버니",
+        "스타버니",
+        "스타퀸",
+        "버니히메"
+      ],
+      "boardsRank": 1,
+      "slotsRank": 1
+    },
+    {
+      "familyId": 11,
+      "boards": 2781,
+      "slots": 2781,
+      "boardAdoptionPct": 89.6229455365775,
+      "slotSharePct": 5.976403842434402,
+      "names": [
+        "맨티니",
+        "맨티오라",
+        "맨티퀸",
+        "맨티키리"
+      ],
+      "boardsRank": 2,
+      "slotsRank": 2
+    },
+    {
+      "familyId": 25,
+      "boards": 2693,
+      "slots": 2704,
+      "boardAdoptionPct": 86.7869803416049,
+      "slotSharePct": 5.810929877721187,
+      "names": [
+        "이슬웜",
+        "미스티",
+        "블루리플",
+        "블루스웰"
+      ],
+      "boardsRank": 3,
+      "slotsRank": 3
+    },
+    {
+      "familyId": 36,
+      "boards": 2483,
+      "slots": 2484,
+      "boardAdoptionPct": 80.01933612632936,
+      "slotSharePct": 5.338147121397718,
+      "names": [
+        "블루플릭",
+        "블루혼",
+        "블루톱스",
+        "롱테일톱스"
+      ],
+      "boardsRank": 4,
+      "slotsRank": 5
+    },
+    {
+      "familyId": 40,
+      "boards": 2460,
+      "slots": 2508,
+      "boardAdoptionPct": 79.27811795037061,
+      "slotSharePct": 5.389723422087551,
+      "names": [
+        "볼티언",
+        "볼티우스",
+        "볼티핀",
+        "볼티킹"
+      ],
+      "boardsRank": 5,
+      "slotsRank": 4
+    },
+    {
+      "familyId": 34,
+      "boards": 2417,
+      "slots": 2423,
+      "boardAdoptionPct": 77.8923622300999,
+      "slotSharePct": 5.207057357144392,
+      "names": [
+        "엠버웜",
+        "호롱나비",
+        "화염나비",
+        "엠퍼러플"
+      ],
+      "boardsRank": 6,
+      "slotsRank": 6
+    },
+    {
+      "familyId": 30,
+      "boards": 2391,
+      "slots": 2399,
+      "boardAdoptionPct": 77.05446342249436,
+      "slotSharePct": 5.155481056454559,
+      "names": [
+        "꼬물징어",
+        "버니징어",
+        "퀸징어",
+        "페어리징어"
+      ],
+      "boardsRank": 7,
+      "slotsRank": 7
+    },
+    {
+      "familyId": 31,
+      "boards": 2045,
+      "slots": 2045,
+      "boardAdoptionPct": 65.90396390589751,
+      "slotSharePct": 4.394730621279522,
+      "names": [
+        "쉬루미",
+        "헐루시니",
+        "아마니타",
+        "파라다이쉬룸"
+      ],
+      "boardsRank": 8,
+      "slotsRank": 8
+    },
+    {
+      "familyId": 38,
+      "boards": 1829,
+      "slots": 1837,
+      "boardAdoptionPct": 58.94295842732839,
+      "slotSharePct": 3.9477360153009693,
+      "names": [
+        "얼음냥",
+        "꽁꽁냥",
+        "꽁냥킹",
+        "빙달냥"
+      ],
+      "boardsRank": 9,
+      "slotsRank": 9
+    },
+    {
+      "familyId": 39,
+      "boards": 1760,
+      "slots": 1765,
+      "boardAdoptionPct": 56.71930389945214,
+      "slotSharePct": 3.79300711323147,
+      "names": [
+        "일렉 파운",
+        "일렉 가젤",
+        "일렉 엘크",
+        "일렉 알파"
+      ],
+      "boardsRank": 10,
+      "slotsRank": 10
+    },
+    {
+      "familyId": 60,
+      "boards": 1733,
+      "slots": 1739,
+      "boardAdoptionPct": 55.849178214631,
+      "slotSharePct": 3.737132787484151,
+      "names": [
+        "해바라미",
+        "선프리티",
+        "써니플라",
+        "골든플라"
+      ],
+      "boardsRank": 11,
+      "slotsRank": 11
+    },
+    {
+      "familyId": 73,
+      "boards": 1547,
+      "slots": 1552,
+      "boardAdoptionPct": 49.854979052529806,
+      "slotSharePct": 3.335267444609202,
+      "names": [
+        "분신몽",
+        "몽둥몽",
+        "무신몽",
+        "손오몽"
+      ],
+      "boardsRank": 12,
+      "slotsRank": 12
+    },
+    {
+      "familyId": 35,
+      "boards": 1542,
+      "slots": 1542,
+      "boardAdoptionPct": 49.693844666451824,
+      "slotSharePct": 3.3137773193217717,
+      "names": [
+        "불꽃댕",
+        "불댕댕",
+        "헬하운댕",
+        "헬트리온"
+      ],
+      "boardsRank": 13,
+      "slotsRank": 13
+    },
+    {
+      "familyId": 50,
+      "boards": 1200,
+      "slots": 1251,
+      "boardAdoptionPct": 38.67225265871737,
+      "slotSharePct": 2.6884146734575465,
+      "names": [
+        "베이비콘",
+        "일렉콘",
+        "썬더콘",
+        "천둥마"
+      ],
+      "boardsRank": 14,
+      "slotsRank": 14
+    },
+    {
+      "familyId": 26,
+      "boards": 1155,
+      "slots": 1155,
+      "boardAdoptionPct": 37.22204318401547,
+      "slotSharePct": 2.482109470698214,
+      "names": [
+        "찌륵뱃",
+        "일렉투스",
+        "썬더투스",
+        "로드투스"
+      ],
+      "boardsRank": 15,
+      "slotsRank": 15
+    },
+    {
+      "familyId": 71,
+      "boards": 1114,
+      "slots": 1114,
+      "boardAdoptionPct": 35.90074121817596,
+      "slotSharePct": 2.393999957019749,
+      "names": [
+        "동자뱀",
+        "반야콘다",
+        "반야무기",
+        "반메훔무기"
+      ],
+      "boardsRank": 16,
+      "slotsRank": 16
+    },
+    {
+      "familyId": 53,
+      "boards": 1001,
+      "slots": 1002,
+      "boardAdoptionPct": 32.25910409281341,
+      "slotSharePct": 2.153310553800529,
+      "names": [
+        "썬디",
+        "썬디리르",
+        "썬둘버린",
+        "썬드리우스"
+      ],
+      "boardsRank": 17,
+      "slotsRank": 17
+    },
+    {
+      "familyId": 66,
+      "boards": 991,
+      "slots": 998,
+      "boardAdoptionPct": 31.93683532065743,
+      "slotSharePct": 2.1447145036855564,
+      "names": [
+        "스톤자드",
+        "록자드",
+        "스톤질라",
+        "메테오톱스"
+      ],
+      "boardsRank": 18,
+      "slotsRank": 18
+    },
+    {
+      "familyId": 49,
+      "boards": 968,
+      "slots": 968,
+      "boardAdoptionPct": 31.19561714469868,
+      "slotSharePct": 2.0802441278232653,
+      "names": [
+        "용과구리",
+        "빅과구리",
+        "킹과구리",
+        "초월킹과구리"
+      ],
+      "boardsRank": 19,
+      "slotsRank": 19
+    },
+    {
+      "familyId": 72,
+      "boards": 922,
+      "slots": 928,
+      "boardAdoptionPct": 29.71318079278118,
+      "slotSharePct": 1.9942836266735435,
+      "names": [
+        "동구리",
+        "덩구리",
+        "두둥구리",
+        "대사제구리"
+      ],
+      "boardsRank": 20,
+      "slotsRank": 20
+    },
+    {
+      "familyId": 54,
+      "boards": 921,
+      "slots": 922,
+      "boardAdoptionPct": 29.68095391556558,
+      "slotSharePct": 1.9813895515010853,
+      "names": [
+        "꼬집게",
+        "콰직게",
+        "왕집게",
+        "그랩몬"
+      ],
+      "boardsRank": 21,
+      "slotsRank": 21
+    },
+    {
+      "familyId": 64,
+      "boards": 795,
+      "slots": 800,
+      "boardAdoptionPct": 25.620367386400257,
+      "slotSharePct": 1.719210022994434,
+      "names": [
+        "돌북이",
+        "큰돌북이",
+        "바위북이",
+        "왕돌북이"
+      ],
+      "boardsRank": 22,
+      "slotsRank": 22
+    },
+    {
+      "familyId": 14,
+      "boards": 668,
+      "slots": 670,
+      "boardAdoptionPct": 21.527553980019338,
+      "slotSharePct": 1.4398383942578385,
+      "names": [
+        "백꼼",
+        "백곰",
+        "극곰",
+        "빙설웅"
+      ],
+      "boardsRank": 23,
+      "slotsRank": 23
+    },
+    {
+      "familyId": 77,
+      "boards": 665,
+      "slots": 665,
+      "boardAdoptionPct": 21.430873348372543,
+      "slotSharePct": 1.4290933316141232,
+      "names": [
+        "돌피",
+        "돌러블",
+        "엘로핀",
+        "에스텔레핀"
+      ],
+      "boardsRank": 24,
+      "slotsRank": 24
+    },
+    {
+      "familyId": 51,
+      "boards": 586,
+      "slots": 586,
+      "boardAdoptionPct": 18.884950048340315,
+      "slotSharePct": 1.259321341843423,
+      "names": [
+        "본투피시",
+        "파이렛피시",
+        "스패로우피시",
+        "인스머스의 군주"
+      ],
+      "boardsRank": 25,
+      "slotsRank": 25
+    },
+    {
+      "familyId": 19,
+      "boards": 571,
+      "slots": 571,
+      "boardAdoptionPct": 18.40154689010635,
+      "slotSharePct": 1.2270861539122773,
+      "names": [
+        "뜨끈챙",
+        "불두껍",
+        "낼름맹꽁",
+        "배불뚝껍"
+      ],
+      "boardsRank": 26,
+      "slotsRank": 27
+    },
+    {
+      "familyId": 48,
+      "boards": 555,
+      "slots": 556,
+      "boardAdoptionPct": 17.885916854656784,
+      "slotSharePct": 1.1948509659811317,
+      "names": [
+        "동글여우",
+        "실눈여우",
+        "실눈미호",
+        "실눈매구"
+      ],
+      "boardsRank": 27,
+      "slotsRank": 28
+    },
+    {
+      "familyId": 28,
+      "boards": 516,
+      "slots": 573,
+      "boardAdoptionPct": 16.62906864324847,
+      "slotSharePct": 1.2313841789697635,
+      "names": [
+        "스트배스",
+        "스트배배스"
+      ],
+      "boardsRank": 28,
+      "slotsRank": 26
+    },
+    {
+      "familyId": 57,
+      "boards": 467,
+      "slots": 467,
+      "boardAdoptionPct": 15.049951659684176,
+      "slotSharePct": 1.0035888509230009,
+      "names": [
+        "판꼬물",
+        "판동이",
+        "판식이",
+        "판대협"
+      ],
+      "boardsRank": 29,
+      "slotsRank": 29
+    },
+    {
+      "familyId": 55,
+      "boards": 425,
+      "slots": 426,
+      "boardAdoptionPct": 13.696422816629068,
+      "slotSharePct": 0.9154793372445361,
+      "names": [
+        "이하라이",
+        "히네코",
+        "카엔냥",
+        "카진냥"
+      ],
+      "boardsRank": 30,
+      "slotsRank": 30
+    },
+    {
+      "familyId": 16,
+      "boards": 396,
+      "slots": 403,
+      "boardAdoptionPct": 12.761843377376731,
+      "slotSharePct": 0.8660520490834461,
+      "names": [
+        "파직갱",
+        "쿠쿵갱"
+      ],
+      "boardsRank": 31,
+      "slotsRank": 31
+    },
+    {
+      "familyId": 12,
+      "boards": 373,
+      "slots": 373,
+      "boardAdoptionPct": 12.020625201417982,
+      "slotSharePct": 0.8015816732211549,
+      "names": [
+        "공강치",
+        "통통강치",
+        "강치킹",
+        "드림강치킹"
+      ],
+      "boardsRank": 32,
+      "slotsRank": 32
+    },
+    {
+      "familyId": 41,
+      "boards": 270,
+      "slots": 270,
+      "boardAdoptionPct": 8.701256848211408,
+      "slotSharePct": 0.5802333827606215,
+      "names": [
+        "파릇꼬꼬",
+        "럭키꼬꼬"
+      ],
+      "boardsRank": 33,
+      "slotsRank": 33
+    },
+    {
+      "familyId": 33,
+      "boards": 225,
+      "slots": 225,
+      "boardAdoptionPct": 7.251047373509507,
+      "slotSharePct": 0.48352781896718455,
+      "names": [
+        "똑딱부옹",
+        "틱토울",
+        "슬로울",
+        "크로노울"
+      ],
+      "boardsRank": 34,
+      "slotsRank": 34
+    },
+    {
+      "familyId": 59,
+      "boards": 207,
+      "slots": 207,
+      "boardAdoptionPct": 6.670963583628747,
+      "slotSharePct": 0.44484559344980984,
+      "names": [
+        "부릅펭",
+        "버럭펭",
+        "황제펭",
+        "그랜드펭"
+      ],
+      "boardsRank": 35,
+      "slotsRank": 35
+    },
+    {
+      "familyId": 20,
+      "boards": 194,
+      "slots": 194,
+      "boardAdoptionPct": 6.2520141798259745,
+      "slotSharePct": 0.41690843057615024,
+      "names": [
+        "잽쉬림",
+        "훅프론",
+        "랍스타이슨",
+        "플레임티탄"
+      ],
+      "boardsRank": 36,
+      "slotsRank": 36
+    },
+    {
+      "familyId": 63,
+      "boards": 187,
+      "slots": 189,
+      "boardAdoptionPct": 6.0264260393167906,
+      "slotSharePct": 0.40616336793243507,
+      "names": [
+        "권랑이",
+        "호랑사부",
+        "호랑대사",
+        "호랑권존"
+      ],
+      "boardsRank": 37,
+      "slotsRank": 37
+    },
+    {
+      "familyId": 13,
+      "boards": 185,
+      "slots": 185,
+      "boardAdoptionPct": 5.9619722848855945,
+      "slotSharePct": 0.39756731781746285,
+      "names": [
+        "앰풀스파",
+        "보틀스파",
+        "포레스파",
+        "네이처스파"
+      ],
+      "boardsRank": 38,
+      "slotsRank": 39
+    },
+    {
+      "familyId": 22,
+      "boards": 174,
+      "slots": 174,
+      "boardAdoptionPct": 5.607476635514018,
+      "slotSharePct": 0.3739281800012894,
+      "names": [
+        "그린비틀",
+        "쿨비틀",
+        "몸짱비틀",
+        "비틀맨"
+      ],
+      "boardsRank": 39,
+      "slotsRank": 40
+    },
+    {
+      "familyId": 58,
+      "boards": 172,
+      "slots": 174,
+      "boardAdoptionPct": 5.543022881082823,
+      "slotSharePct": 0.3739281800012894,
+      "names": [
+        "어두미",
+        "섀도플",
+        "다크플",
+        "팬텀블룸"
+      ],
+      "boardsRank": 40,
+      "slotsRank": 40
+    },
+    {
+      "familyId": 80,
+      "boards": 171,
+      "slots": 171,
+      "boardAdoptionPct": 5.510796003867226,
+      "slotSharePct": 0.3674811424150603,
+      "names": [
+        "플러버",
+        "볼티버",
+        "쓰리핀",
+        "메가볼트비"
+      ],
+      "boardsRank": 41,
+      "slotsRank": 42
+    },
+    {
+      "familyId": 65,
+      "boards": 167,
+      "slots": 189,
+      "boardAdoptionPct": 5.3818884950048345,
+      "slotSharePct": 0.40616336793243507,
+      "names": [
+        "졸음도치",
+        "쿨쿨도치"
+      ],
+      "boardsRank": 42,
+      "slotsRank": 37
+    },
+    {
+      "familyId": 21,
+      "boards": 145,
+      "slots": 145,
+      "boardAdoptionPct": 4.672897196261682,
+      "slotSharePct": 0.31160681666774115,
+      "names": [
+        "멍둥어",
+        "지직둥어"
+      ],
+      "boardsRank": 43,
+      "slotsRank": 43
+    },
+    {
+      "familyId": 45,
+      "boards": 108,
+      "slots": 110,
+      "boardAdoptionPct": 3.4805027392845633,
+      "slotSharePct": 0.2363913781617347,
+      "names": [
+        "메롱파카",
+        "악동파카",
+        "멀바파카",
+        "빌런파카"
+      ],
+      "boardsRank": 44,
+      "slotsRank": 44
+    },
+    {
+      "familyId": 56,
+      "boards": 103,
+      "slots": 103,
+      "boardAdoptionPct": 3.319368353206574,
+      "slotSharePct": 0.2213482904605334,
+      "names": [
+        "귤피바라",
+        "어부바라"
+      ],
+      "boardsRank": 45,
+      "slotsRank": 46
+    },
+    {
+      "familyId": 18,
+      "boards": 100,
+      "slots": 107,
+      "boardAdoptionPct": 3.222687721559781,
+      "slotSharePct": 0.22994434057550556,
+      "names": [
+        "사발돈",
+        "버거돈",
+        "샤브돈",
+        "스테이키돈"
+      ],
+      "boardsRank": 46,
+      "slotsRank": 45
+    },
+    {
+      "familyId": 69,
+      "boards": 96,
+      "slots": 97,
+      "boardAdoptionPct": 3.0937802126973897,
+      "slotSharePct": 0.20845421528807512,
+      "names": [
+        "머드피그",
+        "로큰피그"
+      ],
+      "boardsRank": 47,
+      "slotsRank": 47
+    },
+    {
+      "familyId": 47,
+      "boards": 95,
+      "slots": 95,
+      "boardAdoptionPct": 3.0615533354817916,
+      "slotSharePct": 0.20415619023058904,
+      "names": [
+        "포슬양",
+        "구름양",
+        "썬더램",
+        "갤럭시램"
+      ],
+      "boardsRank": 48,
+      "slotsRank": 48
+    },
+    {
+      "familyId": 43,
+      "boards": 92,
+      "slots": 92,
+      "boardAdoptionPct": 2.9648727038349985,
+      "slotSharePct": 0.19770915264435993,
+      "names": [
+        "수줍게",
+        "굳세게"
+      ],
+      "boardsRank": 49,
+      "slotsRank": 49
+    },
+    {
+      "familyId": 67,
+      "boards": 84,
+      "slots": 84,
+      "boardAdoptionPct": 2.707057686110216,
+      "slotSharePct": 0.18051705241441557,
+      "names": [
+        "글리트넬",
+        "젬스토넬",
+        "젬마이넬",
+        "젬하트넬"
+      ],
+      "boardsRank": 50,
+      "slotsRank": 50
+    },
+    {
+      "familyId": 15,
+      "boards": 78,
+      "slots": 78,
+      "boardAdoptionPct": 2.513696422816629,
+      "slotSharePct": 0.16762297724195732,
+      "names": [
+        "캐비기니",
+        "방콕기니",
+        "원디기니",
+        "메가기니"
+      ],
+      "boardsRank": 51,
+      "slotsRank": 51
+    },
+    {
+      "familyId": 37,
+      "boards": 73,
+      "slots": 76,
+      "boardAdoptionPct": 2.35256203673864,
+      "slotSharePct": 0.16332495218447124,
+      "names": [
+        "불꽃짹",
+        "화륵짹"
+      ],
+      "boardsRank": 52,
+      "slotsRank": 52
+    },
+    {
+      "familyId": 32,
+      "boards": 72,
+      "slots": 74,
+      "boardAdoptionPct": 2.3203351595230424,
+      "slotSharePct": 0.15902692712698516,
+      "names": [
+        "탱글뽁",
+        "초밥뽁",
+        "달인뽁",
+        "장인뽁"
+      ],
+      "boardsRank": 53,
+      "slotsRank": 53
+    },
+    {
+      "familyId": 46,
+      "boards": 69,
+      "slots": 69,
+      "boardAdoptionPct": 2.2236545278762487,
+      "slotSharePct": 0.14828186448326994,
+      "names": [
+        "찌부리",
+        "지직부리",
+        "일렉트루칸",
+        "일렉디바칸"
+      ],
+      "boardsRank": 54,
+      "slotsRank": 54
+    },
+    {
+      "familyId": 76,
+      "boards": 59,
+      "slots": 59,
+      "boardAdoptionPct": 1.9013857557202707,
+      "slotSharePct": 0.1267917391958395,
+      "names": [
+        "노굴",
+        "도둑굴",
+        "괴도굴",
+        "루팡굴"
+      ],
+      "boardsRank": 55,
+      "slotsRank": 55
+    },
+    {
+      "familyId": 17,
+      "boards": 47,
+      "slots": 47,
+      "boardAdoptionPct": 1.514663229133097,
+      "slotSharePct": 0.101003588850923,
+      "names": [
+        "팡다람",
+        "펑다람"
+      ],
+      "boardsRank": 56,
+      "slotsRank": 56
+    },
+    {
+      "familyId": 42,
+      "boards": 43,
+      "slots": 43,
+      "boardAdoptionPct": 1.3857557202707058,
+      "slotSharePct": 0.09240753873595083,
+      "names": [
+        "따가볼",
+        "가시몬",
+        "선인킹",
+        "해탈선인킹"
+      ],
+      "boardsRank": 57,
+      "slotsRank": 57
+    },
+    {
+      "familyId": 44,
+      "boards": 40,
+      "slots": 40,
+      "boardAdoptionPct": 1.2890750886239124,
+      "slotSharePct": 0.0859605011497217,
+      "names": [
+        "푸슈컹크",
+        "가스컹크",
+        "블래스텅크",
+        "블레이징크"
+      ],
+      "boardsRank": 58,
+      "slotsRank": 58
+    },
+    {
+      "familyId": 70,
+      "boards": 28,
+      "slots": 28,
+      "boardAdoptionPct": 0.9023525620367386,
+      "slotSharePct": 0.060172350804805194,
+      "names": [
+        "뿅더지",
+        "정찰더지",
+        "벙커더지",
+        "캐슬더지"
+      ],
+      "boardsRank": 59,
+      "slotsRank": 59
+    },
+    {
+      "familyId": 52,
+      "boards": 19,
+      "slots": 19,
+      "boardAdoptionPct": 0.6123106670963584,
+      "slotSharePct": 0.04083123804611781,
+      "names": [
+        "마네키",
+        "덴네코",
+        "라이냥",
+        "라이진냥"
+      ],
+      "boardsRank": 60,
+      "slotsRank": 61
+    },
+    {
+      "familyId": 74,
+      "boards": 19,
+      "slots": 20,
+      "boardAdoptionPct": 0.6123106670963584,
+      "slotSharePct": 0.04298025057486085,
+      "names": [
+        "무서웡",
+        "드루왕",
+        "캥권왕",
+        "캥전더리"
+      ],
+      "boardsRank": 60,
+      "slotsRank": 60
+    },
+    {
+      "familyId": 78,
+      "boards": 14,
+      "slots": 14,
+      "boardAdoptionPct": 0.4511762810183693,
+      "slotSharePct": 0.030086175402402597,
+      "names": [
+        "뒷짐쥐",
+        "어부쥐",
+        "육아쥐",
+        "다둥쥐"
+      ],
+      "boardsRank": 62,
+      "slotsRank": 62
+    },
+    {
+      "familyId": 24,
+      "boards": 8,
+      "slots": 9,
+      "boardAdoptionPct": 0.2578150177247825,
+      "slotSharePct": 0.019341112758687384,
+      "names": [
+        "아쿠레온",
+        "아쿠자드",
+        "미즈닌자드",
+        "미즈카게자드"
+      ],
+      "boardsRank": 63,
+      "slotsRank": 63
+    },
+    {
+      "familyId": 79,
+      "boards": 8,
+      "slots": 8,
+      "boardAdoptionPct": 0.2578150177247825,
+      "slotSharePct": 0.01719210022994434,
+      "names": [
+        "미니콩",
+        "바나콩",
+        "바나킹",
+        "바나바바"
+      ],
+      "boardsRank": 63,
+      "slotsRank": 64
+    },
+    {
+      "familyId": 81,
+      "boards": 8,
+      "slots": 8,
+      "boardAdoptionPct": 0.2578150177247825,
+      "slotSharePct": 0.01719210022994434,
+      "names": [
+        "꼬꼬닭",
+        "푸다닭",
+        "화다닭",
+        "와다다닭"
+      ],
+      "boardsRank": 63,
+      "slotsRank": 64
+    },
+    {
+      "familyId": 27,
+      "boards": 6,
+      "slots": 6,
+      "boardAdoptionPct": 0.19336126329358685,
+      "slotSharePct": 0.012894075172458256,
+      "names": [
+        "점반디",
+        "야광반디",
+        "섬광반디",
+        "오로라반디"
+      ],
+      "boardsRank": 66,
+      "slotsRank": 66
+    },
+    {
+      "familyId": 75,
+      "boards": 6,
+      "slots": 6,
+      "boardAdoptionPct": 0.19336126329358685,
+      "slotSharePct": 0.012894075172458256,
+      "names": [
+        "히뽀",
+        "히퐁",
+        "하아망",
+        "하만드라"
+      ],
+      "boardsRank": 66,
+      "slotsRank": 66
+    },
+    {
+      "familyId": 82,
+      "boards": 6,
+      "slots": 6,
+      "boardAdoptionPct": 0.19336126329358685,
+      "slotSharePct": 0.012894075172458256,
+      "names": [
+        "몽당멍",
+        "훈트펜",
+        "롱훈트",
+        "회오리훈트"
+      ],
+      "boardsRank": 66,
+      "slotsRank": 66
+    },
+    {
+      "familyId": 68,
+      "boards": 4,
+      "slots": 4,
+      "boardAdoptionPct": 0.12890750886239125,
+      "slotSharePct": 0.00859605011497217,
+      "names": [
+        "뚜로몬",
+        "불도저몬",
+        "불도저킹",
+        "마운틴피어스"
+      ],
+      "boardsRank": 69,
+      "slotsRank": 69
+    },
+    {
+      "familyId": 23,
+      "boards": 3,
+      "slots": 3,
+      "boardAdoptionPct": 0.09668063164679343,
+      "slotSharePct": 0.006447037586229128,
+      "names": [
+        "멍무노",
+        "어항무노",
+        "무노바타",
+        "무노로드"
+      ],
+      "boardsRank": 70,
+      "slotsRank": 70
+    },
+    {
+      "familyId": 62,
+      "boards": 1,
+      "slots": 1,
+      "boardAdoptionPct": 0.03222687721559781,
+      "slotSharePct": 0.0021490125287430425,
+      "names": [
+        "졸레리",
+        "졸레리나",
+        "젤로라",
+        "젤로리아"
+      ],
+      "boardsRank": 71,
+      "slotsRank": 71
+    }
+  ],
+  "limitations": [
+    "No separate variant ranking; family identity is the target.",
+    "Candidate-only data; exact hash dedup does not prove perceptual uniqueness.",
+    "Only collected guide boards; not a random sample of players.",
+    "No tier weights or cutoffs assigned.",
+    "No live incremental run verification or deployment.",
+    "Only listed local replay disagreements and blocked boards. Other identities and roster counts assumed correct. No overall error guarantee.",
+    "Historical baseline and accepted additions held unchanged; new SHA candidates only; changed records require review. Not an independent accuracy validation."
+  ]
+}
