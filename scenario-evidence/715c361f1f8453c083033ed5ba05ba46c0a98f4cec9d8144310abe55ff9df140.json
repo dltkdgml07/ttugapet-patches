@@ -1,0 +1,32 @@
+{
+  "schema": "scenario_observed_ledger_v1",
+  "baseFingerprint": "72940c001163a1876797a97b91a724968d60285c34c8622bb2b740581c0b6706",
+  "newRecords": {
+    "1b43ca9bf896fc6496c7392d1bc4da27b3380e7a4cc0812b57dc05f2bd4db347": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "4238412d8ef358e7b5cdfaeec224f59bc7f5a94056aa32ae249c736b362be911"
+    },
+    "3d44280abe662af60bb9d9888846f2af72b1d5205871dd1f3d0a4ce8e5c09582": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "e9b3d06ca9b84af87709608aa8b51e60bcb7119dd1f357bab775061400005988"
+    },
+    "e7a51b7f70f28cbb2b4669d64a9991a5d1a9fe766f28e5fe78f51507ace15852": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "52a52d13ef6d96669d789ce9358762046dbaafc6bf11accfe7e79f636ce18d9b"
+    }
+  },
+  "developmentOnly": true,
+  "publishUsage": false
+}
