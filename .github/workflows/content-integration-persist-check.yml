@@ -1,8 +1,10 @@
 name: Content integration automatic refresh (development only)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '47 4 * * *'
+  workflow_run:
+    workflows: ['Scenario collection V17 (automatic, review only)']
+    types: [completed]
+    branches: [main]
 permissions:
   contents: write
 concurrency:
@@ -10,7 +12,12 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check:
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'workflow_run' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'main'))
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
