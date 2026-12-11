@@ -26,9 +26,8 @@ jobs:
           rt="$RUNNER_TEMP/content-runtime"
           state="$RUNNER_TEMP/content-state"
           mkdir -p "$rt" "$state" preview-output "$RUNNER_TEMP/scenario-readonly"
-          unzip -q content-preview-runtime-v17103.zip -d "$rt"
-          cp content-breadth-refresh.py "$rt/content_preview/refresh_preview.py"
-          rm -f "$rt/content_preview/score_preview.py"
+          unzip -q content-preview-runtime-v17113.zip -d "$rt"
+          test ! -e "$rt/content_preview/score_preview.py"
           git fetch origin refs/heads/scenario-data-v17
           git rev-parse FETCH_HEAD > preview-output/scenario-branch-commit.txt
           git archive FETCH_HEAD state.json images | tar -x -C "$RUNNER_TEMP/scenario-readonly"
@@ -100,9 +99,13 @@ jobs:
           python - "$state/content_preview.json" <<'PYCODE'
           import json, sys
           p=json.load(open(sys.argv[1],encoding='utf-8'))
-          assert p['schema']=='content_refresh_preview_breadth_v1'
+          assert p['schema']=='content_refresh_usage_v1'
           assert p['developmentOnly'] and not p['publishUsage']
-          assert p['evaluation']['families'] and 'priorityPreview' not in p and 'sensitivity' not in p
+          assert not {'evaluation','priorityPreview','sensitivity'} & p.keys()
+          d=p['integration']
+          assert d['schema']=='content_usage_integration_v1' and not {'score','weights'} & d.keys()
+          assert d['families'] and all(all(k in f for k in ('total','scenario','gold','jjom','raid','dojo')) for f in d['families'])
+          assert all(d['tierSources'][k]['sourceStatus']=='ok' and d['tierSources'][k]['entries']>0 for k in ('total','gold','jjom','dojo'))
           PYCODE
           rm -f -- "$state/priority_policy_preview.json"
           rm -rf -- "$state/priority-policy-evidence"
@@ -155,7 +158,7 @@ jobs:
           from pathlib import Path
           p=Path('preview-output/transaction-status.json')
           result=json.loads(p.read_text())
-          result.update(remoteStateWriteVerified=True, remoteRoundTripVerified=True, breadthEvaluationRoundTripVerified=True, remoteCommit=Path('preview-output/verified-remote-commit.txt').read_text().strip())
+          result.update(remoteStateWriteVerified=True, remoteRoundTripVerified=True, contentUsageRoundTripVerified=True, remoteCommit=Path('preview-output/verified-remote-commit.txt').read_text().strip())
           p.write_text(json.dumps(result,indent=2)+'\n')
           PYCODE
       - uses: actions/upload-artifact@v4
