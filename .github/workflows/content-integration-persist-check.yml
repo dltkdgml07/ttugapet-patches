@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5' 'Pillow>=10,<13' 'numpy>=1.26,<3' 'opencv-python-headless>=4.9,<5'
+      - run: pip install 'requests>=2.32,<3' 'urllib3>=2,<3' 'beautifulsoup4>=4.12,<5' 'Pillow>=10,<13' 'numpy>=1.26,<3' 'opencv-python-headless>=4.9,<5'
       - name: Load runtime and existing development state
         shell: bash
         run: |
@@ -61,7 +61,34 @@ jobs:
         run: |
           set -euo pipefail
           rt="$RUNNER_TEMP/content-runtime"
-          python "$rt/content_preview/boss_raid_collect.py" --assets "$rt/content_preview/assets" --pages 0 --out preview-output/raid
+          python - "$rt" <<'PYCODE'
+          import json, logging, sys
+          from pathlib import Path
+          from requests.adapters import HTTPAdapter
+          from urllib3.util.retry import Retry
+          rt = Path(sys.argv[1])
+          sys.path.insert(0, str(rt / 'content_preview'))
+          from collect_scenarios import S
+          from boss_raid_collect import run
+          # Retry individual transient failures, not the entire crawl.
+          # Final HTTP errors still reach the existing strict validation gate.
+          logging.basicConfig(level=logging.WARNING)
+          logging.getLogger('urllib3.util.retry').setLevel(logging.DEBUG)
+          retry = Retry(total=3, connect=3, read=2, status=3, other=0,
+                        allowed_methods=frozenset({'GET'}),
+                        status_forcelist=(429, 500, 502, 503, 504),
+                        backoff_factor=2, backoff_max=30,
+                        respect_retry_after_header=True, raise_on_status=False)
+          S.mount('https://ttugaguide.kr/', HTTPAdapter(max_retries=retry))
+          report = run(Path('preview-output/raid'), rt / 'content_preview/assets', 0)
+          print('Raid posts:', len(report['posts']), 'pagination:', report.get('paginationStop'), flush=True)
+          for error in report.get('errors', []):
+              print('Raid list error:', error, flush=True)
+          for pid, post in report['posts'].items():
+              for error in post.get('errors', []):
+                  if not str(error).startswith('unsupported image dimensions '):
+                      print('Raid post', pid, 'error:', error, flush=True)
+          PYCODE
           extra=()
           if test -f "$RUNNER_TEMP/content-state-existing"; then extra+=(--existing); fi
           python "$rt/content_preview/persist_live.py" --root "$RUNNER_TEMP/content-state" --runtime "$rt" --state "$RUNNER_TEMP/scenario-readonly" --tiers tiers.json --collection preview-output/raid --output preview-output "${extra[@]}"
