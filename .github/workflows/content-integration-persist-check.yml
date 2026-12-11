@@ -1,6 +1,8 @@
-name: Content integration persistent check (development only)
+name: Content integration automatic refresh (development only)
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '47 4 * * *'
 permissions:
   contents: write
 concurrency:
@@ -38,8 +40,20 @@ jobs:
             touch "$RUNNER_TEMP/content-state-existing"
           else
             rc=$?
-            test "$rc" = 2
+            echo "Existing development branch unavailable (exit $rc); refusing to initialize or reset" >&2
+            exit 1
           fi
+      - name: Verify tier source status before collection
+        run: |
+          python - <<'PYCODE'
+          import json
+          from pathlib import Path
+          sources = json.loads(Path('tiers.json').read_text(encoding='utf-8')).get('sources', {})
+          required = ('gold', 'jjom', 'dojo')
+          bad = {key: sources.get(key) for key in required if sources.get(key) != 'ok'}
+          if bad:
+              raise SystemExit(f'Tier source check failed; leaving previous preview intact: {bad}')
+          PYCODE
       - name: Collect raid originals and validate persistent state
         shell: bash
         run: |
