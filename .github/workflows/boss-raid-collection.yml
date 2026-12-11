@@ -1,0 +1,256 @@
+name: Boss raid collection (diagnostic only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install requests beautifulsoup4 Pillow
+      - name: Collect public raid sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/raid-tools/assets/normal"
+          cd "$RUNNER_TEMP/raid-tools"
+          cat > collect_scenarios.py <<'RAID_FILE_END'
+          """Collect public scenario images in bounded page ranges. Never publish usage data."""
+          import argparse,hashlib,io,json,re,time
+          from pathlib import Path
+          from urllib.parse import urljoin,urlsplit
+          import requests
+          from bs4 import BeautifulSoup,Tag
+          from PIL import Image
+          ROOT='https://ttugaguide.kr/index.php/'
+          S=requests.Session();S.headers['User-Agent']='TTUGAPET personal scenario analysis (public images only)'
+          def public_image(raw,base):
+              u=urlsplit(urljoin(base,str(raw or '').strip()))
+              if u.scheme!='https' or u.hostname!='ttugaguide.kr' or not re.fullmatch(r'/(?:index\.php/)?uploads/[^?#]+\.(?:png|webp|jpe?g|gif|avif)',u.path,re.I):return None
+              return u._replace(query='',fragment='').geturl()
+          def page(url):
+              r=S.get(url,timeout=(10,35));r.raise_for_status();time.sleep(.8)
+              if len(r.content)>12*1024*1024:raise ValueError('page too large')
+              return BeautifulSoup(r.text,'html.parser')
+          def get_image(url):
+              with S.get(url,stream=True,timeout=(10,35)) as r:
+                  r.raise_for_status();data=bytearray()
+                  for chunk in r.iter_content(65536):
+                      data.extend(chunk)
+                      if len(data)>8*1024*1024:raise ValueError('image too large')
+              time.sleep(.65)
+              with Image.open(io.BytesIO(data)) as im:
+                  w,h=im.size
+                  if w*h>20_000_000 or min(w,h)<200:raise ValueError(f'unsupported image dimensions {w}x{h}')
+                  im.verify()
+              return bytes(data),w,h
+          def post_ids(soup):
+              ids=[]
+              for a in soup.find_all('a',href=True):
+                  u=urlsplit(urljoin(ROOT,a['href']));m=re.fullmatch(r'/index\.php/strat/sc/(\d+)/?',u.path)
+                  if u.hostname=='ttugaguide.kr' and m and int(m[1]) not in ids:ids.append(int(m[1]))
+              return ids
+          def image_urls(soup,base):
+              marker=soup.find(string=re.compile(r'공략\s*·\s*배치도는\s*참고용'))
+              if marker is None:raise ValueError('article disclaimer absent; needs manual review')
+              active=False;links=[]
+              for n in soup.descendants:
+                  if n is marker:active=True;continue
+                  if not active or not isinstance(n,Tag):continue
+                  if n.name in ('h2','h3','h4') and re.match(r'^댓글\s*\d*$',n.get_text(' ',strip=True)):break
+                  if n.name!='img':continue
+                  a=n.find_parent('a',href=True)
+                  urls=[public_image(raw,base) for raw in [a.get('href') if a else None,n.get('data-src'),n.get('data-original'),n.get('src')]]
+                  u=next((x for x in urls if x),None)
+                  if u and u not in links:links.append(u)
+              return links
+          def collect(out,start,end,known,skip_known):
+              out.mkdir(parents=True,exist_ok=True);(out/'validation').mkdir(exist_ok=True)
+              report={'schema':1,'diagnosticOnly':True,'pageRange':[start,end],'skipKnown':skip_known,'pages':[],'validationPosts':[],'errors':[],'skippedKnown':[]}
+              def save(): (out/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+              ids=[];seen=set();hashes={};save()
+              for p in range(start,end+1):
+                  try:
+                      links=post_ids(page(ROOT+f'strat?kind=sc&sort=new&page={p}'));report['pages'].append({'page':p,'postIds':links,'status':'ok' if links else 'empty_or_parser_changed'})
+                      for i in links:
+                          if i not in seen:seen.add(i);ids.append(i)
+                  except Exception as e:report['errors'].append(f'page {p}: {e}')
+                  save()
+              for ident in ids:
+                  if skip_known and ident in known:report['skippedKnown'].append(ident);continue
+                  url=ROOT+'strat/sc/'+str(ident);item={'id':ident,'url':url,'images':[],'errors':[],'duplicates':[]};report['validationPosts'].append(item)
+                  try:
+                      links=image_urls(page(url),url);item['candidateCount']=len(links)
+                      for i,u in enumerate(links,1):
+                          try:
+                              data,w,h=get_image(u);sha=hashlib.sha256(data).hexdigest()
+                              if sha in hashes:item['duplicates'].append({'url':u,'sameAs':hashes[sha],'sha256':sha});continue
+                              suffix=Path(urlsplit(u).path).suffix.lower();fn=f'validation/{ident}_{i}{suffix}';(out/fn).write_bytes(data);hashes[sha]=fn
+                              item['images'].append({'file':fn,'url':u,'width':w,'height':h,'sha256':sha})
+                          except Exception as e:item['errors'].append({'url':u,'error':str(e)})
+                          save()
+                  except Exception as e:item['errors'].append({'url':url,'error':str(e)})
+                  save();print('post',ident,'images',len(item['images']),flush=True)
+              save();return report
+          if __name__=='__main__':
+              p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);p.add_argument('--start',type=int,default=1);p.add_argument('--end',type=int,default=3);p.add_argument('--skip-known',action='store_true');p.add_argument('--known',type=Path,required=True);a=p.parse_args()
+              if not 1<=a.start<=a.end or a.end-a.start>9:raise SystemExit('Select 1–10 consecutive pages per run')
+              known=set(json.loads(a.known.read_text()));r=collect(a.out,a.start,a.end,known,a.skip_known);print('posts',len(r['validationPosts']),'images',sum(len(x['images']) for x in r['validationPosts']))
+          RAID_FILE_END
+          cat > boss_raid_collect.py <<'RAID_FILE_END'
+          """Separate raid discovery; run alongside existing runner modules. No publication."""
+          import argparse, hashlib, json, re
+          from pathlib import Path
+          from urllib.parse import urljoin,urlsplit
+          from collect_scenarios import ROOT,get_image
+          from raid_archive import archived_page,preserve,screenshot_candidates,image_index
+          
+          def ids(soup):
+              return list(dict.fromkeys(int(m[1]) for a in soup.select('a[href]') if (m:=re.fullmatch(r'/index\.php/strat/raid/(\d+)/?',urlsplit(urljoin(ROOT,a['href'])).path)) and urlsplit(urljoin(ROOT,a['href'])).hostname=='ttugaguide.kr'))
+          
+          def slots(soup,known):
+              result=[]
+              for a in soup.select('a[href]'):
+                  u=urlsplit(urljoin(ROOT,a['href']))
+                  m=re.fullmatch(r'/index\.php/dex/(\d+)/?',u.path)
+                  t=re.fullmatch(r'T([1-4])',a.get_text(' ',strip=True))
+                  if u.hostname=='ttugaguide.kr' and m and t:
+                      result.append({'familyId':m[1],'stage':int(t[1])})
+              if not 1<=len(result)<=15 or any((s['familyId'],s['stage']) not in known for s in result):
+                  raise ValueError('missing, excess or unknown deployment links')
+              return result
+          
+          def detail_slots(detail, known, fallback):
+              # Both old and new public detail pages expose deployment links directly.
+              # Prefer the detail page; do not concatenate its modal or a second page.
+              try:
+                  return slots(detail, known), 'detail'
+              except ValueError:
+                  return slots(fallback(), known), 'view'
+          
+          def run(out,assets,pages):
+              out.mkdir(parents=True,exist_ok=True)
+              if (out/"report.json").exists():raise FileExistsError("Use a new output directory to preserve prior report")
+              refs=json.loads((assets/'normal/references.json').read_text())['references'];known={(str(x['familyId']),x['stage']) for x in refs}
+              report={'publishUsage':False,'accuracyVerified':False,'posts':{},'errors':[],'pages':[],'htmlSources':{},'imageIndex':{}}
+              def page(url):return archived_page(url,out,report['htmlSources'])
+              def save():
+                  report['imageIndex']=image_index(report)
+                  p=out/'report.tmp';p.write_text(json.dumps(report,ensure_ascii=False,indent=2));p.replace(out/'report.json')
+              found=set()
+              for n in range(1,pages+1):
+                  try:
+                      got=ids(page(ROOT+f'strat?kind=raid&view=table&page={n}'));found.update(got);report['pages'].append({'page':n,'ids':got})
+                      if not got:report['errors'].append(f'empty page {n}')
+                  except Exception as e:report['errors'].append(f'page {n}: {e}')
+                  save()
+              for i in sorted(found):
+                  base=ROOT+f'strat/raid/{i}'; item={'status':'review','images':[]};report['posts'][str(i)]=item
+                  try:
+                      detail=page(base)
+                      try:
+                          item['slots'],item['structuredSource']=detail_slots(detail,known,lambda:page(base+'/view'));item['status']='structured_candidate'
+                      except Exception as e:item['structuredError']=str(e)
+                      for url in screenshot_candidates(detail,base):
+                          try:
+                              data,w,h=get_image(url);sha=preserve(out/'originals',data,'.bin')
+                              item['images'].append({'url':url,'sha256':sha,'width':w,'height':h})
+                          except Exception as e:item.setdefault('errors',[]).append(str(e))
+                  except Exception as e:item.setdefault('errors',[]).append(str(e))
+                  save()
+              return report
+          if __name__=='__main__':
+              p=argparse.ArgumentParser();p.add_argument('--out',type=Path,required=True);p.add_argument('--assets',type=Path,required=True);p.add_argument('--pages',type=int,default=3);a=p.parse_args();run(a.out,a.assets,a.pages)
+          RAID_FILE_END
+          cat > raid_archive.py <<'RAID_FILE_END'
+          """Raid-only source archive, screenshot candidates and exact image deduplication."""
+          import hashlib,re,time
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from bs4 import BeautifulSoup
+          from collect_scenarios import S,ROOT,public_image,image_urls
+          
+          def preserve(root,data,suffix):
+              sha=hashlib.sha256(data).hexdigest(); root.mkdir(parents=True,exist_ok=True)
+              p=root/(sha+suffix)
+              try:
+                  with p.open('xb') as f:f.write(data)
+              except FileExistsError:pass
+              if hashlib.sha256(p.read_bytes()).hexdigest()!=sha:raise ValueError('archive hash mismatch')
+              return sha
+          
+          def archived_page(url,out,manifest):
+              r=S.get(url,timeout=(10,35));r.raise_for_status();time.sleep(.8)
+              if len(r.content)>12*1024*1024:raise ValueError('page too large')
+              if urlsplit(r.url).hostname!='ttugaguide.kr':raise ValueError('unexpected host')
+              sha=preserve(out/'html_originals',r.content,'.html')
+              manifest[url]=sha
+              return BeautifulSoup(r.text,'html.parser')
+          
+          def screenshot_candidates(soup,base):
+              # Include the primary board image above the article disclaimer; exclude profile,
+              # guide, and recommendation images by requiring placement between heading and tabs.
+              links=[]
+              heading=soup.find('h1'); marker=soup.find(string=re.compile(r'공략\s*·\s*배치도는\s*참고용'))
+              if heading and marker:
+                  active=False
+                  for n in soup.descendants:
+                      if n is heading:active=True
+                      if n is marker:break
+                      if not active or getattr(n,'name',None)!='img':continue
+                      a=n.find_parent('a',href=True)
+                      for raw in [a.get('href') if a else None,n.get('data-src'),n.get('data-original'),n.get('src')]:
+                          u=public_image(raw,base)
+                          if u:
+                              if u not in links:links.append(u)
+                              break
+              return list(dict.fromkeys(links+image_urls(soup,base)))
+          
+          def image_index(report):
+              result={}
+              for pid,post in report['posts'].items():
+                  for im in post.get('images',[]):
+                      result.setdefault(im['sha256'],[]).append({'postId':pid,'url':im['url']})
+              return result
+          RAID_FILE_END
+          cat > boss_raid_usage.py <<'RAID_FILE_END'
+          """Development-only family usage from structured raid boards; unresolved images excluded."""
+          import argparse,json
+          from pathlib import Path
+          from collections import Counter
+          
+          def aggregate(report, known):
+              counts=Counter(); boards=Counter(); included=[]; unresolved=[]
+              for pid,post in sorted(report['posts'].items()):
+                  slots=post.get('slots',[])
+                  if (post.get('status')!='structured_candidate' or not 1<=len(slots)<=15 or
+                      any((str(s.get('familyId')),s.get('stage')) not in known for s in slots)):
+                      unresolved.append(pid);continue
+                  families=[str(s['familyId']) for s in slots]
+                  counts.update(families);boards.update(set(families));included.append(pid)
+              n=len(included); total=sum(counts.values())
+              return {'publishUsage':False,'accuracyVerified':False,'scope':'structured candidate posts only; screenshot coverage and cross-post duplicate boards unresolved','includedPostIds':included,'unresolvedPostIds':unresolved,'boards':n,'slots':total,'families':[{'familyId':f,'boardCount':boards[f],'slotCount':counts[f],'boardRate':boards[f]/n,'slotShare':counts[f]/total} for f in sorted(counts,key=lambda f:(-boards[f],-counts[f],f))]}
+          
+          def main():
+              p=argparse.ArgumentParser();p.add_argument('--report',type=Path,required=True);p.add_argument('--assets',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
+              known={(str(r['familyId']),r['stage']) for r in json.loads((a.assets/'normal/references.json').read_text())['references']}
+              result=aggregate(json.loads(a.report.read_text()),known);a.out.parent.mkdir(parents=True,exist_ok=True);tmp=a.out.with_suffix('.tmp');tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2));tmp.replace(a.out)
+          if __name__=='__main__':main()
+          RAID_FILE_END
+          cat > assets/normal/references.json <<'RAID_FILE_END'
+          {"references":[{"familyId":"11","stage":1},{"familyId":"11","stage":2},{"familyId":"11","stage":3},{"familyId":"11","stage":4},{"familyId":"12","stage":1},{"familyId":"12","stage":2},{"familyId":"12","stage":3},{"familyId":"12","stage":4},{"familyId":"13","stage":1},{"familyId":"13","stage":2},{"familyId":"13","stage":3},{"familyId":"13","stage":4},{"familyId":"14","stage":1},{"familyId":"14","stage":2},{"familyId":"14","stage":3},{"familyId":"14","stage":4},{"familyId":"15","stage":1},{"familyId":"15","stage":2},{"familyId":"15","stage":3},{"familyId":"15","stage":4},{"familyId":"16","stage":1},{"familyId":"16","stage":2},{"familyId":"17","stage":1},{"familyId":"17","stage":2},{"familyId":"18","stage":1},{"familyId":"18","stage":2},{"familyId":"18","stage":3},{"familyId":"18","stage":4},{"familyId":"19","stage":1},{"familyId":"19","stage":2},{"familyId":"19","stage":3},{"familyId":"19","stage":4},{"familyId":"20","stage":1},{"familyId":"20","stage":2},{"familyId":"20","stage":3},{"familyId":"20","stage":4},{"familyId":"21","stage":1},{"familyId":"21","stage":2},{"familyId":"22","stage":1},{"familyId":"22","stage":2},{"familyId":"22","stage":3},{"familyId":"22","stage":4},{"familyId":"23","stage":1},{"familyId":"23","stage":2},{"familyId":"23","stage":3},{"familyId":"23","stage":4},{"familyId":"24","stage":1},{"familyId":"24","stage":2},{"familyId":"24","stage":3},{"familyId":"24","stage":4},{"familyId":"25","stage":1},{"familyId":"25","stage":2},{"familyId":"25","stage":3},{"familyId":"25","stage":4},{"familyId":"26","stage":1},{"familyId":"26","stage":2},{"familyId":"26","stage":3},{"familyId":"26","stage":4},{"familyId":"27","stage":1},{"familyId":"27","stage":2},{"familyId":"27","stage":3},{"familyId":"27","stage":4},{"familyId":"28","stage":1},{"familyId":"28","stage":2},{"familyId":"29","stage":1},{"familyId":"29","stage":2},{"familyId":"29","stage":3},{"familyId":"29","stage":4},{"familyId":"30","stage":1},{"familyId":"30","stage":2},{"familyId":"30","stage":3},{"familyId":"30","stage":4},{"familyId":"31","stage":1},{"familyId":"31","stage":2},{"familyId":"31","stage":3},{"familyId":"31","stage":4},{"familyId":"32","stage":1},{"familyId":"32","stage":2},{"familyId":"32","stage":3},{"familyId":"32","stage":4},{"familyId":"33","stage":1},{"familyId":"33","stage":2},{"familyId":"33","stage":3},{"familyId":"33","stage":4},{"familyId":"34","stage":1},{"familyId":"34","stage":2},{"familyId":"34","stage":3},{"familyId":"34","stage":4},{"familyId":"35","stage":1},{"familyId":"35","stage":2},{"familyId":"35","stage":3},{"familyId":"35","stage":4},{"familyId":"36","stage":1},{"familyId":"36","stage":2},{"familyId":"36","stage":3},{"familyId":"36","stage":4},{"familyId":"37","stage":1},{"familyId":"37","stage":2},{"familyId":"38","stage":1},{"familyId":"38","stage":2},{"familyId":"38","stage":3},{"familyId":"38","stage":4},{"familyId":"39","stage":1},{"familyId":"39","stage":2},{"familyId":"39","stage":3},{"familyId":"39","stage":4},{"familyId":"40","stage":1},{"familyId":"40","stage":2},{"familyId":"40","stage":3},{"familyId":"40","stage":4},{"familyId":"41","stage":1},{"familyId":"41","stage":2},{"familyId":"42","stage":1},{"familyId":"42","stage":2},{"familyId":"42","stage":3},{"familyId":"42","stage":4},{"familyId":"43","stage":1},{"familyId":"43","stage":2},{"familyId":"44","stage":1},{"familyId":"44","stage":2},{"familyId":"44","stage":3},{"familyId":"44","stage":4},{"familyId":"45","stage":1},{"familyId":"45","stage":2},{"familyId":"45","stage":3},{"familyId":"45","stage":4},{"familyId":"46","stage":1},{"familyId":"46","stage":2},{"familyId":"46","stage":3},{"familyId":"46","stage":4},{"familyId":"47","stage":1},{"familyId":"47","stage":2},{"familyId":"47","stage":3},{"familyId":"47","stage":4},{"familyId":"48","stage":1},{"familyId":"48","stage":2},{"familyId":"48","stage":3},{"familyId":"48","stage":4},{"familyId":"49","stage":1},{"familyId":"49","stage":2},{"familyId":"49","stage":3},{"familyId":"49","stage":4},{"familyId":"50","stage":1},{"familyId":"50","stage":2},{"familyId":"50","stage":3},{"familyId":"50","stage":4},{"familyId":"51","stage":1},{"familyId":"51","stage":2},{"familyId":"51","stage":3},{"familyId":"51","stage":4},{"familyId":"52","stage":1},{"familyId":"52","stage":2},{"familyId":"52","stage":3},{"familyId":"52","stage":4},{"familyId":"53","stage":1},{"familyId":"53","stage":2},{"familyId":"53","stage":3},{"familyId":"53","stage":4},{"familyId":"54","stage":1},{"familyId":"54","stage":2},{"familyId":"54","stage":3},{"familyId":"54","stage":4},{"familyId":"55","stage":1},{"familyId":"55","stage":2},{"familyId":"55","stage":3},{"familyId":"55","stage":4},{"familyId":"56","stage":1},{"familyId":"56","stage":2},{"familyId":"57","stage":1},{"familyId":"57","stage":2},{"familyId":"57","stage":3},{"familyId":"57","stage":4},{"familyId":"58","stage":1},{"familyId":"58","stage":2},{"familyId":"58","stage":3},{"familyId":"58","stage":4},{"familyId":"59","stage":1},{"familyId":"59","stage":2},{"familyId":"59","stage":3},{"familyId":"59","stage":4},{"familyId":"60","stage":1},{"familyId":"60","stage":2},{"familyId":"60","stage":3},{"familyId":"60","stage":4},{"familyId":"62","stage":1},{"familyId":"62","stage":2},{"familyId":"62","stage":3},{"familyId":"62","stage":4},{"familyId":"63","stage":1},{"familyId":"63","stage":2},{"familyId":"63","stage":3},{"familyId":"63","stage":4},{"familyId":"64","stage":1},{"familyId":"64","stage":2},{"familyId":"64","stage":3},{"familyId":"64","stage":4},{"familyId":"65","stage":1},{"familyId":"65","stage":2},{"familyId":"66","stage":1},{"familyId":"66","stage":2},{"familyId":"66","stage":3},{"familyId":"66","stage":4},{"familyId":"67","stage":1},{"familyId":"67","stage":2},{"familyId":"67","stage":3},{"familyId":"67","stage":4},{"familyId":"68","stage":1},{"familyId":"68","stage":2},{"familyId":"68","stage":3},{"familyId":"68","stage":4},{"familyId":"69","stage":1},{"familyId":"69","stage":2},{"familyId":"70","stage":1},{"familyId":"70","stage":2},{"familyId":"70","stage":3},{"familyId":"70","stage":4},{"familyId":"71","stage":1},{"familyId":"71","stage":2},{"familyId":"71","stage":3},{"familyId":"71","stage":4},{"familyId":"72","stage":1},{"familyId":"72","stage":2},{"familyId":"72","stage":3},{"familyId":"72","stage":4},{"familyId":"73","stage":1},{"familyId":"73","stage":2},{"familyId":"73","stage":3},{"familyId":"73","stage":4},{"familyId":"74","stage":1},{"familyId":"74","stage":2},{"familyId":"74","stage":3},{"familyId":"74","stage":4},{"familyId":"75","stage":1},{"familyId":"75","stage":2},{"familyId":"75","stage":3},{"familyId":"75","stage":4},{"familyId":"76","stage":1},{"familyId":"76","stage":2},{"familyId":"76","stage":3},{"familyId":"76","stage":4},{"familyId":"77","stage":1},{"familyId":"77","stage":2},{"familyId":"77","stage":3},{"familyId":"77","stage":4},{"familyId":"78","stage":1},{"familyId":"78","stage":2},{"familyId":"78","stage":3},{"familyId":"78","stage":4},{"familyId":"79","stage":1},{"familyId":"79","stage":2},{"familyId":"79","stage":3},{"familyId":"79","stage":4},{"familyId":"80","stage":1},{"familyId":"80","stage":2},{"familyId":"80","stage":3},{"familyId":"80","stage":4},{"familyId":"81","stage":1},{"familyId":"81","stage":2},{"familyId":"81","stage":3},{"familyId":"81","stage":4},{"familyId":"82","stage":1},{"familyId":"82","stage":2},{"familyId":"82","stage":3},{"familyId":"82","stage":4}]}
+          RAID_FILE_END
+          python boss_raid_collect.py --out "$RUNNER_TEMP/raid-results" --assets assets --pages 3
+          python boss_raid_usage.py --report "$RUNNER_TEMP/raid-results/report.json" --assets assets --out "$RUNNER_TEMP/raid-results/usage_candidate.json"
+      - name: Upload raw sources and report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: boss_raid_collection
+          path: ${{ runner.temp }}/raid-results/
+          if-no-files-found: error
+          retention-days: 7
