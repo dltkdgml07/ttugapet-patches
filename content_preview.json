@@ -11,12 +11,12 @@
     "scenario": {
       "schema": "scenario_family_usage_candidate_v1770",
       "content": "scenario",
-      "sourceFingerprint": "4a4786d9a4c35fdc076114bfe999fb8ba36b316c9cf4da18915711c2c49bcbf8",
+      "sourceFingerprint": "012f3f808eebe9beb1664bce4fb3a321fd87e9af2b23058362e132e312702ff9",
       "publishUsage": false,
       "accuracyVerified": false,
       "status": "provisional_for_tierlist_development_only",
-      "boards": 3149,
-      "slots": 47223,
+      "boards": 3181,
+      "slots": 47703,
       "limitations": [
         "No separate variant ranking; family identity is the target.",
         "Candidate-only data; exact hash dedup does not prove perceptual uniqueness.",
@@ -76,7 +76,7 @@
       "collectionErrors": [],
       "incrementalPolicy": "append structured new post candidates only; existing records preserved; image review and deletions not automated"
     },
-    "tierCheckedAt": "2026-12-10T22:20:28.924478+00:00",
+    "tierCheckedAt": "2026-12-12T05:46:06.320291+00:00",
     "tierSources": {
       "gold": {
         "sourceStatus": "ok",
@@ -146,10 +146,10 @@
         ],
         "scenario": {
           "familyId": 11,
-          "boards": 2823,
-          "slots": 2823,
-          "boardAdoptionPct": 89.64750714512543,
-          "slotSharePct": 5.978019185566356,
+          "boards": 2852,
+          "slots": 2852,
+          "boardAdoptionPct": 89.65734045897517,
+          "slotSharePct": 5.978659623084502,
           "names": [
             "맨티니",
             "맨티오라",
@@ -260,10 +260,10 @@
         ],
         "scenario": {
           "familyId": 12,
-          "boards": 375,
-          "slots": 375,
-          "boardAdoptionPct": 11.908542394410924,
-          "slotSharePct": 0.7941045676894734,
+          "boards": 379,
+          "slots": 379,
+          "boardAdoptionPct": 11.914492298019491,
+          "slotSharePct": 0.7944992977380878,
           "names": [
             "공강치",
             "통통강치",
@@ -374,10 +374,10 @@
         ],
         "scenario": {
           "familyId": 13,
-          "boards": 186,
-          "slots": 186,
-          "boardAdoptionPct": 5.906637027627818,
-          "slotSharePct": 0.3938758655739788,
+          "boards": 188,
+          "slots": 188,
+          "boardAdoptionPct": 5.910091166299906,
+          "slotSharePct": 0.3941051925455422,
           "names": [
             "앰풀스파",
             "보틀스파",
@@ -488,10 +488,10 @@
         ],
         "scenario": {
           "familyId": 14,
-          "boards": 681,
-          "slots": 683,
-          "boardAdoptionPct": 21.62591298825024,
-          "slotSharePct": 1.4463291192850942,
+          "boards": 688,
+          "slots": 690,
+          "boardAdoptionPct": 21.628418736246463,
+          "slotSharePct": 1.4464499088107665,
           "names": [
             "백꼼",
             "백곰",
@@ -604,16 +604,16 @@
           "familyId": 15,
           "boards": 79,
           "slots": 79,
-          "boardAdoptionPct": 2.508732931089235,
-          "slotSharePct": 0.16729136225991573,
+          "boardAdoptionPct": 2.483495756051556,
+          "slotSharePct": 0.16560803303775443,
           "names": [
             "캐비기니",
             "방콕기니",
             "원디기니",
             "메가기니"
           ],
-          "boardsRank": 51,
-          "slotsRank": 51
+          "boardsRank": 52,
+          "slotsRank": 53
         },
         "raid": {
           "familyId": 15,
@@ -701,10 +701,10 @@
         ],
         "scenario": {
           "familyId": 16,
-          "boards": 400,
-          "slots": 407,
-          "boardAdoptionPct": 12.702445220704986,
-          "slotSharePct": 0.8618681574656417,
+          "boards": 417,
+          "slots": 424,
+          "boardAdoptionPct": 13.10908519333543,
+          "slotSharePct": 0.8888329874431378,
           "names": [
             "파직갱",
             "쿠쿵갱"
@@ -785,10 +785,10 @@
         ],
         "scenario": {
           "familyId": 17,
-          "boards": 48,
-          "slots": 48,
-          "boardAdoptionPct": 1.5242934264845982,
-          "slotSharePct": 0.10164538466425259,
+          "boards": 56,
+          "slots": 56,
+          "boardAdoptionPct": 1.7604526878340145,
+          "slotSharePct": 0.11739303607739555,
           "names": [
             "팡다람",
             "펑다람"
@@ -858,10 +858,10 @@
         ],
         "scenario": {
           "familyId": 18,
-          "boards": 102,
-          "slots": 109,
-          "boardAdoptionPct": 3.2391235312797715,
-          "slotSharePct": 0.23081972767507358,
+          "boards": 106,
+          "slots": 113,
+          "boardAdoptionPct": 3.33228544482867,
+          "slotSharePct": 0.2368823763704589,
           "names": [
             "사발돈",
             "버거돈",
@@ -869,7 +869,7 @@
             "스테이키돈"
           ],
           "boardsRank": 46,
-          "slotsRank": 45
+          "slotsRank": 44
         },
         "raid": {
           "familyId": 18,
@@ -974,16 +974,16 @@
           "familyId": 19,
           "boards": 582,
           "slots": 582,
-          "boardAdoptionPct": 18.482057796125755,
-          "slotSharePct": 1.2324502890540627,
+          "boardAdoptionPct": 18.296133291417792,
+          "slotSharePct": 1.2200490535186466,
           "names": [
             "뜨끈챙",
             "불두껍",
             "낼름맹꽁",
             "배불뚝껍"
           ],
-          "boardsRank": 26,
-          "slotsRank": 27
+          "boardsRank": 27,
+          "slotsRank": 28
         },
         "raid": {
           "familyId": 19,
@@ -1088,16 +1088,16 @@
           "familyId": 20,
           "boards": 195,
           "slots": 195,
-          "boardAdoptionPct": 6.192442045093681,
-          "slotSharePct": 0.41293437519852616,
+          "boardAdoptionPct": 6.130147752279157,
+          "slotSharePct": 0.40877932205521667,
           "names": [
             "잽쉬림",
             "훅프론",
             "랍스타이슨",
             "플레임티탄"
           ],
-          "boardsRank": 36,
-          "slotsRank": 36
+          "boardsRank": 37,
+          "slotsRank": 38
         },
         "raid": {
           "familyId": 20,
@@ -1198,10 +1198,10 @@
         ],
         "scenario": {
           "familyId": 21,
-          "boards": 146,
-          "slots": 146,
-          "boardAdoptionPct": 4.636392505557319,
-          "slotSharePct": 0.3091713783537683,
+          "boards": 147,
+          "slots": 147,
+          "boardAdoptionPct": 4.621188305564288,
+          "slotSharePct": 0.30815671970316333,
           "names": [
             "멍둥어",
             "지직둥어"
@@ -1271,10 +1271,10 @@
         ],
         "scenario": {
           "familyId": 22,
-          "boards": 177,
-          "slots": 177,
-          "boardAdoptionPct": 5.620832010161956,
-          "slotSharePct": 0.37481735594943144,
+          "boards": 186,
+          "slots": 186,
+          "boardAdoptionPct": 5.847217856020119,
+          "slotSharePct": 0.38991258411420665,
           "names": [
             "그린비틀",
             "쿨비틀",
@@ -1374,8 +1374,8 @@
           "familyId": 23,
           "boards": 3,
           "slots": 3,
-          "boardAdoptionPct": 0.09526833915528739,
-          "slotSharePct": 0.006352836541515787,
+          "boardAdoptionPct": 0.09430996541967934,
+          "slotSharePct": 0.0062889126470033335,
           "names": [
             "멍무노",
             "어항무노",
@@ -1475,8 +1475,8 @@
           "familyId": 24,
           "boards": 8,
           "slots": 9,
-          "boardAdoptionPct": 0.2540489044140997,
-          "slotSharePct": 0.01905850962454736,
+          "boardAdoptionPct": 0.25149324111914495,
+          "slotSharePct": 0.01886673794101,
           "names": [
             "아쿠레온",
             "아쿠자드",
@@ -1587,10 +1587,10 @@
         ],
         "scenario": {
           "familyId": 25,
-          "boards": 2736,
-          "slots": 2747,
-          "boardAdoptionPct": 86.8847253096221,
-          "slotSharePct": 5.817080659847956,
+          "boards": 2759,
+          "slots": 2771,
+          "boardAdoptionPct": 86.7337315309651,
+          "slotSharePct": 5.808858981615412,
           "names": [
             "이슬웜",
             "미스티",
@@ -1701,10 +1701,10 @@
         ],
         "scenario": {
           "familyId": 26,
-          "boards": 1172,
-          "slots": 1172,
-          "boardAdoptionPct": 37.21816449666561,
-          "slotSharePct": 2.481841475552167,
+          "boards": 1177,
+          "slots": 1177,
+          "boardAdoptionPct": 37.000943099654194,
+          "slotSharePct": 2.4673500618409743,
           "names": [
             "찌륵뱃",
             "일렉투스",
@@ -1817,16 +1817,16 @@
           "familyId": 27,
           "boards": 6,
           "slots": 6,
-          "boardAdoptionPct": 0.19053667831057478,
-          "slotSharePct": 0.012705673083031574,
+          "boardAdoptionPct": 0.18861993083935868,
+          "slotSharePct": 0.012577825294006667,
           "names": [
             "점반디",
             "야광반디",
             "섬광반디",
             "오로라반디"
           ],
-          "boardsRank": 66,
-          "slotsRank": 66
+          "boardsRank": 67,
+          "slotsRank": 67
         },
         "raid": {
           "familyId": 27,
@@ -1914,10 +1914,10 @@
         ],
         "scenario": {
           "familyId": 28,
-          "boards": 529,
-          "slots": 586,
-          "boardAdoptionPct": 16.798983804382342,
-          "slotSharePct": 1.2409207377760836,
+          "boards": 544,
+          "slots": 601,
+          "boardAdoptionPct": 17.101540396101854,
+          "slotSharePct": 1.2598788336163345,
           "names": [
             "스트배스",
             "스트배배스"
@@ -1987,10 +1987,10 @@
         ],
         "scenario": {
           "familyId": 29,
-          "boards": 2940,
-          "slots": 2942,
-          "boardAdoptionPct": 93.36297237218164,
-          "slotSharePct": 6.230015035046482,
+          "boards": 2963,
+          "slots": 2965,
+          "boardAdoptionPct": 93.14680917950331,
+          "slotSharePct": 6.2155419994549606,
           "names": [
             "에그버니",
             "스타버니",
@@ -2101,10 +2101,10 @@
         ],
         "scenario": {
           "familyId": 30,
-          "boards": 2431,
-          "slots": 2440,
-          "boardAdoptionPct": 77.19911082883455,
-          "slotSharePct": 5.16697372043284,
+          "boards": 2441,
+          "slots": 2450,
+          "boardAdoptionPct": 76.73687519647909,
+          "slotSharePct": 5.135945328386056,
           "names": [
             "꼬물징어",
             "버니징어",
@@ -2215,10 +2215,10 @@
         ],
         "scenario": {
           "familyId": 31,
-          "boards": 2081,
-          "slots": 2081,
-          "boardAdoptionPct": 66.08447126071769,
-          "slotSharePct": 4.40675094763145,
+          "boards": 2088,
+          "slots": 2088,
+          "boardAdoptionPct": 65.63973593209683,
+          "slotSharePct": 4.37708320231432,
           "names": [
             "쉬루미",
             "헐루시니",
@@ -2329,10 +2329,10 @@
         ],
         "scenario": {
           "familyId": 32,
-          "boards": 72,
-          "slots": 74,
-          "boardAdoptionPct": 2.2864401397268974,
-          "slotSharePct": 0.1567033013573894,
+          "boards": 78,
+          "slots": 80,
+          "boardAdoptionPct": 2.452059100911663,
+          "slotSharePct": 0.1677043372534222,
           "names": [
             "탱글뽁",
             "초밥뽁",
@@ -2340,7 +2340,7 @@
             "장인뽁"
           ],
           "boardsRank": 53,
-          "slotsRank": 53
+          "slotsRank": 52
         },
         "raid": {
           "familyId": 32,
@@ -2430,10 +2430,10 @@
         ],
         "scenario": {
           "familyId": 33,
-          "boards": 227,
-          "slots": 227,
-          "boardAdoptionPct": 7.208637662750079,
-          "slotSharePct": 0.4806979649746945,
+          "boards": 228,
+          "slots": 228,
+          "boardAdoptionPct": 7.16755737189563,
+          "slotSharePct": 0.4779573611722533,
           "names": [
             "똑딱부옹",
             "틱토울",
@@ -2531,10 +2531,10 @@
         ],
         "scenario": {
           "familyId": 34,
-          "boards": 2461,
-          "slots": 2467,
-          "boardAdoptionPct": 78.15179422038743,
-          "slotSharePct": 5.224149249306482,
+          "boards": 2476,
+          "slots": 2482,
+          "boardAdoptionPct": 77.83715812637536,
+          "slotSharePct": 5.203027063287425,
           "names": [
             "엠버웜",
             "호롱나비",
@@ -2645,17 +2645,17 @@
         ],
         "scenario": {
           "familyId": 35,
-          "boards": 1566,
-          "slots": 1566,
-          "boardAdoptionPct": 49.73007303906002,
-          "slotSharePct": 3.316180674671241,
+          "boards": 1577,
+          "slots": 1577,
+          "boardAdoptionPct": 49.57560515561144,
+          "slotSharePct": 3.3058717481080855,
           "names": [
             "불꽃댕",
             "불댕댕",
             "헬하운댕",
             "헬트리온"
           ],
-          "boardsRank": 13,
+          "boardsRank": 12,
           "slotsRank": 13
         },
         "raid": {
@@ -2759,10 +2759,10 @@
         ],
         "scenario": {
           "familyId": 36,
-          "boards": 2519,
-          "slots": 2520,
-          "boardAdoptionPct": 79.99364877738965,
-          "slotSharePct": 5.336382694873261,
+          "boards": 2531,
+          "slots": 2532,
+          "boardAdoptionPct": 79.56617415906948,
+          "slotSharePct": 5.307842274070813,
           "names": [
             "블루플릭",
             "블루혼",
@@ -2871,16 +2871,16 @@
         ],
         "scenario": {
           "familyId": 37,
-          "boards": 74,
-          "slots": 77,
-          "boardAdoptionPct": 2.3499523658304224,
-          "slotSharePct": 0.1630561378989052,
+          "boards": 80,
+          "slots": 83,
+          "boardAdoptionPct": 2.5149324111914493,
+          "slotSharePct": 0.17399324990042556,
           "names": [
             "불꽃짹",
             "화륵짹"
           ],
-          "boardsRank": 52,
-          "slotsRank": 52
+          "boardsRank": 51,
+          "slotsRank": 51
         },
         "raid": {
           "familyId": 37,
@@ -2931,10 +2931,10 @@
         ],
         "scenario": {
           "familyId": 38,
-          "boards": 1854,
-          "slots": 1862,
-          "boardAdoptionPct": 58.875833597967606,
-          "slotSharePct": 3.9429938801007984,
+          "boards": 1864,
+          "slots": 1872,
+          "boardAdoptionPct": 58.59792518076077,
+          "slotSharePct": 3.92428149173008,
           "names": [
             "얼음냥",
             "꽁꽁냥",
@@ -3045,10 +3045,10 @@
         ],
         "scenario": {
           "familyId": 39,
-          "boards": 1783,
-          "slots": 1788,
-          "boardAdoptionPct": 56.62114957129248,
-          "slotSharePct": 3.786290578743409,
+          "boards": 1799,
+          "slots": 1804,
+          "boardAdoptionPct": 56.554542596667716,
+          "slotSharePct": 3.781732805064671,
           "names": [
             "일렉 파운",
             "일렉 가젤",
@@ -3159,10 +3159,10 @@
         ],
         "scenario": {
           "familyId": 40,
-          "boards": 2497,
-          "slots": 2545,
-          "boardAdoptionPct": 79.29501429025088,
-          "slotSharePct": 5.389322999385892,
+          "boards": 2514,
+          "slots": 2562,
+          "boardAdoptionPct": 79.03175102169129,
+          "slotSharePct": 5.370731400540847,
           "names": [
             "볼티언",
             "볼티우스",
@@ -3271,10 +3271,10 @@
         ],
         "scenario": {
           "familyId": 41,
-          "boards": 275,
-          "slots": 275,
-          "boardAdoptionPct": 8.732931089234677,
-          "slotSharePct": 0.5823433496389471,
+          "boards": 288,
+          "slots": 288,
+          "boardAdoptionPct": 9.053756680289217,
+          "slotSharePct": 0.60373561411232,
           "names": [
             "파릇꼬꼬",
             "럭키꼬꼬"
@@ -3333,8 +3333,8 @@
           "familyId": 42,
           "boards": 43,
           "slots": 43,
-          "boardAdoptionPct": 1.3655128612257859,
-          "slotSharePct": 0.09105732376172627,
+          "boardAdoptionPct": 1.351776171015404,
+          "slotSharePct": 0.09014108127371444,
           "names": [
             "따가볼",
             "가시몬",
@@ -3430,16 +3430,16 @@
         ],
         "scenario": {
           "familyId": 43,
-          "boards": 92,
-          "slots": 92,
-          "boardAdoptionPct": 2.921562400762147,
-          "slotSharePct": 0.19482032060648413,
+          "boards": 100,
+          "slots": 100,
+          "boardAdoptionPct": 3.1436655139893115,
+          "slotSharePct": 0.20963042156677777,
           "names": [
             "수줍게",
             "굳세게"
           ],
-          "boardsRank": 49,
-          "slotsRank": 49
+          "boardsRank": 48,
+          "slotsRank": 48
         },
         "raid": {
           "familyId": 43,
@@ -3505,8 +3505,8 @@
           "familyId": 44,
           "boards": 40,
           "slots": 40,
-          "boardAdoptionPct": 1.2702445220704985,
-          "slotSharePct": 0.0847044872202105,
+          "boardAdoptionPct": 1.2574662055957246,
+          "slotSharePct": 0.0838521686267111,
           "names": [
             "푸슈컹크",
             "가스컹크",
@@ -3606,16 +3606,16 @@
           "familyId": 45,
           "boards": 108,
           "slots": 110,
-          "boardAdoptionPct": 3.429660209590346,
-          "slotSharePct": 0.23293733985557885,
+          "boardAdoptionPct": 3.3951587551084565,
+          "slotSharePct": 0.23059346372345554,
           "names": [
             "메롱파카",
             "악동파카",
             "멀바파카",
             "빌런파카"
           ],
-          "boardsRank": 44,
-          "slotsRank": 44
+          "boardsRank": 45,
+          "slotsRank": 45
         },
         "raid": {
           "familyId": 45,
@@ -3718,10 +3718,10 @@
         ],
         "scenario": {
           "familyId": 46,
-          "boards": 69,
-          "slots": 69,
-          "boardAdoptionPct": 2.19117180057161,
-          "slotSharePct": 0.1461152404548631,
+          "boards": 74,
+          "slots": 74,
+          "boardAdoptionPct": 2.3263124803520907,
+          "slotSharePct": 0.15512651195941554,
           "names": [
             "찌부리",
             "지직부리",
@@ -3832,18 +3832,18 @@
         ],
         "scenario": {
           "familyId": 47,
-          "boards": 97,
-          "slots": 97,
-          "boardAdoptionPct": 3.080342966020959,
-          "slotSharePct": 0.20540838150901045,
+          "boards": 99,
+          "slots": 99,
+          "boardAdoptionPct": 3.1122288588494182,
+          "slotSharePct": 0.20753411735111,
           "names": [
             "포슬양",
             "구름양",
             "썬더램",
             "갤럭시램"
           ],
-          "boardsRank": 47,
-          "slotsRank": 48
+          "boardsRank": 49,
+          "slotsRank": 49
         },
         "raid": {
           "familyId": 47,
@@ -3946,18 +3946,18 @@
         ],
         "scenario": {
           "familyId": 48,
-          "boards": 569,
-          "slots": 570,
-          "boardAdoptionPct": 18.06922832645284,
-          "slotSharePct": 1.2070389428879995,
+          "boards": 588,
+          "slots": 589,
+          "boardAdoptionPct": 18.48475322225715,
+          "slotSharePct": 1.2347231830283212,
           "names": [
             "동글여우",
             "실눈여우",
             "실눈미호",
             "실눈매구"
           ],
-          "boardsRank": 27,
-          "slotsRank": 28
+          "boardsRank": 26,
+          "slotsRank": 27
         },
         "raid": {
           "familyId": 48,
@@ -4060,10 +4060,10 @@
         ],
         "scenario": {
           "familyId": 49,
-          "boards": 983,
-          "slots": 983,
-          "boardAdoptionPct": 31.216259129882502,
-          "slotSharePct": 2.0816127734366727,
+          "boards": 1009,
+          "slots": 1009,
+          "boardAdoptionPct": 31.719585036152154,
+          "slotSharePct": 2.115170953608788,
           "names": [
             "용과구리",
             "빅과구리",
@@ -4174,10 +4174,10 @@
         ],
         "scenario": {
           "familyId": 50,
-          "boards": 1210,
-          "slots": 1261,
-          "boardAdoptionPct": 38.42489679263258,
-          "slotSharePct": 2.670308959617136,
+          "boards": 1224,
+          "slots": 1275,
+          "boardAdoptionPct": 38.47846589122917,
+          "slotSharePct": 2.6727878749764167,
           "names": [
             "베이비콘",
             "일렉콘",
@@ -4288,10 +4288,10 @@
         ],
         "scenario": {
           "familyId": 51,
-          "boards": 604,
-          "slots": 604,
-          "boardAdoptionPct": 19.180692283264527,
-          "slotSharePct": 1.2790377570251783,
+          "boards": 608,
+          "slots": 608,
+          "boardAdoptionPct": 19.113486325055014,
+          "slotSharePct": 1.2745529631260089,
           "names": [
             "본투피시",
             "파이렛피시",
@@ -4402,10 +4402,10 @@
         ],
         "scenario": {
           "familyId": 52,
-          "boards": 19,
-          "slots": 19,
-          "boardAdoptionPct": 0.6033661479834869,
-          "slotSharePct": 0.04023463142959998,
+          "boards": 20,
+          "slots": 20,
+          "boardAdoptionPct": 0.6287331027978623,
+          "slotSharePct": 0.04192608431335555,
           "names": [
             "마네키",
             "덴네코",
@@ -4413,7 +4413,7 @@
             "라이진냥"
           ],
           "boardsRank": 60,
-          "slotsRank": 61
+          "slotsRank": 60
         },
         "raid": {
           "familyId": 52,
@@ -4528,10 +4528,10 @@
         ],
         "scenario": {
           "familyId": 53,
-          "boards": 1014,
-          "slots": 1015,
-          "boardAdoptionPct": 32.20069863448714,
-          "slotSharePct": 2.1493763632128413,
+          "boards": 1021,
+          "slots": 1022,
+          "boardAdoptionPct": 32.09682489783087,
+          "slotSharePct": 2.1424229084124686,
           "names": [
             "썬디",
             "썬디리르",
@@ -4642,10 +4642,10 @@
         ],
         "scenario": {
           "familyId": 54,
-          "boards": 938,
-          "slots": 939,
-          "boardAdoptionPct": 29.78723404255319,
-          "slotSharePct": 1.9884378374944414,
+          "boards": 943,
+          "slots": 944,
+          "boardAdoptionPct": 29.64476579691921,
+          "slotSharePct": 1.9789111795903822,
           "names": [
             "꼬집게",
             "콰직게",
@@ -4758,8 +4758,8 @@
           "familyId": 55,
           "boards": 440,
           "slots": 441,
-          "boardAdoptionPct": 13.972689742775485,
-          "slotSharePct": 0.9338669716028206,
+          "boardAdoptionPct": 13.83212826155297,
+          "slotSharePct": 0.9244701591094899,
           "names": [
             "이하라이",
             "히네코",
@@ -4855,15 +4855,15 @@
         ],
         "scenario": {
           "familyId": 56,
-          "boards": 104,
-          "slots": 104,
-          "boardAdoptionPct": 3.302635757383296,
-          "slotSharePct": 0.22023166677254727,
+          "boards": 109,
+          "slots": 109,
+          "boardAdoptionPct": 3.42659541024835,
+          "slotSharePct": 0.22849715950778776,
           "names": [
             "귤피바라",
             "어부바라"
           ],
-          "boardsRank": 45,
+          "boardsRank": 44,
           "slotsRank": 46
         },
         "raid": {
@@ -4928,10 +4928,10 @@
         ],
         "scenario": {
           "familyId": 57,
-          "boards": 475,
-          "slots": 475,
-          "boardAdoptionPct": 15.084153699587171,
-          "slotSharePct": 1.0058657857399995,
+          "boards": 478,
+          "slots": 478,
+          "boardAdoptionPct": 15.02672115686891,
+          "slotSharePct": 1.0020334150891979,
           "names": [
             "판꼬물",
             "판동이",
@@ -5044,15 +5044,15 @@
           "familyId": 58,
           "boards": 174,
           "slots": 176,
-          "boardAdoptionPct": 5.525563671006669,
-          "slotSharePct": 0.3726997437689262,
+          "boardAdoptionPct": 5.469977994341402,
+          "slotSharePct": 0.3689495419575289,
           "names": [
             "어두미",
             "섀도플",
             "다크플",
             "팬텀블룸"
           ],
-          "boardsRank": 40,
+          "boardsRank": 42,
           "slotsRank": 41
         },
         "raid": {
@@ -5156,10 +5156,10 @@
         ],
         "scenario": {
           "familyId": 59,
-          "boards": 211,
-          "slots": 211,
-          "boardAdoptionPct": 6.70053985392188,
-          "slotSharePct": 0.44681617008661034,
+          "boards": 216,
+          "slots": 216,
+          "boardAdoptionPct": 6.790317510216913,
+          "slotSharePct": 0.45280171058423996,
           "names": [
             "부릅펭",
             "버럭펭",
@@ -5270,10 +5270,10 @@
         ],
         "scenario": {
           "familyId": 60,
-          "boards": 1753,
-          "slots": 1759,
-          "boardAdoptionPct": 55.6684661797396,
-          "slotSharePct": 3.7248798255087565,
+          "boards": 1757,
+          "slots": 1763,
+          "boardAdoptionPct": 55.234203080792206,
+          "slotSharePct": 3.695784332222292,
           "names": [
             "해바라미",
             "선프리티",
@@ -5373,8 +5373,8 @@
           "familyId": 62,
           "boards": 1,
           "slots": 1,
-          "boardAdoptionPct": 0.031756113051762465,
-          "slotSharePct": 0.0021176121805052623,
+          "boardAdoptionPct": 0.03143665513989312,
+          "slotSharePct": 0.0020963042156677777,
           "names": [
             "졸레리",
             "졸레리나",
@@ -5472,17 +5472,17 @@
         ],
         "scenario": {
           "familyId": 63,
-          "boards": 188,
-          "slots": 190,
-          "boardAdoptionPct": 5.970149253731344,
-          "slotSharePct": 0.4023463142959998,
+          "boards": 202,
+          "slots": 204,
+          "boardAdoptionPct": 6.3502043382584095,
+          "slotSharePct": 0.4276460599962267,
           "names": [
             "권랑이",
             "호랑사부",
             "호랑대사",
             "호랑권존"
           ],
-          "boardsRank": 37,
+          "boardsRank": 36,
           "slotsRank": 37
         },
         "raid": {
@@ -5586,10 +5586,10 @@
         ],
         "scenario": {
           "familyId": 64,
-          "boards": 802,
-          "slots": 807,
-          "boardAdoptionPct": 25.468402667513498,
-          "slotSharePct": 1.7089130296677466,
+          "boards": 823,
+          "slots": 828,
+          "boardAdoptionPct": 25.872367180132034,
+          "slotSharePct": 1.73573989057292,
           "names": [
             "돌북이",
             "큰돌북이",
@@ -5698,16 +5698,16 @@
         ],
         "scenario": {
           "familyId": 65,
-          "boards": 167,
-          "slots": 189,
-          "boardAdoptionPct": 5.303270879644332,
-          "slotSharePct": 0.40022870211549455,
+          "boards": 183,
+          "slots": 205,
+          "boardAdoptionPct": 5.75290789060044,
+          "slotSharePct": 0.42974236421189443,
           "names": [
             "졸음도치",
             "쿨쿨도치"
           ],
-          "boardsRank": 42,
-          "slotsRank": 38
+          "boardsRank": 40,
+          "slotsRank": 36
         },
         "raid": {
           "familyId": 65,
@@ -5784,10 +5784,10 @@
         ],
         "scenario": {
           "familyId": 66,
-          "boards": 1001,
-          "slots": 1008,
-          "boardAdoptionPct": 31.787869164814225,
-          "slotSharePct": 2.1345530779493043,
+          "boards": 1013,
+          "slots": 1020,
+          "boardAdoptionPct": 31.845331656711725,
+          "slotSharePct": 2.1382302999811333,
           "names": [
             "스톤자드",
             "록자드",
@@ -5898,10 +5898,10 @@
         ],
         "scenario": {
           "familyId": 67,
-          "boards": 85,
-          "slots": 85,
-          "boardAdoptionPct": 2.6992696093998094,
-          "slotSharePct": 0.17999703534294728,
+          "boards": 91,
+          "slots": 91,
+          "boardAdoptionPct": 2.8607356177302736,
+          "slotSharePct": 0.19076368362576776,
           "names": [
             "글리트넬",
             "젬스토넬",
@@ -6014,8 +6014,8 @@
           "familyId": 68,
           "boards": 4,
           "slots": 4,
-          "boardAdoptionPct": 0.12702445220704986,
-          "slotSharePct": 0.008470448722021049,
+          "boardAdoptionPct": 0.12574662055957248,
+          "slotSharePct": 0.00838521686267111,
           "names": [
             "뚜로몬",
             "불도저몬",
@@ -6124,10 +6124,10 @@
         ],
         "scenario": {
           "familyId": 69,
-          "boards": 97,
-          "slots": 98,
-          "boardAdoptionPct": 3.080342966020959,
-          "slotSharePct": 0.20752599368951571,
+          "boards": 105,
+          "slots": 106,
+          "boardAdoptionPct": 3.3008487896887773,
+          "slotSharePct": 0.22220824686078444,
           "names": [
             "머드피그",
             "로큰피그"
@@ -6186,8 +6186,8 @@
           "familyId": 70,
           "boards": 29,
           "slots": 29,
-          "boardAdoptionPct": 0.9209272785011114,
-          "slotSharePct": 0.06141075323465261,
+          "boardAdoptionPct": 0.9116629990569003,
+          "slotSharePct": 0.06079282225436555,
           "names": [
             "뿅더지",
             "정찰더지",
@@ -6285,10 +6285,10 @@
         ],
         "scenario": {
           "familyId": 71,
-          "boards": 1134,
-          "slots": 1134,
-          "boardAdoptionPct": 36.011432200698636,
-          "slotSharePct": 2.4013722126929675,
+          "boards": 1137,
+          "slots": 1137,
+          "boardAdoptionPct": 35.743476894058475,
+          "slotSharePct": 2.383497893214263,
           "names": [
             "동자뱀",
             "반야콘다",
@@ -6399,10 +6399,10 @@
         ],
         "scenario": {
           "familyId": 72,
-          "boards": 929,
-          "slots": 935,
-          "boardAdoptionPct": 29.50142902508733,
-          "slotSharePct": 1.9799673887724203,
+          "boards": 933,
+          "slots": 939,
+          "boardAdoptionPct": 29.330399245520276,
+          "slotSharePct": 1.9684296585120433,
           "names": [
             "동구리",
             "덩구리",
@@ -6513,10 +6513,10 @@
         ],
         "scenario": {
           "familyId": 73,
-          "boards": 1568,
-          "slots": 1573,
-          "boardAdoptionPct": 49.79358526516354,
-          "slotSharePct": 3.3310039599347774,
+          "boards": 1577,
+          "slots": 1582,
+          "boardAdoptionPct": 49.57560515561144,
+          "slotSharePct": 3.316353269186424,
           "names": [
             "분신몽",
             "몽둥몽",
@@ -6629,15 +6629,15 @@
           "familyId": 74,
           "boards": 19,
           "slots": 20,
-          "boardAdoptionPct": 0.6033661479834869,
-          "slotSharePct": 0.04235224361010525,
+          "boardAdoptionPct": 0.5972964476579692,
+          "slotSharePct": 0.04192608431335555,
           "names": [
             "무서웡",
             "드루왕",
             "캥권왕",
             "캥전더리"
           ],
-          "boardsRank": 60,
+          "boardsRank": 61,
           "slotsRank": 60
         },
         "raid": {
@@ -6730,16 +6730,16 @@
           "familyId": 75,
           "boards": 6,
           "slots": 6,
-          "boardAdoptionPct": 0.19053667831057478,
-          "slotSharePct": 0.012705673083031574,
+          "boardAdoptionPct": 0.18861993083935868,
+          "slotSharePct": 0.012577825294006667,
           "names": [
             "히뽀",
             "히퐁",
             "하아망",
             "하만드라"
           ],
-          "boardsRank": 66,
-          "slotsRank": 66
+          "boardsRank": 67,
+          "slotsRank": 67
         },
         "raid": {
           "familyId": 75,
@@ -6829,10 +6829,10 @@
         ],
         "scenario": {
           "familyId": 76,
-          "boards": 61,
-          "slots": 61,
-          "boardAdoptionPct": 1.9371228961575102,
-          "slotSharePct": 0.129174343010821,
+          "boards": 63,
+          "slots": 63,
+          "boardAdoptionPct": 1.9805092738132664,
+          "slotSharePct": 0.13206716558707,
           "names": [
             "노굴",
             "도둑굴",
@@ -6945,8 +6945,8 @@
           "familyId": 77,
           "boards": 670,
           "slots": 670,
-          "boardAdoptionPct": 21.27659574468085,
-          "slotSharePct": 1.4188001609385257,
+          "boardAdoptionPct": 21.062558943728387,
+          "slotSharePct": 1.404523824497411,
           "names": [
             "돌피",
             "돌러블",
@@ -7059,8 +7059,8 @@
           "familyId": 78,
           "boards": 14,
           "slots": 14,
-          "boardAdoptionPct": 0.4445855827246745,
-          "slotSharePct": 0.029646570527073673,
+          "boardAdoptionPct": 0.44011317195850364,
+          "slotSharePct": 0.02934825901934889,
           "names": [
             "뒷짐쥐",
             "어부쥐",
@@ -7160,8 +7160,8 @@
           "familyId": 79,
           "boards": 8,
           "slots": 8,
-          "boardAdoptionPct": 0.2540489044140997,
-          "slotSharePct": 0.016940897444042098,
+          "boardAdoptionPct": 0.25149324111914495,
+          "slotSharePct": 0.01677043372534222,
           "names": [
             "미니콩",
             "바나콩",
@@ -7259,10 +7259,10 @@
         ],
         "scenario": {
           "familyId": 80,
-          "boards": 172,
-          "slots": 172,
-          "boardAdoptionPct": 5.462051444903143,
-          "slotSharePct": 0.3642292950469051,
+          "boards": 176,
+          "slots": 176,
+          "boardAdoptionPct": 5.532851304621189,
+          "slotSharePct": 0.3689495419575289,
           "names": [
             "플러버",
             "볼티버",
@@ -7270,7 +7270,7 @@
             "메가볼트비"
           ],
           "boardsRank": 41,
-          "slotsRank": 42
+          "slotsRank": 41
         },
         "raid": {
           "familyId": 80,
@@ -7362,8 +7362,8 @@
           "familyId": 81,
           "boards": 8,
           "slots": 8,
-          "boardAdoptionPct": 0.2540489044140997,
-          "slotSharePct": 0.016940897444042098,
+          "boardAdoptionPct": 0.25149324111914495,
+          "slotSharePct": 0.01677043372534222,
           "names": [
             "꼬꼬닭",
             "푸다닭",
@@ -7448,10 +7448,10 @@
         ],
         "scenario": {
           "familyId": 82,
-          "boards": 6,
-          "slots": 6,
-          "boardAdoptionPct": 0.19053667831057478,
-          "slotSharePct": 0.012705673083031574,
+          "boards": 7,
+          "slots": 7,
+          "boardAdoptionPct": 0.22005658597925182,
+          "slotSharePct": 0.014674129509674444,
           "names": [
             "몽당멍",
             "훈트펜",
@@ -7510,9 +7510,9 @@
       "No custom combined tier, score, weight, cutoff or inferred content count. Legacy tiers.json usage is not an input."
     ],
     "inputSha256": {
-      "scenario": "fcd0f95aae3bf84bd342e579bbeffc2db16b9e26092c75bac399db69ac28a59e",
+      "scenario": "9ca2d0b7495606d8ded21d7e351d2c4ea5ceb1e2888eef3390b2396a477ad6c1",
       "raid": "0ca468094ca930160887b1e76d40e8db1f8bd1e8562de38a4ee289fdac221f16",
-      "tiers": "8509ecf0abe05dadc0ad4b7df7ca772e89f8885d3ddd9637b91c9036771a3aa7"
+      "tiers": "5d3373bcfae5d7823167dc7adaf1c0bea8f3481eb1c1ef4cf4ca1943beefcf4b"
     }
   }
 }

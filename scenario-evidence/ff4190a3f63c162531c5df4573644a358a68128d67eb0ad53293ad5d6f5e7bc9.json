@@ -1,0 +1,64 @@
+{
+  "schema": "scenario_observed_ledger_v1",
+  "baseFingerprint": "72940c001163a1876797a97b91a724968d60285c34c8622bb2b740581c0b6706",
+  "newRecords": {
+    "1b43ca9bf896fc6496c7392d1bc4da27b3380e7a4cc0812b57dc05f2bd4db347": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "4238412d8ef358e7b5cdfaeec224f59bc7f5a94056aa32ae249c736b362be911"
+    },
+    "3d44280abe662af60bb9d9888846f2af72b1d5205871dd1f3d0a4ce8e5c09582": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "e9b3d06ca9b84af87709608aa8b51e60bcb7119dd1f357bab775061400005988"
+    },
+    "409a4cd3e935bd17470b02f7af4c8a02663e4474519adc12f631e523193ccf5c": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "f79ed35af6e4832385c5563975cb01d7bc50297479c52ee5794238c14ac846c7"
+    },
+    "72cdde045333037213ebb51d83d44f24ad127af3b31d085e1debd828e7fcd3e7": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "8e869e4cae34e0cb672cc079cff1375780e4fb6c01adb78a36c723432a4781e7"
+    },
+    "7463028d095643745aff730f4789366939cdbcd1b472879c0cc74499d747ce27": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "36a829415fb434bde906434edf45720b092438c01bc817417fe1edbe3f01730f"
+    },
+    "e7a51b7f70f28cbb2b4669d64a9991a5d1a9fe766f28e5fe78f51507ace15852": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "52a52d13ef6d96669d789ce9358762046dbaafc6bf11accfe7e79f636ce18d9b"
+    },
+    "fe28eb8263d93c21d3d68a2c3e0484464be2571e9010975bebace8c85c9f754e": {
+      "labels": null,
+      "status": "board_review_required",
+      "reasons": [
+        "board_review_required"
+      ],
+      "recordSha256": "f30a61acf056d834dd040ed156b1235289da0373cb90bc0cc245fe5164d7f908"
+    }
+  },
+  "developmentOnly": true,
+  "publishUsage": false
+}
