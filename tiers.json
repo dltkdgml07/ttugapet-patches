@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T23:55:56.460507+00:00",
+  "checkedAt": "2026-12-17T05:37:32.627444+00:00",
   "sources": {
     "total": "ok",
     "newbie": "ok",
@@ -387,7 +387,7 @@
               "name": "셸라리아",
               "stage": 4,
               "url": "https://ttugaguide.kr/index.php/dex/83",
-              "image": "https://ttugaguide.kr/index.php/uploads/2026/12/3b7bda1fb95c7982.png?w=96"
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/12/3b7bda1fb95c7982.webp?w=96"
             }
           ]
         },
@@ -1417,7 +1417,7 @@
               "name": "셀리",
               "stage": null,
               "url": "https://ttugaguide.kr/index.php/dex/83",
-              "image": "https://ttugaguide.kr/index.php/uploads/2026/12/83bce7e837fe52cf.png?w=96"
+              "image": "https://ttugaguide.kr/index.php/uploads/2026/12/83bce7e837fe52cf.webp?w=96"
             }
           ]
         }
