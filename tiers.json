@@ -90,7 +90,7 @@
               },
               "from": "비추",
               "to": "S",
-              "kind": "changed"
+              "kind": "up"
             },
             {
               "item": {
@@ -178,7 +178,7 @@
               },
               "from": "비추",
               "to": "B",
-              "kind": "changed"
+              "kind": "up"
             },
             {
               "item": {
@@ -189,7 +189,7 @@
               },
               "from": "서폿 A",
               "to": "서폿 S+",
-              "kind": "changed"
+              "kind": "up"
             },
             {
               "item": {
@@ -200,7 +200,7 @@
               },
               "from": "서폿 B",
               "to": "서폿 A",
-              "kind": "changed"
+              "kind": "up"
             },
             {
               "item": {
@@ -211,7 +211,7 @@
               },
               "from": "서폿 B",
               "to": "서폿 A",
-              "kind": "changed"
+              "kind": "up"
             },
             {
               "item": {
@@ -222,7 +222,7 @@
               },
               "from": "서폿 A",
               "to": "서폿 B",
-              "kind": "changed"
+              "kind": "down"
             },
             {
               "item": {
@@ -233,7 +233,7 @@
               },
               "from": "서폿 비추",
               "to": "서폿 B",
-              "kind": "changed"
+              "kind": "up"
             },
             {
               "item": {
@@ -244,7 +244,7 @@
               },
               "from": "서폿 A",
               "to": "서폿 비추",
-              "kind": "changed"
+              "kind": "down"
             },
             {
               "item": {
@@ -255,7 +255,7 @@
               },
               "from": "서폿 B",
               "to": "서폿 비추",
-              "kind": "changed"
+              "kind": "down"
             }
           ]
         }
@@ -263,7 +263,7 @@
     }
   ],
   "schema": 1,
-  "checkedAt": "2026-12-19T04:56:27.136874+00:00",
+  "checkedAt": "2026-12-19T05:17:20.594041+00:00",
   "sources": {
     "total": "ok",
     "newbie": "ok",
