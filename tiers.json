@@ -1,6 +1,269 @@
 {
+  "history": [
+    {
+      "detectedAt": null,
+      "boards": [
+        {
+          "key": "total",
+          "fromRev": "90b5e62b66c086b00da4271c",
+          "toRev": "672c0f509e57e97d3d37c511",
+          "modified": "12.19",
+          "patch": "11.18",
+          "rows": [
+            {
+              "item": {
+                "name": "오로라반디",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/27",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp?w=96"
+              },
+              "from": "C",
+              "to": "B",
+              "kind": "up"
+            }
+          ]
+        },
+        {
+          "key": "newbie",
+          "fromRev": "180a633e9e63cf6e33ca3c51",
+          "toRev": "3b6235f7a4f09830b78d907b",
+          "modified": "12.19",
+          "patch": "11.18",
+          "rows": [
+            {
+              "item": {
+                "name": "뿅더지",
+                "stage": null,
+                "url": "https://ttugaguide.kr/index.php/dex/70",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/fe1b27bc1a0865a8.webp?w=96"
+              },
+              "from": "C",
+              "to": "B",
+              "kind": "up"
+            },
+            {
+              "item": {
+                "name": "점반디",
+                "stage": null,
+                "url": "https://ttugaguide.kr/index.php/dex/27",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/602ff1688c8b24d7.webp?w=96"
+              },
+              "from": "C",
+              "to": "B",
+              "kind": "up"
+            }
+          ]
+        },
+        {
+          "key": "gold",
+          "fromRev": "ed91dbf23fe9fafd01a2c560",
+          "toRev": "8ad066b631e8a2d5c42cbf03",
+          "modified": "12.19",
+          "patch": "11.18",
+          "rows": [
+            {
+              "item": {
+                "name": "회오리훈트",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/82",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/11/0e038ffcbc19eda3.webp?w=96"
+              },
+              "from": "S",
+              "to": "A",
+              "kind": "down"
+            }
+          ]
+        },
+        {
+          "key": "jjom",
+          "fromRev": "0585bf2b6f53db8f0da14fa3",
+          "toRev": "48b5da4b7b9b31a231659c0e",
+          "modified": "12.19",
+          "patch": "11.18",
+          "rows": [
+            {
+              "item": {
+                "name": "롱테일톱스",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/36",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/c1a86e44773c4ccf.webp?w=96"
+              },
+              "from": "비추",
+              "to": "S",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "팬텀블룸",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/58",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/feca6d920363b34f.webp?w=96"
+              },
+              "from": "A",
+              "to": "S",
+              "kind": "up"
+            },
+            {
+              "item": {
+                "name": "실눈매구",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/48",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0d8a663bceb6bd1c.webp?w=96"
+              },
+              "from": "S",
+              "to": "A",
+              "kind": "down"
+            },
+            {
+              "item": {
+                "name": "호랑권존",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/63",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/528d3db4ba383009.webp?w=96"
+              },
+              "from": "B",
+              "to": "A",
+              "kind": "up"
+            },
+            {
+              "item": {
+                "name": "대사제구리",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/72",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6d177ec842f9cc0.webp?w=96"
+              },
+              "from": "B",
+              "to": "A",
+              "kind": "up"
+            },
+            {
+              "item": {
+                "name": "왕돌북이",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/64",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/5af966e607c941c4.webp?w=96"
+              },
+              "from": "S",
+              "to": "A",
+              "kind": "down"
+            },
+            {
+              "item": {
+                "name": "캥전더리",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/74",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a5e858b350a83864.webp?w=96"
+              },
+              "from": "S",
+              "to": "A",
+              "kind": "down"
+            },
+            {
+              "item": {
+                "name": "일렉 알파",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/39",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/b6b71f64aae18512.webp?w=96"
+              },
+              "from": "S",
+              "to": "A",
+              "kind": "down"
+            },
+            {
+              "item": {
+                "name": "썬드리우스",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/53",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/61bf80e93dc3566a.webp?w=96"
+              },
+              "from": "비추",
+              "to": "B",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "오로라반디",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/27",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/f7918f6ac1068aec.webp?w=96"
+              },
+              "from": "서폿 A",
+              "to": "서폿 S+",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "스테이키돈",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/18",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/0957af1f04fd9e26.webp?w=96"
+              },
+              "from": "서폿 B",
+              "to": "서폿 A",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "엠퍼러플",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/34",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/abf9d47934a96d5a.webp?w=96"
+              },
+              "from": "서폿 B",
+              "to": "서폿 A",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "메가볼트비",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/80",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/11/d5c054a7e934e739.webp?w=96"
+              },
+              "from": "서폿 A",
+              "to": "서폿 B",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "일렉디바칸",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/46",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/46c2980e2bb45a26.webp?w=96"
+              },
+              "from": "서폿 비추",
+              "to": "서폿 B",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "와다다닭",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/81",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/11/ac6f3f8bd3d8e529.webp?w=96"
+              },
+              "from": "서폿 A",
+              "to": "서폿 비추",
+              "kind": "changed"
+            },
+            {
+              "item": {
+                "name": "루팡굴",
+                "stage": 4,
+                "url": "https://ttugaguide.kr/index.php/dex/76",
+                "image": "https://ttugaguide.kr/index.php/uploads/2026/09/a87f0eb1dd2dad39.webp?w=96"
+              },
+              "from": "서폿 B",
+              "to": "서폿 비추",
+              "kind": "changed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "schema": 1,
-  "checkedAt": "2026-12-19T01:08:10.506077+00:00",
+  "checkedAt": "2026-12-19T04:56:27.136874+00:00",
   "sources": {
     "total": "ok",
     "newbie": "ok",
