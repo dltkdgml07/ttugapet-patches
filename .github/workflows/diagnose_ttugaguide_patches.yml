@@ -29,7 +29,7 @@ jobs:
           agent = 'TTUGAPET-Patch-Diagnostic'
           session = requests.Session()
           session.headers.update({'User-Agent': agent + '/1.0 (public pages; manual diagnostic)', 'Accept': 'text/html, text/plain'})
-          report = {'pages': [], 'errors': [], 'version': 2}
+          report = {'pages': [], 'errors': [], 'version': 3}
           denied = []
           def can_fetch(url):
               p = urlsplit(url)
@@ -69,7 +69,8 @@ jobs:
               candidates = {}
               visited = set()
               queue = [board]
-              while queue and len(visited) < 3:
+              while queue:
+                  if len(visited) >= 12: raise ValueError('Page limit exceeded; incomplete discovery')
                   url = queue.pop(0)
                   if url in visited: continue
                   if not can_fetch(url):
@@ -83,6 +84,7 @@ jobs:
                       p = urlsplit(u)
                       if p.scheme != 'https' or p.netloc != 'ttugaguide.kr': continue
                       if p.path == '/index.php/guide' and re.fullmatch(r'page=[1-9]\d*', p.query):
+                          if p.query == 'page=1': u = board
                           if u not in visited and u not in queue and can_fetch(u): queue.append(u)
                       m = re.fullmatch(r'/index\.php/guide/(\d+)/?', p.path)
                       if not m: continue
@@ -93,19 +95,14 @@ jobs:
               if not candidates: raise ValueError('No article links found on allowed guide pages')
               updates = [fid for fid, row in candidates.items() if any('업데이트' in a['category'] for a in row['appearances'])]
               report['updateCategoryIds'] = updates
-              # Article links were observed in the supplied diagnostic or allowed list.
-              ids = list(dict.fromkeys(['3859','3429','4167', *updates[:2]]))
-              for fid in ids:
-                  u = base+'/index.php/guide/'+fid
-                  if not can_fetch(u):
-                      report['errors'].append('robots.txt disallows '+u)
-                      continue
-                  time.sleep(1)
-                  try:
-                      get(u, 'article_'+fid+'.html')
-                  except Exception as exc:
-                      report['errors'].append(str(exc))
-              if report['errors']: raise ValueError('One or more article samples failed')
+              report['visitedPages'] = sorted(visited)
+              report['latestSampleDiscovered'] = '4167' in updates
+              print('Complete allowed pagination:', sorted(visited), flush=True)
+              print('Known recent update discovered:', report['latestSampleDiscovered'], flush=True)
+              # The prior diagnostic already validated article extraction.
+              # This run tests discovery only, including the known recent article.
+              if not report['latestSampleDiscovered']:
+                  raise ValueError('Known recent update 4167 not found in allowed pagination')
           except Exception as exc:
               report['errors'].append(str(exc))
               raise
