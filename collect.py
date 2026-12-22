@@ -90,16 +90,16 @@ DROP_TAGS = set('script style noscript template form input button select textare
 RICH_STYLES = set('color background-color font-weight font-style font-size font-family text-decoration text-decoration-line text-align vertical-align line-height white-space'.split())
 
 
-def safe_url(value, media=False):
+def safe_url(value, media=False, *, base_url=ROOT + "/", media_domains=("pstatic.net", "naver.com", "naver.net", "naver.jp", "navercloud.com")):
     from urllib.parse import urljoin, urlsplit
     if not isinstance(value, str) or not value.strip() or len(value) > 4096:
         return ''
     try:
-        u = urlsplit(urljoin(ROOT + '/', value.strip()))
+        u = urlsplit(urljoin(base_url, value.strip()))
         host = (u.hostname or '').lower()
         if u.scheme != 'https' or not host or u.username or u.password or u.port not in (None, 443):
             return ''
-        if media and not any(host == d or host.endswith('.' + d) for d in ('pstatic.net', 'naver.com', 'naver.net', 'naver.jp', 'navercloud.com')):
+        if media and not any(host == d or host.endswith('.' + d) for d in media_domains):
             return ''
         return u.geturl()
     except ValueError:
@@ -116,15 +116,20 @@ def style_attrs(value):
     return out
 
 
-def rich_document(contents):
+def rich_document(contents, *, base_url=None, media_domains=None):
     from bs4 import NavigableString, Tag, Comment
+    def doc_url(value, media=False):
+        options = {}
+        if base_url is not None: options["base_url"] = base_url
+        if media_domains is not None: options["media_domains"] = media_domains
+        return safe_url(value, media, **options)
     def node(tag, attrs=None, children=None):
         return [tag, attrs or {}, children or []]
     def link(url, title='영상 / 첨부 콘텐츠 보기'):
         return [node('a', {'href': url}, [title])] if url else []
     def media_url(values):
         for v in values:
-            u = safe_url(v, True)
+            u = doc_url(v, True)
             if u:
                 return u
         return ''
@@ -155,11 +160,11 @@ def rich_document(contents):
                 src = media_url(urls)
                 if src and re.search(r'\.(?:mp4|webm|ogg)(?:[?#]|$)', src, re.I):
                     return [node('video', {'src': src})]
-            return next((link(u) for v in urls if (u := safe_url(v))), [])
+            return next((link(u) for v in urls if (u := doc_url(v))), [])
         if name == 'source': return []
         kids = [v for c in x.children for v in walk_html(c)]
         if name == 'a':
-            href = safe_url(x.get('href'))
+            href = doc_url(x.get('href'))
             if href: attrs['href'] = href
             else: name = 'span'
         if name in ('td','th'):
@@ -198,7 +203,7 @@ def rich_document(contents):
             if src: return [img(src,x.get('alt',''),css)]
         if typ in ('video','oembed','iframe','oglink'):
             for k in ('src','url','videoUrl','link'):
-                u = safe_url(x.get(k))
+                u = doc_url(x.get(k))
                 if u: return link(u)
         kids = [v for k,c in x.items() if k not in ('style','layout','meta','metadata','link','thumbnail') and isinstance(c,(dict,list)) for v in walk_editor(c)]
         tag = {'paragraph':'p','table':'table','tablerow':'tr','tablecell':'td','text':'div','imagegroup':'figure','quotation':'blockquote','list':'ul','listitem':'li'}.get(typ)
@@ -379,7 +384,8 @@ def parse_guide_article(raw, fid, required=True):
     dates = [m[1] for m in dates if m]
     if not title or len(dates) != 1: raise ValueError('Guide title/date missing or ambiguous: ' + fid)
     stamp = dt.datetime.strptime(dates[0], '%Y.%m.%d').replace(tzinfo=KST).isoformat()
-    # Only publish a short table-of-contents extract and original link; do not mirror user articles or images.
+    # Preserve the source article body in the same sanitized document format as Naver.
+    # Only run full-content republication when the relevant permissions are in place.
     for x in article(['script','style']): x.decompose()
     if not article.get_text(' ', strip=True) and not article.find('img'): raise ValueError('Empty guide article: ' + fid)
     toc = soup.select_one('article.pv-body > nav.cv-toc')
@@ -394,8 +400,21 @@ def parse_guide_article(raw, fid, required=True):
     summary = '주요 항목 일부 · 전체 내용은 원문 참고\n'+'\n'.join('• '+x for x in headings) if headings else '자세한 내용은 뚜까이드 원문에서 확인할 수 있습니다.'
     # Revision includes the actual body and media references, not views/comments or author badges.
     rev = hashlib.sha256(json.dumps([title, str(article)], ensure_ascii=False).encode()).hexdigest()[:24]
-    return dict(id='guide:'+fid, kind='guide', title=title[:240], url=GUIDE_BOARD+'/'+fid,
-                date=stamp[:10], publishedAt=stamp, summary=summary, body=summary, rich=[], rev=rev)
+    url = GUIDE_BOARD+'/'+fid
+    raw_body = str(article)
+    text = body_text(raw_body)
+    rich = rich_document(raw_body, base_url=url, media_domains=('ttugaguide.kr',))
+    stats = rich_stats(rich)
+    if not rich or (not text and not stats['images'] and not stats['videos']):
+        raise ValueError('Guide full body extraction failed: ' + fid)
+    # The front-end caps rendered trees; reject oversized articles instead of silently truncating.
+    def tree_size(nodes, depth=0):
+        if depth > 60: raise ValueError('Guide body exceeds display depth: ' + fid)
+        return sum(1 + (tree_size(n[2], depth+1) if isinstance(n, list) and n[2] else 0) for n in nodes)
+    if tree_size(rich) > 40000: raise ValueError('Guide body exceeds display capacity: ' + fid)
+    print('guide rich', fid, stats, flush=True)
+    return dict(id='guide:'+fid, kind='guide', title=title[:240], url=url,
+                date=stamp[:10], publishedAt=stamp, summary=summary, body=text, rich=rich, richStats=stats, rev=rev)
 
 
 def collect_guide(session):
