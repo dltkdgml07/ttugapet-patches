@@ -13,6 +13,7 @@ from bs4 import BeautifulSoup
 
 ROOT = 'https://game.naver.com/lounge/ttukkapet'
 BOARD = ROOT + '/board/2'
+NAVER_BOARDS = {2: '업데이트', 1: '공지사항', 18: '개발자 노트', 9: '타타 도감'}
 API = 'https://comm-api.game.naver.com/nng_main/v1/community/lounge/ttukkapet/feed'
 FILE = Path(__file__).with_name('patches.json')
 KST = ZoneInfo('Asia/Seoul')
@@ -42,11 +43,11 @@ def created_at(value):
     return dt.datetime.strptime(s, '%Y%m%d%H%M%S').replace(tzinfo=KST).isoformat()
 
 
-def check_board(row, feed):
+def check_board(row, feed, board_id_expected=2):
     for obj in (row, feed):
         board = obj.get('board')
         board_id = board.get('boardId') if isinstance(board, dict) else obj.get('boardId')
-        if board_id is not None and str(board_id) != '2':
+        if board_id is not None and str(board_id) != str(board_id_expected):
             return False
     return True
 
@@ -253,46 +254,58 @@ def patch_summary(text):
     return '주요 항목 일부 · 전체 내용은 원문 참고\n' + '\n'.join('• ' + x for x in picked)
 
 
-def collect(session):
-    data = request_content(session, API, {'boardId': 2, 'buffFilteringYN': 'N', 'limit': 25, 'offset': 0, 'order': 'NEW'})
+def collect_board(session, board_id):
+    if board_id not in NAVER_BOARDS: raise ValueError('Unsupported Naver board')
+    session.headers['Referer'] = ROOT + '/board/' + str(board_id)
+    data = request_content(session, API, {'boardId': board_id, 'buffFilteringYN': 'N', 'limit': 25, 'offset': 0, 'order': 'NEW'})
     rows = data.get('feeds')
     if not isinstance(rows, list) or not rows:
-        raise ValueError('No feeds returned for update board 2; refusing to publish an empty feed')
+        raise ValueError(f'No feeds returned for Naver board {board_id}; refusing to publish an empty feed')
     candidates = {}
     for row in rows:
         if not isinstance(row, dict) or not isinstance(row.get('feed'), dict):
             raise ValueError('Unexpected list entry structure')
         feed = row['feed']
-        if not check_board(row, feed): continue
+        if not check_board(row, feed, board_id): continue
         fid = str(feed.get('feedId', ''))
         if not fid.isdigit(): raise ValueError('Invalid feedId')
         stamp = created_at(feed.get('createdDate'))
         candidates[fid] = (stamp, feed)
-    if not candidates: raise ValueError('No valid posts in update board 2')
+    if not candidates: raise ValueError(f'No valid posts in Naver board {board_id}')
     out = []
     # Sort by actual creation time, not sticky-post position or first collection time.
     for fid, (stamp, feed) in sorted(candidates.items(), key=lambda v: (v[1][0], int(v[0])), reverse=True)[:12]:
         time.sleep(0.5)
         content = request_content(session, API + '/' + fid)
         detail = content.get('feed')
-        if not isinstance(detail, dict) or str(detail.get('feedId', fid)) != fid or not check_board(content, detail):
+        if not isinstance(detail, dict) or str(detail.get('feedId', fid)) != fid or not check_board(content, detail, board_id):
             raise ValueError('Unexpected detail structure for ' + fid)
         title = ' '.join(html.unescape(str(detail.get('title') or feed.get('title') or '')).split())
         if not title: raise ValueError('Title missing: ' + fid)
         raw = detail.get('contents')
         text = body_text(raw)
-        if not text.strip():
-            raise ValueError('Article text missing after extraction: ' + fid)
         summary = patch_summary(text)
         rich = rich_document(raw)
         stats = rich_stats(rich)
+        if not text.strip() and not stats['images'] and not stats['videos']:
+            raise ValueError('Article body missing after extraction: ' + fid)
         print("rich", fid, stats, flush=True)
         rev = hashlib.sha256(json.dumps([title, raw], ensure_ascii=False).encode()).hexdigest()[:24]
-        out.append(dict(id='naver:' + fid, kind='official', title=title[:240], url=ROOT + '/board/detail/' + fid,
+        out.append(dict(id='naver:' + fid, kind='official', boardId=board_id, title=title[:240], url=ROOT + '/board/detail/' + fid,
                         date=stamp[:10], publishedAt=stamp, summary=summary, body=text, rich=rich, richStats=stats, rev=rev))
-        print('official', fid, stamp, title[:100], flush=True)
+        print('official', board_id, fid, stamp, title[:100], flush=True)
     return out
 
+
+def collect(session):
+    out = {}
+    for board_id in NAVER_BOARDS:
+        items = collect_board(session, board_id)
+        for item in items:
+            if item['id'] in out and out[item['id']]['boardId'] != board_id:
+                raise ValueError('Ambiguous Naver board for ' + item['id'])
+            out[item['id']] = item
+    return list(out.values())
 
 
 GUIDE_ROOT = 'https://ttugaguide.kr'
