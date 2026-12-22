@@ -451,12 +451,17 @@ def merge(old, new):
         x['firstSeen'] = byid.get(x['id'], {}).get('firstSeen') or now()
         byid[x['id']] = x
     ordered = sorted(byid.values(), key=lambda x: (x['publishedAt'], int(x['id'].split(':')[1]), x['kind']), reverse=True)
-    counts = dict.fromkeys(prefixes,0)
+    board_ids = {str(board_id) for board_id in NAVER_BOARDS}
+    counts = dict.fromkeys([*board_ids, 'guide'], 0)
     result = []
-    # Retain the former 100-post capacity for Naver and an independent 100 for Guide.
+    # Keep the latest five posts per displayed category. Legacy official posts
+    # without a recognized boardId belong to board 2, as in the existing UI.
     for x in ordered:
-        if counts[x['kind']] < 100:
-            result.append(x); counts[x['kind']] += 1
+        category = 'guide' if x['kind'] == 'guide' else str(x.get('boardId', '2'))
+        if x['kind'] == 'official' and category not in board_ids:
+            category = '2'
+        if counts[category] < 5:
+            result.append(x); counts[category] += 1
     return result
 
 def main():
