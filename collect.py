@@ -1,4 +1,4 @@
-"""Collect only the public update board of the official Ttukkapet lounge."""
+"""Collect the official lounge and public TTUGA GUIDE update articles."""
 import datetime as dt
 import hashlib
 import html
@@ -289,25 +289,158 @@ def collect(session):
     return out
 
 
+
+GUIDE_ROOT = 'https://ttugaguide.kr'
+GUIDE_BOARD = GUIDE_ROOT + '/index.php/guide'
+GUIDE_AGENT = 'TTUGAPET-Patch-Collector/1.0 (public update index)'
+
+
+def guide_rules(robots):
+    # Conservative: respect every Disallow directive, including wildcards.
+    denied = []
+    for line in robots.splitlines():
+        key, sep, value = line.split('#', 1)[0].partition(':')
+        if sep and key.strip().lower() == 'disallow' and value.strip():
+            value = value.strip()
+            end = value.endswith('$')
+            if end: value = value[:-1]
+            denied.append(re.compile('^' + re.escape(value).replace(r'\*', '.*') + ('$' if end else '')))
+    return denied
+
+
+def guide_allowed(url, rules):
+    from urllib.parse import urlsplit
+    u = urlsplit(url)
+    if u.scheme != 'https' or u.netloc != 'ttugaguide.kr' or u.fragment:
+        return False
+    return not any(rule.match(u.path + ('?' + u.query if u.query else '')) for rule in rules)
+
+
+def guide_get(session, url, rules=None):
+    if rules is not None and not guide_allowed(url, rules):
+        raise ValueError('Guide robots.txt disallows ' + url)
+    time.sleep(1)
+    with session.get(url, timeout=25, stream=True, allow_redirects=False) as r:
+        print('guide HTTP', r.status_code, url, flush=True)
+        if r.status_code != 200: raise ValueError('Guide HTTP ' + str(r.status_code) + ': ' + url)
+        expected = 'text/plain' if url.endswith('/robots.txt') else 'text/html'
+        if expected not in r.headers.get('Content-Type', '').lower(): raise ValueError('Unexpected guide content type')
+        data = bytearray()
+        for chunk in r.iter_content(65536):
+            data.extend(chunk)
+            if len(data) > 8 * 1024 * 1024: raise ValueError('Guide response too large')
+    return bytes(data).decode('utf-8-sig', errors='strict')
+
+
+def discover_guide(fetch, rules):
+    from urllib.parse import urljoin, urlsplit
+    queue, visited, found, pinned = [GUIDE_BOARD], set(), set(), set()
+    while queue:
+        url = queue.pop(0)
+        if url in visited: continue
+        if len(visited) >= 30: raise ValueError('Guide pagination safety limit; incomplete discovery')
+        if not guide_allowed(url, rules): raise ValueError('Guide pagination blocked')
+        soup = BeautifulSoup(fetch(url), 'html.parser')
+        visited.add(url)
+        rows = 0
+        for a in soup.find_all('a', href=True):
+            u = urlsplit(urljoin(url, a['href']))
+            if u.scheme != 'https' or u.netloc != 'ttugaguide.kr': continue
+            if u.path == '/index.php/guide' and re.fullmatch(r'page=[1-9]\d*', u.query):
+                page = GUIDE_BOARD if u.query == 'page=1' else GUIDE_BOARD+'?'+u.query
+                if page not in visited and page not in queue:
+                    if not guide_allowed(page, rules): raise ValueError('Guide pagination blocked')
+                    queue.append(page)
+            m = re.fullmatch(r'/index\.php/guide/(\d+)/?', u.path)
+            if not m or u.query: continue
+            rows += 1
+            if any(x.get_text(' ', strip=True) == '업데이트' for x in a.select('.pill')): found.add(m[1])
+            # Pinned cards show only "공지" rather than their actual category.
+            if 'nt-row' in a.get('class', []): pinned.add(m[1])
+        if not rows: raise ValueError('Guide list structure changed: ' + url)
+    if not found: raise ValueError('No guide update articles discovered')
+    print('guide pages:', len(visited), 'update ids:', len(found), 'pinned:', len(pinned), flush=True)
+    return found, pinned
+
+
+def parse_guide_article(raw, fid, required=True):
+    soup = BeautifulSoup(raw, 'html.parser')
+    crumb = soup.select_one('nav.pv-crumb')
+    if not crumb: raise ValueError('Guide category missing: ' + fid)
+    if not any(a.get_text(' ', strip=True) == '업데이트' for a in crumb.select('a')):
+        if required: raise ValueError('Guide category mismatch: ' + fid)
+        return None
+    title = soup.select_one('h1.pv-title')
+    meta = soup.select_one('header.pv-head .cv-meta')
+    article = soup.select_one('article.pv-body > .body')
+    if not title or not meta or not article: raise ValueError('Guide article structure changed: ' + fid)
+    title = ' '.join(title.get_text(' ', strip=True).split())
+    dates = [re.fullmatch(r'·\s*(\d{4}\.\d{2}\.\d{2})', x.get_text(' ', strip=True)) for x in meta.find_all('span', recursive=False)]
+    dates = [m[1] for m in dates if m]
+    if not title or len(dates) != 1: raise ValueError('Guide title/date missing or ambiguous: ' + fid)
+    stamp = dt.datetime.strptime(dates[0], '%Y.%m.%d').replace(tzinfo=KST).isoformat()
+    # Only publish a short table-of-contents extract and original link; do not mirror user articles or images.
+    for x in article(['script','style']): x.decompose()
+    if not article.get_text(' ', strip=True) and not article.find('img'): raise ValueError('Empty guide article: ' + fid)
+    toc = soup.select_one('article.pv-body > nav.cv-toc')
+    headings, budget = [], 18
+    if toc:
+        for a in toc.find_all('a'):
+            line = ' '.join(a.get_text(' ', strip=True).split())
+            words = len(line.split())
+            if line and line not in headings and len(line) <= 75 and words <= budget:
+                headings.append(line); budget -= words
+            if len(headings) >= 3: break
+    summary = '주요 항목 일부 · 전체 내용은 원문 참고\n'+'\n'.join('• '+x for x in headings) if headings else '자세한 내용은 뚜까이드 원문에서 확인할 수 있습니다.'
+    # Revision includes the actual body and media references, not views/comments or author badges.
+    rev = hashlib.sha256(json.dumps([title, str(article)], ensure_ascii=False).encode()).hexdigest()[:24]
+    return dict(id='guide:'+fid, kind='guide', title=title[:240], url=GUIDE_BOARD+'/'+fid,
+                date=stamp[:10], publishedAt=stamp, summary=summary, body=summary, rich=[], rev=rev)
+
+
+def collect_guide(session):
+    robots = guide_get(session, GUIDE_ROOT+'/robots.txt')
+    if not re.search(r'^User-agent\s*:', robots, re.M|re.I): raise ValueError('Invalid guide robots.txt')
+    rules = guide_rules(robots)
+    fetch = lambda url: guide_get(session, url, rules)
+    found, pinned = discover_guide(fetch, rules)
+    out = []
+    for fid in sorted(found | pinned, key=int, reverse=True):
+        item = parse_guide_article(fetch(GUIDE_BOARD+'/'+fid), fid, fid in found)
+        if item: out.append(item)
+    if not out: raise ValueError('No guide updates extracted')
+    return out
+
+
 def merge(old, new):
-    byid = {x['id']: x for x in old if isinstance(x, dict) and x.get('kind') == 'official' and re.fullmatch(r'naver:\d+', str(x.get('id', ''))) and x.get('publishedAt')}
+    prefixes = {'official':'naver', 'guide':'guide'}
+    byid = {x['id']: x for x in old if isinstance(x, dict) and x.get('kind') in prefixes and re.fullmatch(prefixes[x['kind']]+r':\d+', str(x.get('id',''))) and x.get('publishedAt')}
     for x in new:
         x['firstSeen'] = byid.get(x['id'], {}).get('firstSeen') or now()
         byid[x['id']] = x
-    return sorted(byid.values(), key=lambda x: (x['publishedAt'], int(x['id'].split(':')[1])), reverse=True)[:100]
-
+    ordered = sorted(byid.values(), key=lambda x: (x['publishedAt'], int(x['id'].split(':')[1]), x['kind']), reverse=True)
+    counts = dict.fromkeys(prefixes,0)
+    result = []
+    # Retain the former 100-post capacity for Naver and an independent 100 for Guide.
+    for x in ordered:
+        if counts[x['kind']] < 100:
+            result.append(x); counts[x['kind']] += 1
+    return result
 
 def main():
     old = json.loads(FILE.read_text(encoding='utf-8')) if FILE.exists() else {'items': []}
     with requests.Session() as session:
         session.headers.update({'Accept': 'application/json', 'Referer': BOARD})
         new = collect(session)
+    with requests.Session() as session:
+        session.headers.update({'Accept': 'text/html, text/plain', 'User-Agent': GUIDE_AGENT})
+        guide = collect_guide(session)
     # Any request/validation failure raises before the old feed can be overwritten.
-    result = dict(schema=1, checkedAt=now(), sources={'official': 'ok'}, items=merge(old.get('items', []), new))
+    result = dict(schema=1, checkedAt=now(), sources={'official': 'ok', 'guide':'ok'}, items=merge(old.get('items', []), new + guide))
     tmp = FILE.with_suffix('.json.tmp')
     tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     tmp.replace(FILE)
-    print('official OK:', len(new), 'posts; total:', len(result['items']), flush=True)
+    print('official OK:', len(new), 'guide OK:', len(guide), 'posts; total:', len(result['items']), flush=True)
 
 
 if __name__ == '__main__':
