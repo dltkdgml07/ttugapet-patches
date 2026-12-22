@@ -1,0 +1,122 @@
+name: Diagnose TTUGA GUIDE patch pages
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.32,<3' 'beautifulsoup4>=4.12,<5'
+      - name: Inspect public update pages (no publishing)
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, re, time
+          from pathlib import Path
+          from urllib.parse import urljoin, urlsplit
+          import requests
+          from bs4 import BeautifulSoup
+
+          out = Path('ttugaguide_patch_diagnostic')
+          out.mkdir(exist_ok=True)
+          base = 'https://ttugaguide.kr'
+          board = base + '/index.php/guide'
+          agent = 'TTUGAPET-Patch-Diagnostic'
+          session = requests.Session()
+          session.headers.update({'User-Agent': agent + '/1.0 (public pages; manual diagnostic)', 'Accept': 'text/html, text/plain'})
+          report = {'pages': [], 'errors': [], 'version': 2}
+          denied = []
+          def can_fetch(url):
+              p = urlsplit(url)
+              path = p.path + ('?' + p.query if p.query else '')
+              return not any(rule.match(path) for rule in denied)
+          def save_report():
+              (out / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+          def get(url, filename):
+              p = urlsplit(url)
+              if p.scheme != 'https' or p.hostname != 'ttugaguide.kr' or p.username or p.password or p.port not in (None,443):
+                  raise ValueError('Unexpected URL: '+url)
+              with session.get(url, timeout=25, stream=True, allow_redirects=False) as r:
+                  info = {'url': url, 'status': r.status_code, 'contentType': r.headers.get('Content-Type',''), 'file': filename}
+                  report['pages'].append(info)
+                  print(info, flush=True)
+                  if r.is_redirect:
+                      raise ValueError('Redirect needs review: '+str(r.headers.get('Location')))
+                  r.raise_for_status()
+                  data = bytearray()
+                  for chunk in r.iter_content(65536):
+                      data.extend(chunk)
+                      if len(data) > 8 * 1024 * 1024:
+                          raise ValueError('Response exceeds diagnostic limit')
+                  (out / filename).write_bytes(data)
+                  return bytes(data)
+          try:
+              robots = get(base+'/robots.txt', 'robots.txt')
+              # Conservative: honor all Disallow directives, even those for other agents.
+              # Match robots wildcards explicitly; never request a filtered category.
+              for line in robots.decode('utf-8', errors='strict').splitlines():
+                  field, sep, value = line.split('#', 1)[0].partition(':')
+                  if sep and field.strip().lower() == 'disallow' and value.strip():
+                      value = value.strip()
+                      anchored = value.endswith('$')
+                      if anchored: value = value[:-1]
+                      denied.append(re.compile('^' + re.escape(value).replace(r'\*', '.*') + ('$' if anchored else '')))
+              candidates = {}
+              visited = set()
+              queue = [board]
+              while queue and len(visited) < 3:
+                  url = queue.pop(0)
+                  if url in visited: continue
+                  if not can_fetch(url):
+                      raise ValueError('robots.txt disallows '+url)
+                  time.sleep(1)
+                  data = get(url, 'guide_page_'+str(len(visited)+1)+'.html')
+                  visited.add(url)
+                  soup = BeautifulSoup(data, 'html.parser')
+                  for a in soup.find_all('a', href=True):
+                      u = urljoin(url, a['href'])
+                      p = urlsplit(u)
+                      if p.scheme != 'https' or p.netloc != 'ttugaguide.kr': continue
+                      if p.path == '/index.php/guide' and re.fullmatch(r'page=[1-9]\d*', p.query):
+                          if u not in visited and u not in queue and can_fetch(u): queue.append(u)
+                      m = re.fullmatch(r'/index\.php/guide/(\d+)/?', p.path)
+                      if not m: continue
+                      fid = m[1]
+                      row = candidates.setdefault(fid, {'id':fid, 'url':base+'/index.php/guide/'+fid, 'appearances':[]})
+                      row['appearances'].append({'text':' '.join(a.get_text(' ',strip=True).split())[:240], 'class':a.get('class',[]), 'category':[t.get_text(' ',strip=True) for t in a.select('.pill')], 'page':url})
+              report['candidateLinks'] = list(candidates.values())
+              if not candidates: raise ValueError('No article links found on allowed guide pages')
+              updates = [fid for fid, row in candidates.items() if any('업데이트' in a['category'] for a in row['appearances'])]
+              report['updateCategoryIds'] = updates
+              # Article links were observed in the supplied diagnostic or allowed list.
+              ids = list(dict.fromkeys(['3859','3429','4167', *updates[:2]]))
+              for fid in ids:
+                  u = base+'/index.php/guide/'+fid
+                  if not can_fetch(u):
+                      report['errors'].append('robots.txt disallows '+u)
+                      continue
+                  time.sleep(1)
+                  try:
+                      get(u, 'article_'+fid+'.html')
+                  except Exception as exc:
+                      report['errors'].append(str(exc))
+              if report['errors']: raise ValueError('One or more article samples failed')
+          except Exception as exc:
+              report['errors'].append(str(exc))
+              raise
+          finally:
+              save_report()
+          PY
+      - name: Upload diagnostic samples
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ttugaguide_patch_diagnostic
+          path: ttugaguide_patch_diagnostic/
+          if-no-files-found: error
+          retention-days: 3
