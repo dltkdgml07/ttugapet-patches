@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T19:31:22.162215+00:00",
+  "checkedAt": "2026-12-30T01:07:03.751805+00:00",
   "sources": {
     "official": "ok",
     "guide": "ok"
@@ -3837,7 +3837,7 @@
       "date": "2026-12-18",
       "publishedAt": "2026-12-18T11:57:06+09:00",
       "summary": "패치 세부 내용은 공식 공지 원문에서 확인할 수 있습니다.",
-      "body": "Previous image\nNext image\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n물 타입 이능\n\n\n\n\n\nT1\n\n\n\n\n두가지 상태로 전투를 한다\n\n\n1. 클로징 : 8초간 공격 불가하며, 범위 내 동료가 공격 시 클로징 기간 0.5초씩 단축,\n\n\n최소 클로징 기간은 4초,\n\n\n클로징중 자신은 [방어력 증가]를 버프 획득\n\n\n2. 오프닝 : 1) 12초간 지속적으로 노래를 불러 자기 주위 모든 1칸 범위에 피해를 입힘\n\n\n2) 자기 주위 모든 1칸 범위 내 동료는 [오프닝-피해 증가] 버프 획득\n\n\n*[방어력 증가] : 시전자의 방어력에 비례하여 방어력 35% 증가\n\n\n*[오프닝 - 피해 증가] : 입히는 피해 20% 증가(4초간 지속)\n\n\n\n\n\nT2\n\n\n\n\n오프닝시 동료에게 [음표]를 붙이는 기능 추가\n\n\n*[음표] : 보유자가 공격시 발동, 노래가 울려퍼져 추가 범위 피해를 입히고\n\n\n보유자 주변 동료에게 [오프닝 - 피해 증가] 버프 부여, 최대 5회 발동\n\n\n\n\n\nT3\n\n\n\n\n[음표] 기능이 [화음]으로 변화\n\n\n*[화음] : 시전자와 보유자가 80%의 치유 효과를 공유하며,\n\n\n보유자가 공격시 발동, 노래가 울려퍼져 추가 범위 피해를 입히고\n\n\n보유자 주변 동료에게 [오프닝 - 피해 증가] 버프 부여, 최대 5회 발동\n\n\n\n\n\nT4\n\n\n\n\n전투시 필드에 있는 모든 동료의 HP를 주기적으로 회복시키는 [물의 아우라] 추가\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n​\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n노란색 = 공격 가능 범위 겸 오프닝 시 동료에게 버프를 주는 범위\n\nT2 진화시 동료에게 [음표] 기능 추가\n\nT3 진화시 [음표]가 [화음] 기능으로 변화하며 [화음]을 보유한 동료가 회복을 받으면\n\n셸린디 본인도 80%의 효과로 치유를 받음\n\n반대의 경우도 마찬가지\n\n​\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrevious image\nNext image\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n셸리나 진화 조건 - 카드팩을 열어 카드 5장 획득\n\n셸린디 진화 조건 - 펫 피딩 3단계 달성하기 + 낚시 대회에서 낚싯대 2,000개 사용 / 유적 탐험에서 횃불 2,000개 사용\n\n셸라리아 진화 조건 - 펫 피딩 7단계 달성하기 + 낚시 대회에서 낚싯대 6,000개 사용 / 유적 탐험에서 횃불 6,000개 사용\n\n+ 타타 수집품 150개 획득\n\n​",
+      "body": "Previous image\nNext image\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n물 타입 이능\n\n\n\n\n\nT1\n\n\n\n\n두가지 상태로 전투를 한다\n\n\n1. 클로징 : 8초간 공격 불가하며, 범위 내 동료가 공격 시 클로징 기간 0.5초씩 단축,\n\n\n최소 클로징 기간은 4초,\n\n\n클로징중 자신은 [방어력 증가]를 버프 획득\n\n\n2. 오프닝 : 1) 12초간 지속적으로 노래를 불러 자기 주위 모든 1칸 범위에 피해를 입힘\n\n\n2) 자기 주위 모든 1칸 범위 내 동료는 [오프닝-피해 증가] 버프 획득\n\n\n*[방어력 증가] : 시전자의 방어력에 비례하여 방어력 35% 증가\n\n\n*[오프닝 - 피해 증가] : 입히는 피해 20% 증가(4초간 지속)\n\n\n\n\n\nT2\n\n\n\n\n오프닝시 동료에게 [음표]를 붙이는 기능 추가\n\n\n*[음표] : 보유자가 공격시 발동, 노래가 울려퍼져 추가 범위 피해를 입히고\n\n\n보유자 주변 동료에게 [오프닝 - 피해 증가] 버프 부여, 최대 5회 발동\n\n\n\n\n\nT3\n\n\n\n\n[음표] 기능이 [화음]으로 변화\n\n\n*[화음] : 시전자와 보유자가 80%의 치유 효과를 공유하며,\n\n\n보유자가 공격시 발동, 노래가 울려퍼져 추가 범위 피해를 입히고\n\n\n보유자 주변 동료에게 [오프닝 - 피해 증가] 버프 부여, 최대 5회 발동\n\n\n\n\n\nT4\n\n\n\n\n전투시 필드에 있는 모든 동료의 HP를 주기적으로 회복시키는 [물의 아우라] 추가\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n​\n\n​\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n노란색 = 공격 가능 범위 겸 오프닝 시 동료에게 버프를 주는 범위\n\nT2 진화시 동료에게 [음표] 기능 추가\n\nT3 진화시 [음표]가 [화음] 기능으로 변화하며 [화음]을 보유한 동료가 회복을 받으면\n\n셸린디 본인도 80%의 효과로 치유를 받음\n\n반대의 경우도 마찬가지\n\n​\n\n​\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrevious image\nNext image\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n셸리나 진화 조건 - 카드팩을 열어 카드 5장 획득\n\n셸린디 진화 조건 - 펫 피딩 3단계 달성하기 + 낚시 대회에서 낚싯대 2,000개 사용 / 유적 탐험에서 횃불 2,000개 사용\n\n셸라리아 진화 조건 - 펫 피딩 7단계 달성하기 + 낚시 대회에서 낚싯대 6,000개 사용 / 유적 탐험에서 횃불 6,000개 사용\n\n+ 타타 수집품 150개 획득\n\n​",
       "rich": [
         [
           "div",
@@ -3897,7 +3897,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMjgy/MDAxNzk3NTYxODA0NTM4.YXVawf8208-SK7TC_i-PICutRo_ZDZ9oeQoSpHt2P6wg.kkvtf2fiDvm7kfV1efY1gk3a81_ok6ugwKYjE4c05UYg.JPEG/%EC%85%B8%EB%A6%AC_(1.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTAz/MDAxNzk4NTkyNDExMjc3.tPMbk5qWv5Pxc8Dl7ZF8yBD_4-7n8XY1nI01VERpiRUg.rZf7wQLAP1MT7ezTj-7oVl4KD7Uxei1RPkvtwFwk__Ag.JPEG/%EC%85%B8%EB%A6%AC_(1.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -3933,7 +3933,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTI5/MDAxNzk3NTYxODA0NTQ2.rmfUB2BWlsz3cka-q-yFKi30q2IuMuv6mUyTc5Cmwa4g.dczEkbn2npfjOvp98A_NTOGJI8xk9wNRyUU_QXVZLrog.JPEG/%EC%85%B8%EB%A6%AC_(2.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMjM3/MDAxNzk4NTkyNDExMjc1.niqQRJCHbR4Wu45Yy28mfFAKOi1UpGMK-bF9wPTwJ78g.SAW6FAK4yBolxi0CBIOrkCJyRa4KCM6SGFlxo3dGObkg.JPEG/%EC%85%B8%EB%A6%AC_(2.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -3969,7 +3969,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMjgz/MDAxNzk3NTYxODA0NTQ3.UvW6nAQFYNnTUl2oVu0Ph-G3mrcaDiV-2yGSksSRX3kg.7aiYigkGoKeDszHpZEVGhYzyFVjtu6-E1md34tOv5pYg.JPEG/%EC%85%B8%EB%A6%AC_(3.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfODcg/MDAxNzk4NTkyNDExMjc4.Fw_n8LEOjMvFFxXIV2DiK311A0uDfssJsVHZ6BeLxRUg.R7Z14pEnzCHc9VnYaudNX5hCMLsMwBJBKEbd4efErz4g.JPEG/%EC%85%B8%EB%A6%AC_(3.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -4005,7 +4005,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfNTIg/MDAxNzk3NTYxODA0NTUw.Fu3qrQs7sIwBxcENKbzAh_8bUCGnfyhbgK_E8fr2ZSsg.MC0ficxS0P7gYjMYFXepz9XiSxuNndWOLwRbQKXk3lgg.JPEG/%EC%85%B8%EB%A6%AC_(4.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTk5/MDAxNzk4NTkyNDExMjc0.AHNEPKT78hxgdFH0uuYb3xF-OJxtSlSzTNTSk80pzXcg.09uk3bWOzzCy_UQ0y3uqhZZWlcUBxOOptQ5g1ebNymkg.JPEG/%EC%85%B8%EB%A6%AC_(4.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -4707,7 +4707,7 @@
                                     [
                                       "img",
                                       {
-                                        "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTg3/MDAxNzk3NTYyMjc2ODAw.ixUw3PTIhcRcEoMS8BXVmZ0eUrqvrALq5R3abW5btiEg.nclXP_nAh7-mrGpgufjcjlAZh98Jd3LR81S9yxERpEkg.PNG/image_b9d6d1f7f161901b.png?type=w1678",
+                                        "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTgg/MDAxNzk4NTkyNDYxMDcx.LtnfaiP5HcmYSaNeu4IqYKPoI7jGS5Bcehgt4W0ZqTYg.0UvcTIQxeschaU4N1Eqc-Y3w5-JkIfGdVJyu0N-mYCwg.PNG/image_d38e67edce9bf9c2.png?type=w1678",
                                         "alt": "",
                                         "style": {}
                                       },
@@ -4821,6 +4821,7 @@
                                 ],
                                 "\n",
                                 "\n",
+                                "\n",
                                 "\n"
                               ]
                             ],
@@ -4880,7 +4881,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMjQx/MDAxNzk3NTYyNDkxOTM3.EIreV72vEqKbF4tFk4LgSW7givwRSHVaMUk19fFRSygg.F6u63_AJNbpv1dAX1bz-g_NGO26Ez1E2wwGfX8S0myYg.JPEG/%EC%85%B8%EB%A6%AC_(5.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMzgg/MDAxNzk4NTkyNDgyNDE4.emHoYCAC3DPEywrkG6hbzf4vQtnwJlkInei3z-QNbs8g.PmKAzR4gGGmnzvpaBvWcwpWDFTeTrBXCzPGYEl1VlOcg.JPEG/%EC%85%B8%EB%A6%AC_(5.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -4916,7 +4917,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfOTUg/MDAxNzk3NTYyNDkxOTI3.ZKs7jvx12KXkyaos2NdH8JtmQ8M61T_rPitdx9s8TqMg._qqfijd9_tea1uC--K7Dc_6UBs1u3dm2DHV3SLHovwQg.JPEG/%EC%85%B8%EB%A6%AC_(6.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTkz/MDAxNzk4NTkyNDgyNDU5.oZS1_2VPkt3HB_dRxVWq2Jo1Y0K4YFa62L7tAaSBZD4g.DcNwZQhXYKZh0Pdv5PK_yvo3w-bXHLbmV1GYuVSpndQg.JPEG/%EC%85%B8%EB%A6%AC_(6.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -4952,7 +4953,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMjkg/MDAxNzk3NTYyNDkxOTQx.oPjbn8pxi-Nz7kFmwCcnC9PxtS3HJVU91YIEUnbBn9Eg.wjL0oyLW2SOP6PdqfmQIEfHUF1hJnZM1rbHW8h3_Bkog.JPEG/%EC%85%B8%EB%A6%AC_(7.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTUx/MDAxNzk4NTkyNDgyNDUx.DmXqnoEcTWPZEH5iA5ocyJvjCg3DmRZsy9pp3R0Tv6kg.M1QmZOm-fyGdan20vAOU3AMIGBIYMdRtwSVXZKlKcPcg.JPEG/%EC%85%B8%EB%A6%AC_(7.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -4988,7 +4989,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTYw/MDAxNzk3NTYyNDkxOTQw.4iADMkl-bu8Il_dHLW49LBV3K3ks7aFbhySknPs5iwIg.GfUXPOGC4GkRaYeMya_BYQh56qovbTWG2HT_rn-jXjog.JPEG/%EC%85%B8%EB%A6%AC_(8.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTY1/MDAxNzk4NTkyNDgyNDQ4.Y3YzMdMt1nr7mH4x5czO6z0ucWhNrO6Upk3gbTd05mwg.P62r9wJwhLim2hlYW6v_W5aNm63o2fhqDbldIqgm4vMg.JPEG/%EC%85%B8%EB%A6%AC_(8.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -5024,7 +5025,7 @@
                                                 [
                                                   "img",
                                                   {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTYx/MDAxNzk3NTYyNDkxOTM0.pIWvjfDTKCNE16c2L8aOjpdR-shEIqI0-jktY5WTINQg.pnwjbZh79bmzQwNuA_zZPaSYB0aB3hX4KcVKBX--jusg.JPEG/%EC%85%B8%EB%A6%AC_(9.jpg?type=w1678",
+                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTI0/MDAxNzk4NTkyNDgyNDU0.T21IuJEWUS0ninG5O8neC9MUNorrnMr4qimZKWZYmEgg.1RZfZv7xuYdL8oqH3Ga0I4E3CNDfZcLhnlIeHHj8FZkg.JPEG/%EC%85%B8%EB%A6%AC_(9.jpg?type=w1678",
                                                     "alt": "",
                                                     "style": {}
                                                   },
@@ -5191,7 +5192,7 @@
         "tables": 1,
         "videos": 0
       },
-      "rev": "088a2c7b4d20cb5bc96b60ee",
+      "rev": "9cab627adb0cfa3b0bdb4b56",
       "firstSeen": "2026-12-22T15:41:54.304832+00:00"
     },
     {
