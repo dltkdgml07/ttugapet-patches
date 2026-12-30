@@ -1,11 +1,195 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-30T01:07:03.751805+00:00",
+  "checkedAt": "2026-12-30T08:55:12.894184+00:00",
   "sources": {
     "official": "ok",
     "guide": "ok"
   },
   "items": [
+    {
+      "id": "naver:8642016",
+      "kind": "official",
+      "boardId": 9,
+      "title": "셸리 진화 가이드",
+      "url": "https://game.naver.com/lounge/ttukkapet/board/detail/8642016",
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T16:06:14+09:00",
+      "summary": "패치 세부 내용은 공식 공지 원문에서 확인할 수 있습니다.",
+      "body": "온 세상이 뚜까뚜까! 세상 쉬운 펫 컬렉션!\n\n뚜까펫: 서바이벌 세상에 오신걸 환영합니다. 트레이너님!\n\n​\n\n이번 진화의 주인공은 바다의 매력을 가득 품은 타타, 셸리! 🌊🐚\n\n셸리를 최종 진화까지 성장시키려면 단계별 준비가 필요하답니다. 가이드를 따라 진화 조건을 하나씩 확인해 보세요!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n​",
+      "rich": [
+        [
+          "div",
+          {},
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            [
+              "div",
+              {},
+              [
+                "\n",
+                [
+                  "div",
+                  {},
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [
+                                "\n",
+                                [
+                                  "p",
+                                  {},
+                                  [
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "온 세상이 뚜까뚜까! 세상 쉬운 펫 컬렉션! "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  {},
+                                  [
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "뚜까펫: 서바이벌 세상에 오신걸 환영합니다. 트레이너님! "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                "\n",
+                                [
+                                  "p",
+                                  {},
+                                  [
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "이번 진화의 주인공은 바다의 매력을 가득 품은 타타, 셸리! 🌊🐚"
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  {},
+                                  [
+                                    [
+                                      "span",
+                                      {},
+                                      [
+                                        "셸리를 최종 진화까지 성장시키려면 단계별 준비가 필요하답니다. 가이드를 따라 진화 조건을 하나씩 확인해 보세요!"
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n"
+                  ]
+                ],
+                " ",
+                [
+                  "div",
+                  {},
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [
+                                "\n",
+                                [
+                                  "a",
+                                  {
+                                    "href": "https://game.naver.com/lounge/ttukkapet/"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMjY0/MDAxNzk4NjE0MzY0OTI3.811y-bfgj_z5yJe7SvQ26bxQxaELdqymidTofxppK0og.WTPgmfsuxCcQKrGGz-U4yo_FPGv7pOerIunLKRwBNPcg.PNG/BeginnersGuide_1080X1080.png?type=w1678",
+                                        "alt": "",
+                                        "style": {}
+                                      },
+                                      []
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n"
+                  ]
+                ],
+                "\n",
+                " "
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ],
+      "richStats": {
+        "images": 1,
+        "tables": 0,
+        "videos": 0
+      },
+      "rev": "130d2300ee1f9300d115343e",
+      "firstSeen": "2026-12-30T08:55:12.894410+00:00"
+    },
     {
       "id": "naver:8635038",
       "kind": "official",
@@ -18222,1158 +18406,6 @@
       },
       "rev": "86a867db020792042650e87b",
       "firstSeen": "2026-12-22T15:41:54.304825+00:00"
-    },
-    {
-      "id": "naver:8526340",
-      "kind": "official",
-      "boardId": 9,
-      "title": "꼬꼬닭 > 푸다닭 > 화다닭 > 와다다닭",
-      "url": "https://game.naver.com/lounge/ttukkapet/board/detail/8526340",
-      "date": "2026-11-30",
-      "publishedAt": "2026-11-30T13:36:24+09:00",
-      "summary": "패치 세부 내용은 공식 공지 원문에서 확인할 수 있습니다.",
-      "body": "Previous image\nNext image\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n​\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n불타입 서포터\n\n\n\n\n\nT1\n\n\n\n\n돌멩이를 던져 원타깃 피해를 입힌다\n\n\n3회차 공격마다 가장 앞쪽의 동료에게 달걀을 던져 병아리가 나와 적을 1회 공격하고,\n\n\n아군 1명에게 [달걀-방어력 증가]버프\n\n\n*[달걀-방어력 증가] : 시전자의 방어력에 비례하여 방어력 12%증가, 3중첩가능, 지속 8초\n\n\n\n\n\nT2\n\n\n\n\n병아리의 공격 횟수가 2회로 증가, [달걀-방어력 증가]버프의 적용범위가 좌우1칸씩 증가\n\n\n\n\n\nT3\n\n\n\n\n병아리 공격 횟수가 3회로 증가, 범위가 큰범위로 증가(증가범위 미확인)\n\n\n\n\n\nT4\n\n\n\n\n전투시 필드에 있는 모든 동료의 공격력 증가하는 [불의 아우라] 추가\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n​\n\n​\n\n​\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n노란색 = 공격 가능범위\n\nT1시 가장 앞의 아군 1명에게 [달걀-방어력 증가] 버프\n\nT2시 좌우 1칸으로 버프 범위 증가\n\nT3시는 아직 미확인\n\n​\n\n​\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nPrevious image\nNext image\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n푸다닭 진화 조건 - 임의 방식으로 파릇꼬꼬 또는 꼬꼬닭 누적 5마리 획득(타타 소원 상자등으로 획득해도 됨)\n\n화다닭 진화조건 - 펫 피딩 3단계 달성 + 아일랜드 골드러시에서 에너지 드링크 5,000병 사용\n\n와다다닭 진화 조건 - 펫 피딩 7단계 달성 + 아일랜드 골드러시에서 에너지 드링크 20,000병 사용\n\n+ 쫌비 웨이브에서 불속성 타타로 피해 1,000,000,000(10억) 입히기\n\n​\n\n​",
-      "rich": [
-        [
-          "div",
-          {},
-          [
-            "\n",
-            "\n",
-            "\n",
-            "\n",
-            [
-              "div",
-              {},
-              [
-                "\n",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "div",
-                                  {},
-                                  [
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjExMzBfMTg3/MDAxNzk2MDEyMzU1Njky.l3g1OEa2FloLmXnr-G23Pm4aSZdV-1BITl7EoQZHkDMg.AZ5NQyBA43lFa2RhQgLjmluxp6O0vBXTp4E9DrpHaTAg.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(1.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjExMzBfMTEg/MDAxNzk2MDEyMzU1Njk5.qc3fmyIB1_xPUEEX177n8icmdCjR4Ql52xwaB7AMlCIg.mI3egRiDi9mGaTL60myDx7Mc8OjpYuFA0JLtLmDZKYkg.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(2.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjExMzBfMjIy/MDAxNzk2MDEyMzU1NzEw.cb6NRJwGbK06TcMMRywwQi-ntxTxAZQhfcl9hG7AN1wg.274XegX3DUM4xTcSfh6gCoYGKIeSvDOPk0yD2SxAAVMg.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(3.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjExMzBfMjMz/MDAxNzk2MDEyMzU1Njkw.0cc2RJrqY480pCfAq11JuNexK053x3xO9715EC9u9Ucg.6EM8gceidm0v3MCWHVIP9RzMfYzfRQTQThzRpIqdxScg.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(4.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n"
-                                  ]
-                                ],
-                                "\n"
-                              ]
-                            ],
-                            "\n",
-                            "\n",
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                " ",
-                " ",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "table",
-                                  {},
-                                  [
-                                    "\n",
-                                    [
-                                      "tbody",
-                                      {},
-                                      [
-                                        [
-                                          "tr",
-                                          {},
-                                          [
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 2,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {},
-                                                          [
-                                                            "불타입 서포터"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ]
-                                          ]
-                                        ],
-                                        [
-                                          "tr",
-                                          {},
-                                          [
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {},
-                                                          [
-                                                            "T1"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {
-                                                            "style": {
-                                                              "color": "#000000"
-                                                            }
-                                                          },
-                                                          [
-                                                            "돌멩이를 던져 원타깃 피해를 입힌다"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {
-                                                            "style": {
-                                                              "color": "#000000"
-                                                            }
-                                                          },
-                                                          [
-                                                            "3회차 공격마다 가장 앞쪽의 동료에게 달걀을 던져 병아리가 나와 적을 1회 공격하고,"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {
-                                                            "style": {
-                                                              "color": "#000000"
-                                                            }
-                                                          },
-                                                          [
-                                                            "아군 1명에게 [달걀-방어력 증가]버프"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {
-                                                            "style": {
-                                                              "color": "#ff0010"
-                                                            }
-                                                          },
-                                                          [
-                                                            "*[달걀-방어력 증가] : 시전자의 방어력에 비례하여 방어력 12%증가, 3중첩가능, 지속 8초"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ]
-                                          ]
-                                        ],
-                                        [
-                                          "tr",
-                                          {},
-                                          [
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {},
-                                                          [
-                                                            "T2"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {
-                                                            "style": {
-                                                              "color": "#000000"
-                                                            }
-                                                          },
-                                                          [
-                                                            "병아리의 공격 횟수가 2회로 증가, [달걀-방어력 증가]버프의 적용범위가 좌우1칸씩 증가"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ]
-                                          ]
-                                        ],
-                                        [
-                                          "tr",
-                                          {},
-                                          [
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {},
-                                                          [
-                                                            "T3"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {
-                                                            "style": {
-                                                              "color": "#000000"
-                                                            }
-                                                          },
-                                                          [
-                                                            "병아리 공격 횟수가 3회로 증가, 범위가 큰범위로 증가(증가범위 미확인)"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ]
-                                          ]
-                                        ],
-                                        [
-                                          "tr",
-                                          {},
-                                          [
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {},
-                                                          [
-                                                            "T4"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            [
-                                              "td",
-                                              {
-                                                "colspan": 1,
-                                                "rowspan": 1
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "div",
-                                                  {},
-                                                  [
-                                                    [
-                                                      "p",
-                                                      {},
-                                                      [
-                                                        [
-                                                          "span",
-                                                          {
-                                                            "style": {
-                                                              "color": "#000000"
-                                                            }
-                                                          },
-                                                          [
-                                                            "전투시 필드에 있는 모든 동료의 공격력 증가하는 [불의 아우라] 추가"
-                                                          ]
-                                                        ]
-                                                      ]
-                                                    ],
-                                                    "\n"
-                                                  ]
-                                                ],
-                                                "\n"
-                                              ]
-                                            ]
-                                          ]
-                                        ]
-                                      ]
-                                    ],
-                                    "\n"
-                                  ]
-                                ],
-                                "\n"
-                              ]
-                            ],
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                " ",
-                " ",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "a",
-                                  {
-                                    "href": "https://game.naver.com/lounge/ttukkapet/"
-                                  },
-                                  [
-                                    "\n",
-                                    [
-                                      "img",
-                                      {
-                                        "src": "https://nng-phinf.pstatic.net/MjAyNjExMzBfMjU1/MDAxNzk2MDEzMjQxMzI4.3u1X0j_1uAyu6UdGW-6pKlLN78IYYaK0WKy6avW7smIg.XPmhSk7w5H6yjWLOGKXrFHrTfAp87MN1r0M4n7K-hj0g.PNG/image.png?type=w1678",
-                                        "alt": "",
-                                        "style": {}
-                                      },
-                                      []
-                                    ],
-                                    "\n"
-                                  ]
-                                ],
-                                "\n"
-                              ]
-                            ],
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                "\n",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {},
-                                      [
-                                        "노란색 = 공격 가능범위"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {},
-                                      [
-                                        "T1시 가장 앞의 아군 1명에게 [달걀-방어력 증가] 버프"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {},
-                                      [
-                                        "T2시 좌우 1칸으로 버프 범위 증가"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {},
-                                      [
-                                        "T3시는 아직 미확인"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                "\n",
-                                "\n",
-                                "\n"
-                              ]
-                            ],
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                " ",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "div",
-                                  {},
-                                  [
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTQ0/MDAxNzk3NTYwODk1MTE5.YpvoHA_NJ_0k7FNvXppdAU4LtnsIpTOLCPyPSixBQYUg.pmgYjcINFYKnfNyjBQMknVgC_xgCo45Rt1z4dzqMX5Yg.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(5.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTM0/MDAxNzk3NTYwODk1MTIz.-2yogarMtFj12nDhL-D0LrO-V5WT_Q_dKJIeW4_in6Mg.zzA7Ia2A1H8ePSJtoLWCjGsQw1XKhBGnDb3QEK95ALIg.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(6.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfNjkg/MDAxNzk3NTYwODk1MTI2.O4__QUWwsju_bt3vA2iUpG6mtuKGMS4L6sHNatk0J4Qg.p9OEFZk0EHDC9L6QUpbCeLci4eaJ0RswNM3EEHfRHA8g.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(7.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTY1/MDAxNzk3NTYwODk1MTA1.KYZOtSyS0kLkgXzgpSD-uA1xFpv5788__piYfd1jkU8g.SJvtVErGDeFDFKk4FZZyKBcU1MMOkRdSJn2CcVeeU6Ig.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(8.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n",
-                                    [
-                                      "div",
-                                      {},
-                                      [
-                                        "\n",
-                                        [
-                                          "div",
-                                          {},
-                                          [
-                                            "\n",
-                                            [
-                                              "a",
-                                              {
-                                                "href": "https://game.naver.com/lounge/ttukkapet/"
-                                              },
-                                              [
-                                                "\n",
-                                                [
-                                                  "img",
-                                                  {
-                                                    "src": "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTY3/MDAxNzk3NTYwODk1MTEz.o5w_wy4yjDT5pKO9YPuKGsckwBQXX5VAk8aCKDxhmnAg.RMHUCkh9KJPhWxrO1euuiG-ItnbKJVEoNt36AUepvOUg.JPEG/%EA%BC%AC%EA%BC%AC%EB%8B%AD_(9.jpg?type=w1678",
-                                                    "alt": "",
-                                                    "style": {}
-                                                  },
-                                                  []
-                                                ],
-                                                "\n"
-                                              ]
-                                            ],
-                                            "\n"
-                                          ]
-                                        ],
-                                        "\n"
-                                      ]
-                                    ],
-                                    "\n"
-                                  ]
-                                ],
-                                "\n"
-                              ]
-                            ],
-                            "\n",
-                            "\n",
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                " ",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {},
-                                      [
-                                        "푸다닭 진화 조건 - 임의 방식으로 파릇꼬꼬 또는 꼬꼬닭 누적 5마리 획득(타타 소원 상자등으로 획득해도 됨)"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {},
-                                      [
-                                        "화다닭 진화조건 - "
-                                      ]
-                                    ],
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#000000"
-                                        }
-                                      },
-                                      [
-                                        "펫 피딩 3단계 달성 + 아일랜드 골드러시에서 에너지 드링크 5,000병 사용"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#000000"
-                                        }
-                                      },
-                                      [
-                                        "와다다닭 진화 조건 - 펫 피딩 7단계 달성 + 아일랜드 골드러시에서 에너지 드링크 20,000병 사용"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {},
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#000000"
-                                        }
-                                      },
-                                      [
-                                        "+ 쫌비 웨이브에서 불속성 타타로 피해 1,000,000,000(10억) 입히기"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                "\n",
-                                "\n",
-                                "\n"
-                              ]
-                            ],
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                " "
-              ]
-            ],
-            "\n"
-          ]
-        ],
-        "\n"
-      ],
-      "richStats": {
-        "images": 10,
-        "tables": 1,
-        "videos": 0
-      },
-      "rev": "f3ab19b62e3e40e1095fa732",
-      "firstSeen": "2026-12-22T15:41:54.304836+00:00"
     },
     {
       "id": "naver:8512817",
