@@ -1,11 +1,301 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-02T04:27:36.105658+00:00",
+  "checkedAt": "2027-01-02T11:55:02.460986+00:00",
   "sources": {
     "official": "ok",
     "guide": "ok"
   },
   "items": [
+    {
+      "id": "naver:8653798",
+      "kind": "official",
+      "boardId": 1,
+      "title": "새로운 타타(콜라보) 등장 예고!",
+      "url": "https://game.naver.com/lounge/ttukkapet/board/detail/8653798",
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-02T19:00:25+09:00",
+      "summary": "패치 세부 내용은 공식 공지 원문에서 확인할 수 있습니다.",
+      "body": "온 세상이 뚜까뚜까! 세상 쉬운 펫 컬렉션!\n\n뚜까펫: 서바이벌 세상에 오신걸 환영합니다. 트레이너님!\n\n​\n\n새로운 타타 친구가 곧 찾아옵니다!\n\n과연 어떤 귀여운 모습으로 등장할까요?\n\n​\n\n💡 힌트: 통통함 · 노란색 · 장난꾸러기\n\n​\n\n실루엣과 힌트를 보고\n\n새로운 타타의 정체를 자유롭게 예상해 보세요!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n​",
+      "rich": [
+        [
+          "div",
+          {},
+          [
+            "\n",
+            "\n",
+            "\n",
+            "\n",
+            [
+              "div",
+              {},
+              [
+                "\n",
+                [
+                  "div",
+                  {},
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [
+                                "\n",
+                                [
+                                  "p",
+                                  {
+                                    "style": {
+                                      "line-height": "1.8"
+                                    }
+                                  },
+                                  [
+                                    [
+                                      "span",
+                                      {
+                                        "style": {
+                                          "color": "#333333"
+                                        }
+                                      },
+                                      [
+                                        "온 세상이 뚜까뚜까! 세상 쉬운 펫 컬렉션! "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  {
+                                    "style": {
+                                      "line-height": "1.8"
+                                    }
+                                  },
+                                  [
+                                    [
+                                      "span",
+                                      {
+                                        "style": {
+                                          "color": "#333333"
+                                        }
+                                      },
+                                      [
+                                        "뚜까펫: 서바이벌 세상에 오신걸 환영합니다. 트레이너님! "
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                "\n",
+                                [
+                                  "p",
+                                  {
+                                    "style": {
+                                      "line-height": "1.8"
+                                    }
+                                  },
+                                  [
+                                    [
+                                      "span",
+                                      {
+                                        "style": {
+                                          "color": "#333333"
+                                        }
+                                      },
+                                      [
+                                        "새로운 타타 친구가 곧 찾아옵니다!"
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  {
+                                    "style": {
+                                      "line-height": "1.8"
+                                    }
+                                  },
+                                  [
+                                    [
+                                      "span",
+                                      {
+                                        "style": {
+                                          "color": "#333333"
+                                        }
+                                      },
+                                      [
+                                        "과연 어떤 귀여운 모습으로 등장할까요?"
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                "\n",
+                                [
+                                  "p",
+                                  {
+                                    "style": {
+                                      "line-height": "1.8"
+                                    }
+                                  },
+                                  [
+                                    [
+                                      "span",
+                                      {
+                                        "style": {
+                                          "color": "#333333"
+                                        }
+                                      },
+                                      [
+                                        [
+                                          "b",
+                                          {},
+                                          [
+                                            "💡 힌트: 통통함 · 노란색 · 장난꾸러기"
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                "\n",
+                                [
+                                  "p",
+                                  {
+                                    "style": {
+                                      "line-height": "1.8"
+                                    }
+                                  },
+                                  [
+                                    [
+                                      "span",
+                                      {
+                                        "style": {
+                                          "color": "#333333"
+                                        }
+                                      },
+                                      [
+                                        "실루엣과 힌트를 보고"
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                [
+                                  "p",
+                                  {
+                                    "style": {
+                                      "line-height": "1.8"
+                                    }
+                                  },
+                                  [
+                                    [
+                                      "span",
+                                      {
+                                        "style": {
+                                          "color": "#333333"
+                                        }
+                                      },
+                                      [
+                                        "새로운 타타의 정체를 자유롭게 예상해 보세요!"
+                                      ]
+                                    ]
+                                  ]
+                                ],
+                                "\n",
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n"
+                  ]
+                ],
+                " ",
+                [
+                  "div",
+                  {},
+                  [
+                    "\n",
+                    [
+                      "div",
+                      {},
+                      [
+                        "\n",
+                        [
+                          "div",
+                          {},
+                          [
+                            "\n",
+                            [
+                              "div",
+                              {},
+                              [
+                                "\n",
+                                [
+                                  "a",
+                                  {
+                                    "href": "https://game.naver.com/lounge/ttukkapet/"
+                                  },
+                                  [
+                                    "\n",
+                                    [
+                                      "img",
+                                      {
+                                        "src": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfMTI2/MDAxNzk4NzA0OTI4MzUy.j124hmd44qeZj022kec9zXDwUVsTB6Wd_-HcDoR4b5Eg.FamTXwEVMvSdGgB2S_ZSa42yCEgveeWaBLVU93wugDQg.PNG/kr.png?type=w1678",
+                                        "alt": "",
+                                        "style": {}
+                                      },
+                                      []
+                                    ],
+                                    "\n"
+                                  ]
+                                ],
+                                "\n"
+                              ]
+                            ],
+                            "\n"
+                          ]
+                        ],
+                        "\n"
+                      ]
+                    ],
+                    "\n",
+                    "\n"
+                  ]
+                ],
+                "\n",
+                " "
+              ]
+            ],
+            "\n"
+          ]
+        ],
+        "\n"
+      ],
+      "richStats": {
+        "images": 1,
+        "tables": 0,
+        "videos": 0
+      },
+      "rev": "98c950aff923d556d6143ce7",
+      "firstSeen": "2027-01-02T11:55:02.461186+00:00"
+    },
     {
       "id": "naver:8650209",
       "kind": "official",
@@ -14396,290 +14686,6 @@
       },
       "rev": "030c61ffe6a4dcad337f17e6",
       "firstSeen": "2026-12-22T15:41:54.304834+00:00"
-    },
-    {
-      "id": "naver:8557469",
-      "kind": "official",
-      "boardId": 1,
-      "title": "새로운 타타 등장 예고!",
-      "url": "https://game.naver.com/lounge/ttukkapet/board/detail/8557469",
-      "date": "2026-12-07",
-      "publishedAt": "2026-12-07T20:00:35+09:00",
-      "summary": "패치 세부 내용은 공식 공지 원문에서 확인할 수 있습니다.",
-      "body": "온 세상이 뚜까뚜까! 세상 쉬운 펫 컬렉션!\n\n뚜까펫: 서바이벌 세상에 오신걸 환영합니다. 트레이너님!\n\n​\n\n새로운 타타 친구가 곧 찾아옵니다!\n\n과연 어떤 귀여운 모습으로 등장할까요?\n\n​\n\n💡 힌트: 바다 · 반짝임 · 진주\n\n​\n\n실루엣과 힌트를 보고\n\n새로운 타타의 정체를 자유롭게 예상해 보세요!\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n​",
-      "rich": [
-        [
-          "div",
-          {},
-          [
-            "\n",
-            "\n",
-            "\n",
-            "\n",
-            [
-              "div",
-              {},
-              [
-                "\n",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "p",
-                                  {
-                                    "style": {
-                                      "line-height": "1.8"
-                                    }
-                                  },
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#333333"
-                                        }
-                                      },
-                                      [
-                                        "온 세상이 뚜까뚜까! 세상 쉬운 펫 컬렉션! "
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {
-                                    "style": {
-                                      "line-height": "1.8"
-                                    }
-                                  },
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#333333"
-                                        }
-                                      },
-                                      [
-                                        "뚜까펫: 서바이벌 세상에 오신걸 환영합니다. 트레이너님! "
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                "\n",
-                                [
-                                  "p",
-                                  {
-                                    "style": {
-                                      "line-height": "1.8"
-                                    }
-                                  },
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#333333"
-                                        }
-                                      },
-                                      [
-                                        "새로운 타타 친구가 곧 찾아옵니다!"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {
-                                    "style": {
-                                      "line-height": "1.8"
-                                    }
-                                  },
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#333333"
-                                        }
-                                      },
-                                      [
-                                        "과연 어떤 귀여운 모습으로 등장할까요?"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                "\n",
-                                [
-                                  "p",
-                                  {
-                                    "style": {
-                                      "line-height": "1.8"
-                                    }
-                                  },
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#333333"
-                                        }
-                                      },
-                                      [
-                                        "💡 힌트: 바다 · 반짝임 · 진주"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                "\n",
-                                [
-                                  "p",
-                                  {
-                                    "style": {
-                                      "line-height": "1.8"
-                                    }
-                                  },
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#333333"
-                                        }
-                                      },
-                                      [
-                                        "실루엣과 힌트를 보고"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                [
-                                  "p",
-                                  {
-                                    "style": {
-                                      "line-height": "1.8"
-                                    }
-                                  },
-                                  [
-                                    [
-                                      "span",
-                                      {
-                                        "style": {
-                                          "color": "#333333"
-                                        }
-                                      },
-                                      [
-                                        "새로운 타타의 정체를 자유롭게 예상해 보세요!"
-                                      ]
-                                    ]
-                                  ]
-                                ],
-                                "\n",
-                                "\n"
-                              ]
-                            ],
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                " ",
-                [
-                  "div",
-                  {},
-                  [
-                    "\n",
-                    [
-                      "div",
-                      {},
-                      [
-                        "\n",
-                        [
-                          "div",
-                          {},
-                          [
-                            "\n",
-                            [
-                              "div",
-                              {},
-                              [
-                                "\n",
-                                [
-                                  "a",
-                                  {
-                                    "href": "https://game.naver.com/lounge/ttukkapet/"
-                                  },
-                                  [
-                                    "\n",
-                                    [
-                                      "img",
-                                      {
-                                        "src": "https://nng-phinf.pstatic.net/MjAyNjEyMDdfMTMz/MDAxNzk2NjMzMTE4OTk1.pr01jAbgrTJQsTIYMVHLOjyZomlApI51cvs9NpgifLQg.cDPEx_0vSEjUJG_0ZEnXYoTTsFxoKzxz1SUrcM2yvA4g.PNG/kr.png?type=w1678",
-                                        "alt": "",
-                                        "style": {}
-                                      },
-                                      []
-                                    ],
-                                    "\n"
-                                  ]
-                                ],
-                                "\n"
-                              ]
-                            ],
-                            "\n"
-                          ]
-                        ],
-                        "\n"
-                      ]
-                    ],
-                    "\n",
-                    "\n"
-                  ]
-                ],
-                "\n",
-                " "
-              ]
-            ],
-            "\n"
-          ]
-        ],
-        "\n"
-      ],
-      "richStats": {
-        "images": 1,
-        "tables": 0,
-        "videos": 0
-      },
-      "rev": "5382099c87a0647fcb9289ad",
-      "firstSeen": "2026-12-22T15:41:54.304808+00:00"
     },
     {
       "id": "guide:3073",
